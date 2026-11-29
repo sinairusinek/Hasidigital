@@ -53,34 +53,34 @@ function buildSlide6() {
 
   // ---------- era column headings ----------
   var eras = [
-    { x: 295,  n: 'FIRST ROAD',  t: 'Hand work on a digital platform', d: 'the cobbled track' },
-    { x: 650,  n: 'SECOND ROAD', t: 'Trained machine learning',        d: 'the paved road' },
-    { x: 1015, n: 'THIRD ROAD',  t: 'LLMs and agents',                 d: 'the viaduct' }
+    { x: 275,  n: 'FIRST ROAD',  t: 'Hand work on a digital platform', d: 'the cobbled track' },
+    { x: 638,  n: 'SECOND ROAD', t: 'Trained machine learning',        d: 'the paved road' },
+    { x: 1001, n: 'THIRD ROAD',  t: 'LLMs and agents',                 d: 'the viaduct' }
   ];
   eras.forEach(function (e, i) {
-    txt(slide, 'ERA_N' + i, S(e.x), S(182), S(340), S(20),
+    txt(slide, 'ERA_N' + i, S(e.x), S(178), S(380), S(20),
         e.n, 7.5, GOLD, SERIF, false, SlidesApp.ParagraphAlignment.CENTER);
-    txt(slide, 'ERA_T' + i, S(e.x), S(202), S(340), S(40),
-        e.t, 11, INK, SERIF, false, SlidesApp.ParagraphAlignment.CENTER);
-    txt(slide, 'ERA_D' + i, S(e.x), S(243), S(340), S(20),
+    txt(slide, 'ERA_T' + i, S(e.x), S(198), S(380), S(26),
+        e.t, 10.5, INK, SERIF, false, SlidesApp.ParagraphAlignment.CENTER);
+    txt(slide, 'ERA_D' + i, S(e.x), S(228), S(380), S(20),
         e.d, 8, MUTED, SERIF, false, SlidesApp.ParagraphAlignment.CENTER, true);
   });
 
   // ---------- the three lanes ----------
   var lanes = [
-    { y: 386, name: 'Layout',            sub: 'finding the lines',
+    { y: 400, name: 'Layout',            sub: 'finding the lines',
       stops: [
         { tool: 'drawing zones by hand',   note: 'in Transkribus',                     now: false },
         { tool: 'trained layout models',   note: 'Transkribus, then Kraken',           now: false },
         { tool: 'an agent reads the page', note: 'region logic, reading order, flags',  now: true  }
       ] },
-    { y: 556, name: 'Text',              sub: 'reading the print',
+    { y: 585, name: 'Text',              sub: 'reading the print',
       stops: [
         { tool: 'typing the transcription', note: 'keyboard and proofreading',          now: false },
         { tool: 'HTR models',               note: 'Transkribus; Kraken fine-tuned',     now: true  },
         { tool: 'vision models',            note: 'tested, on par — not yet in production', now: false }
       ] },
-    { y: 726, name: 'Places & persons',  sub: 'naming the world',
+    { y: 770, name: 'Places & persons',  sub: 'naming the world',
       stops: [
         { tool: 'reading and listing by hand', note: 'authority files',                 now: false },
         { tool: 'DictaBERT',                   note: 'Hebrew NER, morphology-aware',    now: false },
@@ -88,13 +88,13 @@ function buildSlide6() {
       ] }
   ];
 
-  var stopX = [295, 638, 1005]; // left edge of each stop column
+  var stopX = [275, 638, 1001]; // left edge of each stop column
 
   lanes.forEach(function (ln, li) {
     // lane label, right-aligned against the start of the road
-    txt(slide, 'LN' + li, S(60), S(ln.y - 28), S(218), S(28),
-        ln.name, 12, INK, SERIF, false, SlidesApp.ParagraphAlignment.END);
-    txt(slide, 'LS' + li, S(60), S(ln.y - 2), S(218), S(20),
+    txt(slide, 'LN' + li, S(20), S(ln.y - 30), S(258), S(26),
+        ln.name, 11.5, INK, SERIF, false, SlidesApp.ParagraphAlignment.END);
+    txt(slide, 'LS' + li, S(20), S(ln.y - 4), S(258), S(20),
         ln.sub, 7.5, MUTED, SERIF, false, SlidesApp.ParagraphAlignment.END, true);
 
     // road: three segments of growing solidity
@@ -110,11 +110,11 @@ function buildSlide6() {
 
     // the stop captions, sitting above the road
     ln.stops.forEach(function (st, si) {
-      var top = st.now ? ln.y - 72 : ln.y - 66;
-      txt(slide, 'T' + li + si, S(stopX[si]), S(top), S(300), S(30),
-          st.tool, 10.25, st.now ? INK : BODY, SERIF, st.now,
+      var top = ln.y - 74;
+      txt(slide, 'T' + li + si, S(stopX[si]), S(top), S(346), S(26),
+          st.tool, 10, st.now ? INK : BODY, SERIF, st.now,
           SlidesApp.ParagraphAlignment.CENTER);
-      txt(slide, 'N' + li + si, S(stopX[si]), S(top + 28), S(300), S(26),
+      txt(slide, 'N' + li + si, S(stopX[si]), S(top + 26), S(346), S(30),
           st.note, 7.5, st.now ? '#8A7C68' : FAINT, SERIF, false,
           SlidesApp.ParagraphAlignment.CENTER);
     });
@@ -124,7 +124,7 @@ function buildSlide6() {
   var foot = slide.insertTextBox(
       'The old roads still carry traffic: Transkribus still does the HTR, DictaBERT still finds the names. ' +
       'Each new road was built over the last one — not instead of it.',
-      S(70), S(806), S(1470), S(50));
+      S(70), S(838), S(1470), S(46));
   var ft = foot.getText();
   ft.getTextStyle().setFontFamily(SERIF).setFontSize(10.25)
     .setForegroundColor(SUBTLE).setItalic(true);
