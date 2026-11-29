@@ -1,0 +1,75 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Option B — The clean scholarly deck</title>
+<style>
+  @page{size:1600px 1810px;margin:0}
+  html,body{margin:0;background:#E7E0D2}
+  .sheet{width:1600px}
+  .cap{font:600 21px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;
+       color:#6B5F4E;letter-spacing:.14em;text-transform:uppercase;
+       padding:26px 0 14px 34px}
+  .cap b{color:#8A5A1E}
+
+  .slide{width:1600px;height:900px;position:relative;overflow:hidden;
+         background:#FFFFFF;
+         font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+         color:#1A1A1A}
+  .slide + .slide{margin-top:10px}
+
+  /* restrained academic furniture: small caps section, rule under title */
+  .sec{position:absolute;left:96px;top:70px;font-size:18px;letter-spacing:.13em;
+       text-transform:uppercase;color:#8C8C8C}
+  .ttl{position:absolute;left:94px;top:98px;margin:0;font-size:48px;font-weight:600;
+       color:#111;letter-spacing:.003em}
+  .hr{position:absolute;left:96px;top:174px;width:1408px;height:1px;background:#DADADA}
+
+  .body{position:absolute;left:96px;top:214px;width:700px;font-size:26px;
+        line-height:1.66;color:#2A2A2A}
+  .body li{margin-bottom:16px;list-style:none;position:relative;padding-left:26px}
+  .body li:before{content:"·";position:absolute;left:4px;top:-2px;font-size:30px;color:#8C8C8C}
+  .body em{font-style:italic;color:#555}
+
+  /* image as a FIGURE: framed, captioned, sourced */
+  .fig{position:absolute;right:96px;top:214px;width:600px}
+  .fig img{width:600px;height:450px;object-fit:cover;display:block;
+           border:1px solid #D8D8D8}
+  .fcap{margin-top:12px;font-size:19px;line-height:1.45;color:#555}
+  .fcap b{color:#111;font-weight:600}
+
+  /* the image slide: centred plate, generous white, caption below */
+  .plate{position:absolute;left:50%;top:92px;transform:translateX(-50%);
+         width:660px;height:600px;object-fit:cover;border:1px solid #D8D8D8}
+  .pcap{position:absolute;left:50%;transform:translateX(-50%);top:716px;width:1000px;
+        text-align:center;font-size:23px;line-height:1.5;color:#444}
+  .pcap b{color:#111;font-weight:600}
+  .folio{position:absolute;right:52px;bottom:30px;font-size:17px;color:#AAA}
+</style></head><body>
+<div class="sheet">
+
+  <div class="cap"><b>Option B</b> &nbsp;·&nbsp; The clean scholarly deck — white ground, images as figures</div>
+
+  <div class="slide">
+    <div class="sec">3 · Multi-view</div>
+    <h1 class="ttl">Many eyes on one tale</h1>
+    <div class="hr"></div>
+    <ul class="body">
+      <li>Five annotator personas, each with a discipline and a bias</li>
+      <li>Each proposes a schema before seeing the others</li>
+      <li><em>The disagreement is the finding, not the noise</em></li>
+    </ul>
+    <div class="fig">
+      <img src="scholars.png">
+      <div class="fcap"><b>Figure 3.</b> Five generated annotator personas, each
+        reading the same corpus through its own discipline.</div>
+    </div>
+    <div class="folio">6</div>
+  </div>
+
+  <div class="slide">
+    <img class="plate" src="scholars.png">
+    <div class="pcap"><b>Figure 4.</b> The committee that never met: five scholarly
+      perspectives, generated and set to work on the same corpus.</div>
+    <div class="folio">7</div>
+  </div>
+
+</div>
+</body></html>

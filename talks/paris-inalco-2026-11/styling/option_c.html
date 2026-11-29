@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Option C — Two registers</title>
+<style>
+  @page{size:1600px 1810px;margin:0}
+  html,body{margin:0;background:#E7E0D2}
+  .sheet{width:1600px}
+  .cap{font:600 21px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;
+       color:#6B5F4E;letter-spacing:.14em;text-transform:uppercase;
+       padding:26px 0 14px 34px}
+  .cap b{color:#8A5A1E}
+  .tag{font:600 17px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;
+       letter-spacing:.1em;text-transform:uppercase;padding:10px 0 8px 34px;color:#8A7C68}
+
+  .slide{width:1600px;height:900px;position:relative;overflow:hidden;
+         font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+
+  /* ===== REGISTER 1: the argument. cool, quiet, sans accents ===== */
+  .arg{background:#FBFAF8;color:#1A1A1A}
+  .arg .sec{position:absolute;left:96px;top:72px;font-size:18px;letter-spacing:.14em;
+            text-transform:uppercase;color:#9A9A9A;
+            font-family:-apple-system,"Helvetica Neue",Arial,sans-serif}
+  .arg .ttl{position:absolute;left:94px;top:100px;margin:0;font-size:50px;font-weight:600;
+            color:#111}
+  .arg .hr{position:absolute;left:96px;top:180px;width:92px;height:3px;background:#1A1A1A}
+  .arg .body{position:absolute;left:96px;top:232px;width:1080px;font-size:27px;
+             line-height:1.64;color:#2A2A2A}
+  .arg .body li{margin-bottom:17px;list-style:none;position:relative;padding-left:28px}
+  .arg .body li:before{content:"";position:absolute;left:0;top:16px;width:12px;height:2px;
+                       background:#999}
+  .arg .body em{font-style:italic;color:#555}
+  .arg .folio{position:absolute;right:52px;bottom:30px;font-size:17px;color:#BBB}
+
+  /* ===== REGISTER 2: the tale. warm, full bleed, no chrome ===== */
+  .tale{background:#2A2117}
+  .tale img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .tale .band{position:absolute;left:0;bottom:0;width:1600px;
+              padding:40px 96px 46px;box-sizing:border-box;
+              background:linear-gradient(to top,rgba(26,20,13,.92) 50%,rgba(26,20,13,0));
+              color:#F6EFE2;font-size:28px;line-height:1.45}
+  .tale .band b{font-weight:600;color:#F2C98B}
+  .tale .folio{position:absolute;right:52px;top:34px;font-size:17px;color:rgba(246,239,226,.6)}
+</style></head><body>
+<div class="sheet">
+
+  <div class="cap"><b>Option C</b> &nbsp;·&nbsp; Two registers — the argument is cool, the tale is warm</div>
+
+  <div class="tag">Register 1 — an argument slide</div>
+  <div class="slide arg">
+    <div class="sec">3 · Multi-view</div>
+    <h1 class="ttl">Many eyes on one tale</h1>
+    <div class="hr"></div>
+    <ul class="body">
+      <li>Five annotator personas, each with a discipline and a bias</li>
+      <li>Each proposes a schema before seeing the others</li>
+      <li><em>The disagreement is the finding, not the noise</em></li>
+    </ul>
+    <div class="folio">6</div>
+  </div>
+
+  <div class="tag">Register 2 — a story slide, immediately after</div>
+  <div class="slide tale">
+    <img src="scholars.png">
+    <div class="band"><b>The committee that never met.</b> Five perspectives,
+      generated, arguing over one page.</div>
+    <div class="folio">7</div>
+  </div>
+
+</div>
+</body></html>

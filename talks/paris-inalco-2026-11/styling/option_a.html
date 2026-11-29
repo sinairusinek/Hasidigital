@@ -1,0 +1,75 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Option A — The chapbook</title>
+<style>
+  @page{size:1600px 1810px;margin:0}
+  html,body{margin:0;background:#E7E0D2}
+  .sheet{width:1600px}
+  .cap{font:600 21px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;
+       color:#6B5F4E;letter-spacing:.14em;text-transform:uppercase;
+       padding:26px 0 14px 34px}
+  .cap b{color:#8A5A1E}
+
+  .slide{width:1600px;height:900px;position:relative;overflow:hidden;
+         background:#F3EDE1;
+         font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+         color:#2B251E}
+  .slide + .slide{margin-top:10px}
+
+  /* --- the single house furniture: left kicker, left title, hairline --- */
+  .kick{position:absolute;left:84px;top:66px;font-size:19px;letter-spacing:.15em;
+        text-transform:uppercase;color:#B8863A}
+  .ttl{position:absolute;left:82px;top:92px;margin:0;font-size:54px;font-weight:600;
+       color:#17130E;letter-spacing:.004em}
+  .rule{position:absolute;left:84px;top:178px;width:120px;height:2px;background:#C9A86A}
+
+  .body{position:absolute;left:84px;top:224px;width:760px;font-size:27px;
+        line-height:1.62;color:#3C342A}
+  .body li{margin-bottom:17px;list-style:none;position:relative;padding-left:30px}
+  .body li:before{content:"";position:absolute;left:0;top:15px;width:13px;height:2px;
+                  background:#C9A86A}
+  .body em{font-style:italic;color:#6B5F4E}
+
+  /* the engraving sits in the cream, no box, no shadow: it IS the page */
+  .plate{position:absolute;right:0;top:0;height:900px;width:720px;
+         object-fit:cover;object-position:center;
+         -webkit-mask-image:linear-gradient(to right,transparent 0,#000 110px);
+                mask-image:linear-gradient(to right,transparent 0,#000 110px)}
+
+  /* full-bleed story slide */
+  .bleed{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .legend{position:absolute;left:0;bottom:0;width:1600px;
+          padding:34px 84px 30px;box-sizing:border-box;
+          background:linear-gradient(to top,rgba(243,237,225,.97) 55%,rgba(243,237,225,0));
+          font-size:26px;color:#2B251E}
+  .legend b{font-weight:600}
+  .folio{position:absolute;right:46px;bottom:26px;font-size:17px;color:#A2947F;
+         letter-spacing:.1em}
+</style></head><body>
+<div class="sheet">
+
+  <div class="cap"><b>Option A</b> &nbsp;·&nbsp; The chapbook — one cream page, one engraving hand</div>
+
+  <!-- content slide -->
+  <div class="slide">
+    <div class="kick">3 · Multi-view</div>
+    <h1 class="ttl">Many eyes on one tale</h1>
+    <div class="rule"></div>
+    <ul class="body">
+      <li>Five annotator personas, each with a discipline and a bias</li>
+      <li>Each proposes a schema before seeing the others</li>
+      <li><em>The disagreement is the finding, not the noise</em></li>
+    </ul>
+    <img class="plate" src="scholars.png">
+    <div class="folio">6</div>
+  </div>
+
+  <!-- story slide, full bleed -->
+  <div class="slide">
+    <img class="bleed" src="scholars.png">
+    <div class="legend"><b>The committee that never met.</b> Five scholarly perspectives,
+      generated and set to work on the same corpus.</div>
+    <div class="folio">7</div>
+  </div>
+
+</div>
+</body></html>
