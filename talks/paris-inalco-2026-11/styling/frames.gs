@@ -17,10 +17,9 @@
 
 var F_DECK_ID = '1R4EkyZmexayknOsHDG1skEYvxympnf1eT5uaQfvQxb8';
 
-// A slide counts as full-bleed -- and so gets no frame -- when a single image
-// covers this much of the page. Measured, not guessed, so the list cannot be
-// wrong the way a hand-written one can.
-var F_BLEED_COVER = 0.55;
+// Every slide is framed. Any image that would cross the inner rule is scaled
+// down proportionally (never stretched) and nudged back inside it.
+var F_PAD = 6;   // breathing space between the inner rule and artwork, in pt
 
 var F_PAGE  = '#EDE4D2';   // the deeper page
 var F_RULE  = '#8A6A3A';   // the ink of both rules
@@ -34,35 +33,95 @@ var F_INW   = 0.75;
 var F_TAG   = 'chapbook-frame';   // how removeFrames() identifies its own work
 
 function addFrames() {
+  removeFrames();          // idempotent: never stack rules on a second run
   var deck = SlidesApp.openById(F_DECK_ID);
   var slides = deck.getSlides();
   var W = deck.getPageWidth(), H = deck.getPageHeight();
-  var made = 0, skipped = 0;
+  var made = 0, shrunk = 0, emptied = 0;
 
   slides.forEach(function (slide, i) {
     // deepen the page on every slide, framed or not
     slide.getBackground().setSolidFill(F_PAGE);
 
-    if (isBleed(slide, W, H)) { skipped++; return; }   // leave artwork alone
+    emptied += hideEmptyPlaceholders(slide);
+    shrunk  += fitImages(slide, W, H);
 
     made += rule(slide, F_OUT, W, H, F_OUTW);
     made += rule(slide, F_IN,  W, H, F_INW);
   });
 
-  return 'added ' + made + ' rules on ' + (slides.length - skipped) +
-         ' slides (' + skipped + ' full-bleed slides left unframed); page ' +
-         F_PAGE + ' on all ' + slides.length + '.';
+  return 'added ' + made + ' rules on all ' + slides.length + ' slides; ' +
+         shrunk + ' images scaled to sit inside the frame; ' +
+         emptied + ' empty placeholders hidden; page ' + F_PAGE + '.';
 }
 
-/** True when one image covers most of the slide. */
-function isBleed(slide, W, H) {
-  var page = W * H, biggest = 0;
+/**
+ * Shrinking a full-bleed image can uncover an EMPTY layout placeholder that
+ * the image was covering ("Click to add title"). Those hold no content, so
+ * they are removed. A placeholder with any text in it is never touched.
+ */
+function hideEmptyPlaceholders(slide) {
+  var n = 0;
+  slide.getPageElements().forEach(function (el) {
+    if (el.getPageElementType().toString() !== 'SHAPE') return;
+    var sh = el.asShape();
+
+    var isPlaceholder = false;
+    try { isPlaceholder = (sh.getPlaceholderType() != null &&
+                           sh.getPlaceholderType().toString() !== 'NONE'); } catch (e) {}
+    if (!isPlaceholder) return;
+
+    var t = '';
+    try { t = sh.getText().asString(); } catch (e) {}
+    if (t && t.trim()) return;            // has real content: leave it
+
+    try { el.remove(); n++; } catch (e) {}
+  });
+  return n;
+}
+
+/**
+ * Scale any image that crosses the inner rule so it fits within it.
+ * Aspect ratio is preserved: one scale factor is applied to width and
+ * height, so nothing is ever stretched or cropped. The image is then
+ * nudged (not re-centred) by the least amount that puts it inside.
+ */
+function fitImages(slide, W, H) {
+  var lo = F_IN + F_PAD;              // left/top limit
+  var hi_x = W - F_IN - F_PAD;        // right limit
+  var hi_y = H - F_IN - F_PAD;        // bottom limit
+  var boxW = hi_x - lo, boxH = hi_y - lo;
+  var n = 0;
+
   slide.getPageElements().forEach(function (el) {
     if (el.getPageElementType().toString() !== 'IMAGE') return;
-    var a = el.getWidth() * el.getHeight();
-    if (a > biggest) biggest = a;
+
+    var x = el.getLeft(), y = el.getTop();
+    var w = el.getWidth(), h = el.getHeight();
+
+    // already inside? leave it completely alone.
+    if (x >= lo - 0.5 && y >= lo - 0.5 && x + w <= hi_x + 0.5 && y + h <= hi_y + 0.5) return;
+
+    // scale down only if too big for the box, keeping the aspect ratio
+    var k = Math.min(1, boxW / w, boxH / h);
+    if (k < 1) {
+      // scale about the image's own centre so it stays where it was
+      var cx = x + w / 2, cy = y + h / 2;
+      w = w * k; h = h * k;
+      x = cx - w / 2; y = cy - h / 2;
+      el.setWidth(w); el.setHeight(h);
+    }
+
+    // nudge back inside by the smallest move that works
+    if (x < lo)    x = lo;
+    if (y < lo)    y = lo;
+    if (x + w > hi_x) x = hi_x - w;
+    if (y + h > hi_y) y = hi_y - h;
+
+    el.setLeft(x); el.setTop(y);
+    n++;
   });
-  return (biggest / page) >= F_BLEED_COVER;
+  return n;
 }
 
 /** One empty rectangle, inset by `pad`, outlined only, pushed to the back. */
