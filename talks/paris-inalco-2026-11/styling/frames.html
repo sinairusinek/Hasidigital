@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#CFC5B2;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif}
+.wrap{padding:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cell{}
+.lab{font-size:17px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+     color:#4A4034;margin-bottom:7px}
+.lab span{font-weight:400;text-transform:none;letter-spacing:0;color:#6B5F4E}
+.slide{width:100%;aspect-ratio:16/9;position:relative;box-sizing:border-box;
+       font-family:Georgia,serif;overflow:hidden}
+.kick{font-size:1.0vw;letter-spacing:.14em;text-transform:uppercase;color:#A8742A}
+.ttl{font-size:2.1vw;font-weight:700;color:#17130E;margin:.25vw 0 0}
+.body{margin-top:1.3vw;font-size:1.18vw;line-height:1.6;color:#3C342A}
+.body div{margin-bottom:.5vw}
+.inner{position:absolute;inset:0;padding:3.2vw 3.6vw;box-sizing:border-box}
+
+/* ---- 1. HAIRLINE RULE, deeper page ---- */
+.f1{background:#EDE4D2}
+.f1 .inner{border:1px solid #C2AE8A;margin:1.1vw}
+
+/* ---- 2. DOUBLE RULE, chapbook ---- */
+.f2{background:#EDE4D2}
+.f2 .outer{position:absolute;inset:.85vw;border:2.5px solid #8A6A3A}
+.f2 .inner2{position:absolute;inset:1.45vw;border:1px solid #8A6A3A}
+
+/* ---- 3. TOP BAND + rule ---- */
+.f3{background:#EAE0CC}
+.f3 .band{position:absolute;left:0;right:0;top:0;height:1.5vw;background:#5C4A2E}
+.f3 .foot{position:absolute;left:0;right:0;bottom:0;height:.45vw;background:#8A6A3A}
+
+/* ---- 4. FULL BORDER, dark ink on tan ---- */
+.f4{background:#E6DAC2}
+.f4 .outer{position:absolute;inset:.9vw;border:3px solid #43362180}
+.f4 .corner{position:absolute;width:1.5vw;height:1.5vw;border:3px solid #433621}
+</style></head><body><div class="wrap"><div class="grid">
+
+<div class="cell"><div class="lab">1 · Hairline <span>— one thin rule, page #EDE4D2</span></div>
+<div class="slide f1"><div class="inner">
+  <div class="kick">1 · Growing up alongside AI</div>
+  <div class="ttl">Our project grew up while AI did</div>
+  <div class="body"><div>— Five annotator personas, each with a bias</div>
+  <div>— Each proposes a schema before the others</div>
+  <div>— The disagreement is the finding</div></div>
+</div></div></div>
+
+<div class="cell"><div class="lab">2 · Double rule <span>— chapbook border, page #EDE4D2</span></div>
+<div class="slide f2">
+  <div class="outer"></div><div class="inner2"></div>
+  <div class="inner" style="padding:4.2vw 4.6vw">
+  <div class="kick">1 · Growing up alongside AI</div>
+  <div class="ttl">Our project grew up while AI did</div>
+  <div class="body"><div>— Five annotator personas, each with a bias</div>
+  <div>— Each proposes a schema before the others</div>
+  <div>— The disagreement is the finding</div></div>
+</div></div></div>
+
+<div class="cell"><div class="lab">3 · Head band <span>— dark bar top &amp; foot, page #EAE0CC</span></div>
+<div class="slide f3">
+  <div class="band"></div><div class="foot"></div>
+  <div class="inner" style="padding:3.8vw 3.6vw 3.2vw">
+  <div class="kick">1 · Growing up alongside AI</div>
+  <div class="ttl">Our project grew up while AI did</div>
+  <div class="body"><div>— Five annotator personas, each with a bias</div>
+  <div>— Each proposes a schema before the others</div>
+  <div>— The disagreement is the finding</div></div>
+</div></div></div>
+
+<div class="cell"><div class="lab">4 · Heavy border <span>— strongest, page #E6DAC2</span></div>
+<div class="slide f4">
+  <div class="outer"></div>
+  <div class="inner" style="padding:3.8vw 4.2vw">
+  <div class="kick">1 · Growing up alongside AI</div>
+  <div class="ttl">Our project grew up while AI did</div>
+  <div class="body"><div>— Five annotator personas, each with a bias</div>
+  <div>— Each proposes a schema before the others</div>
+  <div>— The disagreement is the finding</div></div>
+</div></div></div>
+
+</div></div></body></html>
