@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Guidelines and tagging — bare loop</title>
+<style>
+  html,body{margin:0;background:#F3EDE1}
+  .slide{width:1600px;height:900px;position:relative;background:#F3EDE1;overflow:hidden;
+         font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Hoefler Text",Georgia,serif;
+         color:#2B251E}
+  .pole{position:absolute;width:420px;text-align:center;font-size:46px;color:#17130E}
+  svg{position:absolute;left:0;top:0}
+</style></head><body>
+<div class="slide">
+  <svg width="1600" height="900">
+    <defs>
+      <marker id="ag" markerWidth="11" markerHeight="11" refX="8" refY="5.5" orient="auto">
+        <path d="M0,1 L10,5.5 L0,10 z" fill="#B8863A"/>
+      </marker>
+      <marker id="as" markerWidth="11" markerHeight="11" refX="8" refY="5.5" orient="auto">
+        <path d="M0,1 L10,5.5 L0,10 z" fill="#8A7C68"/>
+      </marker>
+    </defs>
+
+    <!-- the two circles, drawn first -->
+    <g transform="translate(0,28)">
+    <circle cx="420" cy="450" r="150" fill="#F3EDE1" stroke="#B8863A" stroke-width="3.4"/>
+    <circle cx="420" cy="450" r="134" fill="none" stroke="#DCCFB6" stroke-width="1.8"/>
+    <circle cx="1180" cy="450" r="150" fill="#F3EDE1" stroke="#B8863A" stroke-width="3.4"/>
+    <circle cx="1180" cy="450" r="134" fill="none" stroke="#DCCFB6" stroke-width="1.8"/>
+
+    <!-- the cycle, on top, each arc ending clear of the far circle -->
+    <path d="M538,358 C688,226 898,215 1048,347"
+          fill="none" stroke="#B8863A" stroke-width="4" marker-end="url(#ag)"/>
+    <path d="M1062,542 C912,674 702,685 552,553"
+          fill="none" stroke="#8A7C68" stroke-width="4" marker-end="url(#as)"/>
+    </g>
+  </svg>
+
+  <div class="pole" style="left:210px;top:452px">Guidelines</div>
+  <div class="pole" style="left:970px;top:452px">Tagging</div>
+</div>
+</body></html>
