@@ -1,0 +1,141 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Guidelines and tagging feed each other</title>
+<style>
+  html,body{margin:0;background:#F3EDE1}
+  .slide{width:1600px;height:900px;position:relative;background:#F3EDE1;overflow:hidden;
+         font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Hoefler Text",Georgia,serif;
+         color:#2B251E}
+  .kicker{position:absolute;left:72px;top:44px;font-size:18px;letter-spacing:.09em;
+          text-transform:uppercase;color:#B8863A}
+  h1{position:absolute;left:72px;top:68px;margin:0;font-size:44px;font-weight:600;color:#17130E}
+  .sub{position:absolute;left:74px;top:130px;font-size:21px;color:#6B5F4E;font-style:italic}
+
+  /* the two poles */
+  .pole{position:absolute;width:330px;text-align:center}
+  .pole .t{font-size:30px;color:#17130E;line-height:1.2}
+  .pole .d{font-size:16px;color:#9A8F7F;font-style:italic;margin-top:5px;line-height:1.3}
+
+  /* the two arcs' captions */
+  .arc{position:absolute;width:430px;text-align:center}
+  .arc .n{font-size:13.5px;letter-spacing:.13em;color:#B8863A;margin-bottom:5px}
+  .arc .t{font-size:22.5px;color:#2B251E;line-height:1.3}
+  .arc .d{font-size:16px;color:#9A8F7F;font-style:italic;margin-top:5px;line-height:1.35}
+
+  /* worked example, bottom band */
+  .ex{position:absolute;top:722px;width:330px;text-align:center}
+  .ex .n{font-size:12.5px;letter-spacing:.12em;color:#B8863A}
+  .ex .t{font-size:16.5px;color:#4A4034;margin-top:6px;line-height:1.38}
+  .exlab{position:absolute;left:74px;top:718px;width:150px;text-align:right;
+         font-size:16px;color:#9A8F7F;font-style:italic;line-height:1.3}
+
+  svg{position:absolute;left:0;top:0}
+  .foot{position:absolute;left:74px;top:838px;font-size:20px;color:#6B5F4E;
+        font-style:italic;max-width:1460px;line-height:1.45}
+  .foot b{font-style:normal;font-weight:600;color:#2B251E}
+</style></head><body>
+<div class="slide">
+
+  <div class="kicker">4 &middot; Tags and definitions</div>
+  <h1>Neither one comes first</h1>
+  <div class="sub">The guidelines tell the tagger what to look for; the tagging tells the guidelines what they failed to say.</div>
+
+  <svg width="1600" height="900">
+    <defs>
+      <marker id="ag" markerWidth="11" markerHeight="11" refX="8" refY="5.5" orient="auto">
+        <path d="M0,1 L10,5.5 L0,10 z" fill="#B8863A"/>
+      </marker>
+      <marker id="as" markerWidth="11" markerHeight="11" refX="8" refY="5.5" orient="auto">
+        <path d="M0,1 L10,5.5 L0,10 z" fill="#8A7C68"/>
+      </marker>
+    </defs>
+
+    <!-- the cycle: two arcs between the poles. Upper arc L->R, lower arc R->L -->
+    <!-- upper: guidelines drive the tagging -->
+    <path d="M524,356 C700,250 900,250 1076,356"
+          fill="none" stroke="#B8863A" stroke-width="3.4" marker-end="url(#ag)"/>
+    <!-- lower: the tagging revises the guidelines -->
+    <path d="M1076,466 C900,572 700,572 524,466"
+          fill="none" stroke="#8A7C68" stroke-width="3.4" marker-end="url(#as)"/>
+
+    <!-- the two poles, as plates -->
+    <g>
+      <ellipse cx="400" cy="411" rx="138" ry="86" fill="#F3EDE1" stroke="#B8863A" stroke-width="2.8"/>
+      <ellipse cx="400" cy="411" rx="124" ry="73" fill="none" stroke="#DCCFB6" stroke-width="1.6"/>
+    </g>
+    <g>
+      <ellipse cx="1200" cy="411" rx="138" ry="86" fill="#F3EDE1" stroke="#B8863A" stroke-width="2.8"/>
+      <ellipse cx="1200" cy="411" rx="124" ry="73" fill="none" stroke="#DCCFB6" stroke-width="1.6"/>
+    </g>
+
+    <!-- a small open book at the guidelines pole -->
+    <g transform="translate(400,352)" stroke="#4A4034" stroke-width="2.2" fill="none"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-26,8 C-18,2 -8,1 0,5 C8,1 18,2 26,8"/>
+      <path d="M-26,8 V-9 C-18,-15 -8,-14 0,-10 C8,-14 18,-15 26,-9 V8"/>
+      <path d="M0,-10 V5"/>
+      <path d="M-19,-7 H-7 M-19,-2 H-7 M7,-7 H19 M7,-2 H19" stroke="#C3B49A" stroke-width="1.5"/>
+    </g>
+
+    <!-- a small stack of tagged slips at the tagging pole -->
+    <g transform="translate(1200,352)" stroke="#4A4034" stroke-width="2.2" fill="none"
+       stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-24" y="-14" width="40" height="26" rx="2.5"/>
+      <rect x="-18" y="-9" width="40" height="26" rx="2.5" fill="#F3EDE1"/>
+      <path d="M-12,-3 H14 M-12,3 H8" stroke="#C3B49A" stroke-width="1.5"/>
+      <circle cx="20" cy="-6" r="3.2" fill="#B8863A" stroke="none"/>
+    </g>
+
+    <!-- the four worked-example columns sit on a faint rule -->
+    <path d="M250,700 H1480" stroke="#DCCFB6" stroke-width="1.6"/>
+    <g fill="#B8863A">
+      <circle cx="400" cy="700" r="4"/><circle cx="755" cy="700" r="4"/>
+      <circle cx="1110" cy="700" r="4"/><circle cx="1420" cy="700" r="4"/>
+    </g>
+  </svg>
+
+  <!-- poles -->
+  <div class="pole" style="left:235px;top:396px">
+    <div class="t">Guidelines</div>
+    <div class="d">what a tag is<br>supposed to mean</div>
+  </div>
+  <div class="pole" style="left:1035px;top:396px">
+    <div class="t">Tagging</div>
+    <div class="d">the tag applied to<br>six thousand stories</div>
+  </div>
+
+  <!-- arcs -->
+  <div class="arc" style="left:585px;top:186px">
+    <div class="n">DEFINITIONS GO OUT</div>
+    <div class="t">a written definition, and examples</div>
+    <div class="d">so that annotator and model mean the same thing</div>
+  </div>
+  <div class="arc" style="left:585px;top:584px">
+    <div class="n">EXCEPTIONS COME BACK</div>
+    <div class="t">the cases the definition did not foresee</div>
+    <div class="d">disagreements, false positives, tags that drift apart</div>
+  </div>
+
+  <!-- worked example along the bottom -->
+  <div class="exlab" style="top:720px">in practice:</div>
+  <div class="ex" style="left:235px">
+    <div class="n">THE DEFINITION</div>
+    <div class="t">&ldquo;a story about a vision&rdquo;</div>
+  </div>
+  <div class="ex" style="left:590px">
+    <div class="n">THE TAGGING</div>
+    <div class="t">dreams, revelations and<br>clairvoyance all swept in</div>
+  </div>
+  <div class="ex" style="left:945px">
+    <div class="n">THE EXCEPTION</div>
+    <div class="t">is a dream a vision?<br>is foresight?</div>
+  </div>
+  <div class="ex" style="left:1255px">
+    <div class="n">THE REVISION</div>
+    <div class="t">the tag is split,<br>the corpus retagged</div>
+  </div>
+
+  <div class="foot">The loop is the method, not a sign that something went wrong:
+  <b>a definition is only tested by being applied at scale,</b> and only scale shows what it left out.</div>
+
+</div>
+</body></html>
