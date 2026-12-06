@@ -156,39 +156,18 @@ Not just "genre + keywords". Multi-axis, applied across ~25,000 tales:
 The two sacred-legend classes (אגדת קודש + אגדת קדושים) are **4,804 tales,
 19% of the archive** — the nearest IFA genre to Hasidic hagiography.
 
-## CORRECTION to the Ben-Amos finding above
+## Untyped counts — recorded, not interpreted
 
-The n=8 result (38% of Hasidic-section tales untyped vs ~20% elsewhere) led
-me to suggest sacred legend is distinctively hard to type. **The full
-distribution does not support that.** Untyped share by Hebrew genre:
+The TSV carries counts of records whose AT-type field is `אין` / `חסר` /
+`עדיין לא נקבע`. **We do not know why any given record is untyped** — no
+expert available, backlog, arbitrary workflow reasons, or genuine
+unclassifiability are all possible, and the archive documents no cause.
 
-| genre | n | untyped | % |
-|---|---|---|---|
-| נובלה (novella) | 2,958 | 0 | **0%** |
-| מעשיה (tale) | 1,633 | 194 | 12% |
-| **אגדת קדושים (saints' legend)** | 1,888 | 387 | **20%** |
-| אגדה ריאליסטית | 2,457 | 519 | 21% |
-| משל (parable) | 296 | 69 | 23% |
-| **אגדת קודש (sacred legend)** | 2,949 | 726 | **25%** |
-| אגדת שדים (demon legend) | 522 | 177 | 34% |
-| אגדת מקום (place legend) | 562 | 210 | 37% |
-| אנקדוטה ובדיחה (anecdote/joke) | 8,100 | 3,850 | **48%** |
-| סיפור אישי (personal narrative) | 1,742 | 1,186 | **68%** |
+An earlier draft of this file built an argument on these counts (that sacred
+legend is distinctively hard to type). That has been removed: it was not
+supportable. **No argument rests on the untyped counts.** The same caution
+applies to any axis whose facet list is truncated at 50 values — absence in
+the data is not evidence of absence in the archive.
 
-Sacred legend sits at 20–25% untyped — **mid-range, and far better typed
-than anecdotes (48%) or personal narratives (68%)**. So the AT system is not
-peculiarly bad at sacred legend; it is worst at short-form humour and
-first-person memorate.
-
-What survives of the original claim: tale-type indexing covers Hasidic-like
-material only partially, and the Ben-Amos Hasidic section (38%) is somewhat
-worse than the sacred-legend baseline. But 38% on n=8 is within noise of the
-25% baseline, and the "genre, not method" argument must now rest on our own
-pilot numbers plus the *kind* of mismatch, not on a claim that folklorists
-systematically fail to type sacred legend. **Do not use the 38% figure
-without this context.**
-
-A sharper open question this raises: much Hasidic material is memorate-like
-(eyewitness testimony, "I heard from my teacher") — and סיפור אישי is the
-*worst*-typed genre at 68%. That may be the better line of argument, but it
-is untested and would need the per-record harvest to check.
+What the facets ARE good for: the shape of IFA's annotation scheme (above),
+and the comparanda for our own categories (`lds76` customs, `lds77` spaces).
