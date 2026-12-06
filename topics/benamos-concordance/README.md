@@ -110,3 +110,85 @@ Type Indexes pp. 750–762. Vol. 3 is not on MUSE; motif index from p. 798.
 Keep these uses **separate in the data**. If the same tales seed the prompts
 and score the output, the evaluation is circular. Hold back a portion that
 never enters a prompt.
+
+---
+
+# IFA facet distributions (added 2026-12-06)
+
+`ifa_facet_counts.tsv` (612 rows) and `ifa_facets.json` — **aggregate counts
+only, no per-record data**, from the same public Primo API. Scripts:
+`facets.py` (distributions), `xsec.py` (genre × untyped cross-section).
+
+Corpus size for query `אסעי`: **25,123 records**.
+
+Harvest constraint: the API caps guests at **offset 500** per query, and
+facet lists at **50 values**. Fields marked `truncated_at_50` in the TSV have
+longer tails. Two axes came back complete: Hebrew genre (28 values) and
+AT-class.
+
+## IFA's annotation scheme is deeper than our survey row said
+
+Not just "genre + keywords". Multi-axis, applied across ~25,000 tales:
+
+| field | axis | note |
+|---|---|---|
+| `lds70` | Hebrew genre | 28 values, complete |
+| `genre` | AT type class | English |
+| `lds73` | character types (generic) | sum 43,436 — multi-valued |
+| `lds72` | named characters | |
+| `lds77` | spatial setting | sum 24,338 — near-universal |
+| `lds76` | customs | compare our `practice` tags |
+| `lds79` | time setting | compare our `times` |
+| `lds84` | narrative formulae/devices | |
+| `lds71` | opening formula | |
+| `lds78` | historical period | |
+
+`lds76` (customs) and `lds77` (spaces) are the direct comparanda for our own
+`practice` and `spaces` categories.
+
+## Hebrew genre distribution (complete)
+
+אנקדוטה ובדיחה 8,099 (32.2%) · נובלה 2,957 (11.8%) · **אגדת קודש 2,937
+(11.7%)** · אגדה ריאליסטית 1,951 (7.8%) · **אגדת קדושים 1,867 (7.4%)** ·
+מעשיה 1,510 (6.0%) · סיפור אישי 1,466 (5.8%) · אגדת שדים 484 · סיפור בעלי
+חיים 350 · אגדת מקום 337 · …
+
+The two sacred-legend classes (אגדת קודש + אגדת קדושים) are **4,804 tales,
+19% of the archive** — the nearest IFA genre to Hasidic hagiography.
+
+## CORRECTION to the Ben-Amos finding above
+
+The n=8 result (38% of Hasidic-section tales untyped vs ~20% elsewhere) led
+me to suggest sacred legend is distinctively hard to type. **The full
+distribution does not support that.** Untyped share by Hebrew genre:
+
+| genre | n | untyped | % |
+|---|---|---|---|
+| נובלה (novella) | 2,958 | 0 | **0%** |
+| מעשיה (tale) | 1,633 | 194 | 12% |
+| **אגדת קדושים (saints' legend)** | 1,888 | 387 | **20%** |
+| אגדה ריאליסטית | 2,457 | 519 | 21% |
+| משל (parable) | 296 | 69 | 23% |
+| **אגדת קודש (sacred legend)** | 2,949 | 726 | **25%** |
+| אגדת שדים (demon legend) | 522 | 177 | 34% |
+| אגדת מקום (place legend) | 562 | 210 | 37% |
+| אנקדוטה ובדיחה (anecdote/joke) | 8,100 | 3,850 | **48%** |
+| סיפור אישי (personal narrative) | 1,742 | 1,186 | **68%** |
+
+Sacred legend sits at 20–25% untyped — **mid-range, and far better typed
+than anecdotes (48%) or personal narratives (68%)**. So the AT system is not
+peculiarly bad at sacred legend; it is worst at short-form humour and
+first-person memorate.
+
+What survives of the original claim: tale-type indexing covers Hasidic-like
+material only partially, and the Ben-Amos Hasidic section (38%) is somewhat
+worse than the sacred-legend baseline. But 38% on n=8 is within noise of the
+25% baseline, and the "genre, not method" argument must now rest on our own
+pilot numbers plus the *kind* of mismatch, not on a claim that folklorists
+systematically fail to type sacred legend. **Do not use the 38% figure
+without this context.**
+
+A sharper open question this raises: much Hasidic material is memorate-like
+(eyewitness testimony, "I heard from my teacher") — and סיפור אישי is the
+*worst*-typed genre at 68%. That may be the better line of argument, but it
+is untested and would need the per-record harvest to check.
