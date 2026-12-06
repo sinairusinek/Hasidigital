@@ -47,9 +47,15 @@ https://docs.google.com/spreadsheets/d/12-W0NO9H2tvkZ1RMLXzPsTYjhlUdqIW-6DNYEH_a
   almost certainly still in copyright; Noy's carries an explicit
   no-redistribution notice from the copyright holders.
 
-## Open question this folder cannot answer
+## Resolved: ThEMA keywords are labels, not definitions
 
-Whether ThEMA's ~2,200 keywords carry written definitions or scope notes. The
-2021 article documents a rule for their *use* but does not say they are
-defined, and the live thesaurus blocks automated access. One browser visit to
-https://thema.huma-num.fr/keywords/list would settle it.
+Checked in a browser by Sinai, 2026-12-06: clicking a keyword in the ThEMA
+thesaurus leads to the records tagged with it, **not** to a definition or
+scope note. The thesaurus governs which terms exist and how they group, not
+what each term means.
+
+This matters for how we cite ThEMA. It is the best *technical* model in the
+survey — TEI-XML, CC BY-NC-SA, a real editorial workflow, and the right unit
+of analysis for Hasidic mayses — but on per-category definitions it is
+weaker than our own scheme. The two should not be conflated when we write
+this up.
