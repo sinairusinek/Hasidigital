@@ -1,0 +1,128 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about the Besht drinking very strong kiddush wine in Wallachia and sobering instantly through awe of God.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א הי' הבעש\"ט במדינות וואלחייא",
+   "end_quote": "והפיג את היין מכל וכל",
+   "hasidic": true,
+   "summary_en": "In Wallachia the Besht drinks a full cup of dangerously strong wine, his face turns fiery, but he dispels the drunkenness at once through fear of God's greatness.",
+   "tags": [
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "ונתנו לו כוס גדול ושתה את כולו"
+     ],
+     "confidence": 3,
+     "why": "drinking wine is the central act",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הי' הבעש\"ט במדינות וואלחייא"
+     ],
+     "confidence": 2,
+     "why": "Besht staying with a host in Wallachia",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:light_or_fire_as_a_sign_of_righteousness",
+     "scope": "span",
+     "quotes": [
+      "וכל שערותיו עמדו כמו אש ממש"
+     ],
+     "confidence": 2,
+     "why": "his hair stood up like real fire",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והפיג יינו כרגע ותמהו מאד ע״ז"
+     ],
+     "confidence": 2,
+     "why": "instant sobering, a wonder",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נפל פחד ורעדה מגדולתו י\"ת"
+     ],
+     "confidence": 3,
+     "why": "fear of God dispels the wine",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "וכאשר התבונן בגדולת י\"ת"
+     ],
+     "confidence": 3,
+     "why": "contemplating God's greatness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "נפל פחד ורעדה מגדולתו י\"ת"
+     ],
+     "confidence": 2,
+     "why": "trembling as religious response",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "וכאשר התבונן בגדולת י\"ת"
+     ],
+     "confidence": 1,
+     "why": "contemplative absorption in God",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "illustrates the Besht's awe of heaven",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "כי רז\"ל אמרו יין קשה פחד מפיגו"
+     ],
+     "confidence": 1,
+     "why": "explains event with a rabbinic dictum",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "kiddush wine / Wallachian strong wine",
+    "control over intoxication"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0123"
+}

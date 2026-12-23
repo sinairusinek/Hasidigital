@@ -1,0 +1,246 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "Two separate narratives about the author's father-in-law R. Alexander the shochet, the Besht's scribe: the Besht's ascent to the Garden of Eden in which he saw him, and his exorcism of a madman, which left his fingernails deformed.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ראשית דבר שמעתי מפי חותני זצל״ה",
+   "end_quote": "ראיתי בתוכם ונשארת אונטר שטעלינג",
+   "hasidic": true,
+   "summary_en": "The author's father-in-law Alexander served the Besht as scribe for eight years and later became a shochet. R. Jacob Joseph of Polonne reminded him at the third Sabbath meal of the Besht's account of ascending to the Garden of Eden with a crowd that dwindled near the Tree of Life, in which Alexander remained on a lower level.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "שהיה אצלו סופר ח' שנים"
+     ],
+     "confidence": 3,
+     "why": "Alexander was the Besht's scribe",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "ואח״כ היה שוחט בק\"ק ברדטשיב",
+      "ונעשה שו\"ב בק\"ק נעמרוב"
+     ],
+     "confidence": 3,
+     "why": "the protagonist became a shochet",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:ritual_slaughtering",
+     "scope": "span",
+     "quotes": [
+      "ונעשה שו\"ב בק\"ק נעמרוב"
+     ],
+     "confidence": 2,
+     "why": "the Besht placed him as a shochet through a letter",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:journey_to_heaven",
+     "scope": "span",
+     "quotes": [
+      "פ״א הלכתי לג\"ע והלכו עמי עם רב מישראל"
+     ],
+     "confidence": 3,
+     "why": "the Besht's ascent to the Garden of Eden",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "עד שבאתי לעץ החיים נשארו עמי מעט מזעיר"
+     ],
+     "confidence": 3,
+     "why": "the Garden of Eden is the setting of the vision",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וגם אותך סענדירל ראיתי בתוכם"
+     ],
+     "confidence": 2,
+     "why": "the Besht saw the spiritual rank of his disciple",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Alexander's service to the Besht, and his spiritual rank as judged by the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "שאמר לחמי בדרך מוסר בסעודה שלישית"
+     ],
+     "confidence": 2,
+     "why": "the reminder was given at the third Sabbath meal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "זכור מה שאמר הבעש\"ט אליך"
+     ],
+     "confidence": 2,
+     "why": "the Besht's account is retold as moral rebuke",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "ונשארת אונטר שטעלינג"
+     ],
+     "confidence": 1,
+     "why": "a moral reminder of his lower spiritual standing",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "chain of oral transmission (author ← father-in-law)",
+    "patronage: the tsaddik placing a disciple in a communal post",
+    "gradations of souls in paradise"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "וגם לא היה לו על יד ימין",
+   "end_quote": "התפחדת לא תחוש ולא תפחד",
+   "hasidic": true,
+   "summary_en": "Sent by the Besht to exorcise a madman, Alexander was frightened at night by the spirit. He visualized holy names on his fingers and slapped it, his nails bled and fell off and afterwards grew abnormally, and the Besht came at once to reassure him.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "ובלילה בתוך שנתו הפחידו הרוח",
+      "וסטר את הרוח על לחייו"
+     ],
+     "confidence": 3,
+     "why": "an evil spirit possessing a madman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:use_of_holy_names",
+     "scope": "span",
+     "quotes": [
+      "וצייר במחשבה שמות הקדושים על תמונת ידו",
+      "שלחו הבעש״ט להשביע משוגע א'"
+     ],
+     "confidence": 3,
+     "why": "adjuration and visualized holy names",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:practical_kabbalah",
+     "scope": "span",
+     "quotes": [
+      "שלחו הבעש״ט להשביע משוגע א'"
+     ],
+     "confidence": 3,
+     "why": "exorcism by adjuration",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "הפחידו הרוח",
+      "התפחדת לא תחוש ולא תפחד"
+     ],
+     "confidence": 3,
+     "why": "Alexander's fear of the spirit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "וסטר את הרוח על לחייו והכה על הכותל"
+     ],
+     "confidence": 2,
+     "why": "a physical struggle with the spirit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונפלו כל הצפרנים ומהיום והלאה גדלו הצפרנים"
+     ],
+     "confidence": 2,
+     "why": "a lasting supernatural bodily mark",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ותיכף בא הבעש\"ט ואמר לו התפחדת"
+     ],
+     "confidence": 2,
+     "why": "the Besht knew at once what had happened",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "שפ\"א שלחו הבעש״ט להשביע משוגע א'"
+     ],
+     "confidence": 3,
+     "why": "the disciple is sent on a mission by his master",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "להשביע משוגע א'"
+     ],
+     "confidence": 1,
+     "why": "the mission is to cure a possessed madman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the protagonist is the same shochet",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "exorcism / spirit possession (dibbuk)",
+    "bodily mark as aetiology"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 22,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0008"
+}

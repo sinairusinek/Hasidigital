@@ -1,0 +1,101 @@
+{
+ "unit": {
+  "kind": "continuation_or_fragment",
+  "why": "The division gives the closing episode of a longer narrative about 'our holy rabbi' (evidently R. Shneur Zalman of Liadi). It covers his death in a village, his burial in Hadiach in Poltava province, and the gentile landlord's reverence for his room, then ends with the compiler's formula 'ובזאת נשלם הסיפור'.",
+  "boundary_note": "concludes a story begun in earlier divisions (the closing formula marks the end of a multi-part tale)"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויהי כאשר נצחו העליונים את התחתונים",
+   "end_quote": "כי יקר מאוד חכמת ישראל אפי׳ בין האומות",
+   "hasidic": true,
+   "summary_en": "After the rabbi's death, his followers bury him with honour in nearby Hadiach and build a tomb structure; the Jews of Reisin mourn him; the gentile owner of the house where he died, blessed on his account, keeps his room closed and his bed made up in reverence.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The episode centres on the tzaddik's death, burial and mourning.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "והעלו את רבינו הקדוש לשמים להתענג"
+     ],
+     "confidence": 3,
+     "why": "The rabbi's death is narrated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pilgrimage_to_the_graves_of_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "ובנו על קברו חומה בציון מפואר"
+     ],
+     "confidence": 2,
+     "why": "His burial and tomb are presented as a site of reverence.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "כי העכו״ם בעל הדירה ההוא ראה",
+      "כי יקר מאוד חכמת ישראל אפי׳ בין האומות"
+     ],
+     "confidence": 3,
+     "why": "The gentile landlord honours the rabbi's room.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "וע״כ קדוש לו החדר ההוא"
+     ],
+     "confidence": 2,
+     "why": "Reverence for the tzaddik's holiness, even by a non-Jew.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "קשרו כולם מספד מר הקרובים והרחוקים"
+     ],
+     "confidence": 1,
+     "why": "The communal mourning over the rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כי ברך ה׳ אותו לרגלי הרב",
+      "וה׳ הטוב יגן עלינו זכות לדור דורים"
+     ],
+     "confidence": 2,
+     "why": "The tzaddik's merit protects others and brings them blessing, even after his death.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "relic/sacred space: the tzaddik's death room and bed preserved as holy",
+    "communal mourning (hesped)",
+    "posthumous merit (zekhut) of the tzaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0191"
+}

@@ -1,0 +1,161 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative of the death of the holy rabbi Mohara\"a on Hoshana Rabbah 589 (1828), with an embedded anecdote showing how fervently he prayed.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ועתה נכתוב אפס קצהו מפטירת הרב",
+   "end_quote": "בביאת משיח צדקינו ב״ב אמן",
+   "hasidic": true,
+   "summary_en": "On Hoshana Rabbah 589 (1828) the rabbi prayed with leaping and dancing, as he did once in Lefel, when he sprang about despite a sore leg and fainted at the end of his prayer. That night he did the hakafot, began a Torah teaching on 'on the eighth day he sent the people away', asked R. Avraham Shines to finish it, and died.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The frame narrative is the tzaddik's passing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ומסר נשמתו בטהרה ועלה לגן עדן העליון"
+     ],
+     "confidence": 3,
+     "why": "His death is narrated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "ויהי ביום הושענא רבה בשנת תקפ\"ט",
+      "ובלילה הלך להקפות גם כדרכו"
+     ],
+     "confidence": 3,
+     "why": "Set on Hoshana Rabbah and Shemini Atzeret.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:dance",
+     "scope": "span",
+     "quotes": [
+      "אשר דלג פזז ורקד בעת תפילתו"
+     ],
+     "confidence": 3,
+     "why": "He danced during prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "התפלל הרב לפני התיבה כדרכו תמיד",
+      "ואך כאשר הגיע לשמו״ע רמז"
+     ],
+     "confidence": 3,
+     "why": "His prayer is depicted at length.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "לעת התפללו בהתלהבות עצומה"
+     ],
+     "confidence": 3,
+     "why": "He prays with burning fervor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "והוא אתקטר בחד קטירא לחי העולמים"
+     ],
+     "confidence": 2,
+     "why": "He cleaves to God at the moment of death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "והתחיל לומר תורה על פסוק ביום השמיני"
+     ],
+     "confidence": 3,
+     "why": "He gives a Torah discourse on a verse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "רמז למחותנו ר׳ דוד ולחתנו ר׳ ליב"
+     ],
+     "confidence": 2,
+     "why": "His son-in-law and his son's father-in-law support him in prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "span",
+     "quotes": [
+      "ראה קורא נעים איכה עובדים יראי ה' את ה'"
+     ],
+     "confidence": 2,
+     "why": "The embedded anecdote shows his devoted worship.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "איכה עובדים יראי ה' את ה'"
+     ],
+     "confidence": 1,
+     "why": "Framed as the worship of God-fearers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_inheritance_of_leadership",
+     "scope": "span",
+     "quotes": [
+      "אמר להרב ר׳ אברהם שינעס כי הוא יסיים התורה"
+     ],
+     "confidence": 1,
+     "why": "Handing over the unfinished teaching may hint at succession.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "כאשר יקוצו ישני עפר בביאת משיח צדקינו"
+     ],
+     "confidence": 1,
+     "why": "Closes with resurrection and the messiah, a set formula.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "illness of the tzaddik / overcoming bodily pain in prayer",
+    "fainting after ecstatic prayer",
+    "breaking the lulav / Hoshana Rabbah rite"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0194"
+}

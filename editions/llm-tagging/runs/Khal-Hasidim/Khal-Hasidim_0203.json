@@ -1,0 +1,89 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: R. Pinhas of Korets's habit of praying silently prompts others to question him, and he answers with a teaching on devekut. It is borderline, since the teaching outweighs the event.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב הצדיק הקדוש מוהר״ר פנחס מקאריץ",
+   "end_quote": "לעבודת השם ית׳ ויתעלה",
+   "hasidic": true,
+   "summary_en": "R. Pinhas of Korets prayed almost inaudibly, and when many asked why he did not pray with fervor, he explained that the essence of prayer is devekut, meaning the stripping off of corporeality, like the soul's departure described in the Talmud as a kiss.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "היה מתפלל בחשאי כמעט לא נראה כי אם שפתיו נעות"
+     ],
+     "confidence": 3,
+     "why": "His manner of praying is the subject.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "עיקרו של התפילה היא הדביקות בבורא עולם",
+      "ועיקרו של דביקות הוא התפשטות הגשמיות"
+     ],
+     "confidence": 3,
+     "why": "He explains silent prayer as cleaving to God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "למה לא יתפלל בהתלהבות ובכח כאשר יאתה"
+     ],
+     "confidence": 1,
+     "why": "Fervent prayer is raised as the expected norm, which he declines.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ויען ויאמר אחיי דעו כי עיקרו של התפילה"
+     ],
+     "confidence": 2,
+     "why": "His answer is a teaching that includes Talmudic exegesis.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:sermon",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The text is mainly a teaching on devekut, wrapped in a minimal narrative frame.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "שהיא כענין יציאת הנשמה"
+     ],
+     "confidence": 1,
+     "why": "Death (the soul's exit) is used as an analogy only, not as an event.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "silent prayer vs. loud ecstatic prayer",
+    "stripping off corporeality (hitpashtut ha-gashmiyut)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0203"
+}

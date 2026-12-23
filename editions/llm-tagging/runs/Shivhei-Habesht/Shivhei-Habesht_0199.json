@@ -1,0 +1,134 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht on Yom Kippur eve: he delays Kol Nidre, talks with an old priest and so removes an accusation in Heaven.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א בעי״כ קודם כל נדרי נתאספו",
+   "end_quote": "ובעז\"ה נסתמו פי המקטרגים",
+   "hasidic": true,
+   "summary_en": "On Yom Kippur eve the Besht delays Kol Nidre because of a heavenly accusation: an old priest has never had a seminal emission. The Besht talks him into desiring a nobleman's beautiful daughter until he has one, and the prayers can then ascend.",
+   "tags": [
+    {
+     "tag": "times:holidays",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Yom Kippur eve, Kol Nidre",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "נתאספו כל הקהל לבמ\"ד",
+      "ומיד הלך הרב לבהמ\"ד והתחילו להתפלל"
+     ],
+     "confidence": 3,
+     "why": "the action is set in the study house",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ולא התחיל להתפלל",
+      "שלא הי' באפשרי שיעלו תפילות למעלה"
+     ],
+     "confidence": 3,
+     "why": "the Kol Nidre prayer is delayed and the ascent of prayers is the issue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "כומר א' זקן הולך לפני הבה\"מד",
+      "התחיל הרב לדבר עמו ולשאול בשלומו"
+     ],
+     "confidence": 3,
+     "why": "the Besht converses with a priest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lust",
+     "scope": "span",
+     "quotes": [
+      "ונכנס יפיה בלבו עד שמרוב תאותו ראה קרי"
+     ],
+     "confidence": 3,
+     "why": "the priest's desire is deliberately aroused",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי הי׳ קטרוג גדול עד שלא הי' באפשרי"
+     ],
+     "confidence": 3,
+     "why": "the Besht knows of the heavenly accusation and the priest's purity",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ובעז\"ה נסתמו פי המקטרגים"
+     ],
+     "confidence": 2,
+     "why": "the Besht shields the community's prayers from the accusers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הוכרח לדבר עמו עד שראה קרי"
+     ],
+     "confidence": 2,
+     "why": "the tzaddik intercedes for the community's prayers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "וגעו כל העם בבכי'"
+     ],
+     "confidence": 1,
+     "why": "the community weeps over the delay",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "באו אנשי סגולתו אליו וסיפר להם המאורע"
+     ],
+     "confidence": 1,
+     "why": "the Besht explains the event to his close disciples",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly accusation (kitrug) blocking prayers",
+    "seminal emission (keri) as a theme",
+    "celibacy of a Christian priest as a spiritual merit"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [
+   "practice:marriage"
+  ],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0199"
+}

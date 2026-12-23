@@ -1,0 +1,109 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: on the way to the bathhouse the Besht shuns a finely dressed man and lets R. David Forkes see that the man is spiritually burnt.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א הלך הבעש״ט עם הרב מ' דוד פורקעס",
+   "end_quote": "אוד מוצל מאש בכל קצותיו אכלה האש",
+   "hasidic": true,
+   "summary_en": "Walking to the bathhouse with R. David Forkes, the Besht leaps far aside from a handsome, elegantly dressed man with curled locks, then passes his hands over R. David's eyes so that he sees the man as a brand plucked from the fire, consumed on all sides.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "דלג הבעש״ט לצדדין הרחק מאד"
+     ],
+     "confidence": 3,
+     "why": "The Besht perceives the man's hidden spiritual state.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "והעביר ידיו על עיניו ואמר ראה מי הוא",
+      "וראה שהוא אוד מוצל מאש"
+     ],
+     "confidence": 3,
+     "why": "R. David is granted a waking supernatural sight.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ראה מי הוא מה שעבר לפנינו"
+     ],
+     "confidence": 2,
+     "why": "The fine-looking man is revealed to be a sinner.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "span",
+     "quotes": [
+      "דלג הבעש״ט לצדדין הרחק מאד"
+     ],
+     "confidence": 2,
+     "why": "The tzaddik avoids a sinful man.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "קווצותיו סדורות לו תלתלים. ובבגדים נאים"
+     ],
+     "confidence": 2,
+     "why": "Fine dress and coiffed hair mark the man's worldliness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "בכל קצותיו אכלה האש"
+     ],
+     "confidence": 1,
+     "why": "Image of the man consumed by fire suggests punishment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "איש יפה תואר קווצותיו סדורות לו תלתלים"
+     ],
+     "confidence": 1,
+     "why": "Vanity of appearance is implied.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The Besht shows his companion a hidden truth.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "bathhouse setting (מרחץ) as distinct from a mikveh",
+    "transferring sight by touching the eyes"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0177"
+}

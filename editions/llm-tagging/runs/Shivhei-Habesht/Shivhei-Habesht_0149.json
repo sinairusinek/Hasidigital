@@ -1,0 +1,115 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the rabbi of Polonne shows the Besht an amulet by R. Naftali, and the Besht perceives how it was written and contrasts his own practice.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב דק\"ק פולנאי היה לו קמיע",
+   "end_quote": "בשעה שאני יושב על המטה",
+   "hasidic": true,
+   "summary_en": "The rabbi of Polonne shows the Besht an amulet written by R. Naftali; the Besht recognizes that it was written while R. Naftali was in the mikveh and fasting, and says he himself would write such an amulet after eating, while sitting on the bed.",
+   "tags": [
+    {
+     "tag": "practice:writing_amulets",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story is about the conditions under which an amulet was written.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והכיר בה הבעש״ט שנכתבה בעודו במקוה ובתענית"
+     ],
+     "confidence": 3,
+     "why": "The Besht discerns from the amulet itself how it was written.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "שנכתבה בעודו במקוה ובתענית"
+     ],
+     "confidence": 2,
+     "why": "R. Naftali wrote the amulet while fasting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "שנכתבה בעודו במקוה ובתענית"
+     ],
+     "confidence": 2,
+     "why": "R. Naftali prepared by immersing in the mikveh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:asceticism",
+     "scope": "span",
+     "quotes": [
+      "אני אכתו' קמיע כזה לאחר אכילה"
+     ],
+     "confidence": 2,
+     "why": "The Besht implicitly contrasts ascetic preparation with his own non-ascetic way.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:baal_shem",
+     "scope": "span",
+     "quotes": [
+      "קמיע מהרב רבי נפתלי"
+     ],
+     "confidence": 2,
+     "why": "R. Naftali (Katz) is a pre-Hasidic kabbalist and amulet writer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "ואמר אני אכתו' קמיע כזה לאחר אכילה"
+     ],
+     "confidence": 2,
+     "why": "The Besht implicitly asserts his superiority over R. Naftali.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:practical_kabbalah",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Amulet writing is a form of practical kabbalah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "בשעה שאני יושב על המטה"
+     ],
+     "confidence": 1,
+     "why": "Borderline: the Besht's statement may be read as a remark on simplicity rather than humility.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "contrast between ascetic preparation and the Besht's ease in holy acts (spiritual power without mortification)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0149"
+}

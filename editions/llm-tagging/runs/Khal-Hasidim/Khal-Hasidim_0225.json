@@ -1,0 +1,99 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Moshe Leib of Sasov watering thirsty calves at a fair and fleeing when he is recognized.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "דרכו בקודש היה ליסע לירידים",
+   "end_quote": "וישב לביתו לבל יוודע לאיש",
+   "hasidic": true,
+   "summary_en": "The rabbi of Sasov used to go to fairs to do kindnesses. Once he watered tied-up, thirsty calves, and a merchant who did not know him asked him to water his calves too for pay. When someone recognized him, he fled home so that no one would know.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The tale shows the tzaddik's compassion and humility.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "וימהר וילך משם וישב לביתו לבל יוודע לאיש"
+     ],
+     "confidence": 3,
+     "why": "He hides his kindness and flees when recognized.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "כאשר ראה דבר מה לגמול חסד מיהר ועשה בלי עיכוב"
+     ],
+     "confidence": 3,
+     "why": "Lovingkindness, including compassion for animals.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "וצער בעל חיים לחד מ\"ד בגמרא דאורייתא ולחד מ\"ד דרבנן"
+     ],
+     "confidence": 2,
+     "why": "The act is justified by the law against causing animals to suffer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "דרכו בקודש היה ליסע לירידים"
+     ],
+     "confidence": 2,
+     "why": "The tzaddik travels to fairs, and the story happens there.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והכיר אותו ואמר הרב הקדוש מסאסוב מה זה עושה פה"
+     ],
+     "confidence": 3,
+     "why": "The anonymous helper is revealed to be the Sasover rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:business_advice",
+     "scope": "span",
+     "quotes": [
+      "השק' נא גם העגלים שלי ואתן לך שכרך"
+     ],
+     "confidence": 1,
+     "why": "Borderline: a merchant hires him, but he gives no business advice.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "compassion for animals (tza'ar ba'alei hayyim)",
+    "anonymous / hidden kindness",
+    "fairs and markets as a setting"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0225"
+}

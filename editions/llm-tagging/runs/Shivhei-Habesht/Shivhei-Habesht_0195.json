@@ -1,0 +1,121 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: on Passover eve the Besht delays the matzah baking to talk with and honour a priest, and so averts a planned blood libel.",
+  "boundary_note": "Contains printing debris (page numbers and a running header) in the middle of the text."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א באו תלמידי הבעש״ט לביתו בע״פ",
+   "end_quote": "נעקר מלב הכומ' לעשו' זאת",
+   "hasidic": true,
+   "summary_en": "On Passover eve the Besht keeps his disciples waiting while he walks in deep thought, then spends hours talking with a priest and honouring him with Passover mead; he later explains that this uprooted the priest's plan to throw a stabbed infant near the synagogue and accuse the town's Jews.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The plot centres on the Besht averting a blood libel against the community.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "והי׳ מטיל האשמה על כל בני העיר",
+      "נעקר מלב הכומ' לעשו' זאת"
+     ],
+     "confidence": 3,
+     "why": "The Besht shields the town from the libel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ראה מרחוק את הכומר והלך אליו",
+      "הביאו לביתו והושיבו וכבד אותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht interacts at length with a Christian priest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "בע״פ אחר חצות לאפות מצת מצוה",
+      "ממזר נדקר ברחוב בה״כ בליל פסח"
+     ],
+     "confidence": 3,
+     "why": "The story is set on Passover eve.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שהכומר הי' במחשבתו להשליך ממזר נדקר"
+     ],
+     "confidence": 2,
+     "why": "The Besht knows the priest's hidden intention.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "וטרוד מאוד בעמקות המחשבה"
+     ],
+     "confidence": 2,
+     "why": "The Besht is absorbed in deep contemplation before acting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וכבד אותו במ\"ד של פסח"
+     ],
+     "confidence": 2,
+     "why": "He honours the priest with Passover mead, and this is how the decree is averted.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ושאלו ממנו התלמידים מה זה הי׳ לו"
+     ],
+     "confidence": 2,
+     "why": "The disciples learn afterwards what the puzzling conversation really meant.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "והנה התלמידים המתינו כמה שעות ונצטערו"
+     ],
+     "confidence": 1,
+     "why": "The disciples wait on the master and question him.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "blood libel (as a specific motif)",
+    "baking matzah (Passover ritual)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0195"
+}

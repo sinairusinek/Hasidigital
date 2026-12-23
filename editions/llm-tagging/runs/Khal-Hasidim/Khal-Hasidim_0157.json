@@ -1,0 +1,186 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the gravely ill son of R. Michel of Zlotchov apparently dies, his soul stands before the heavenly court, and the Besht's intercession returns it to his body.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א אצל הרב הק' מ' מיכל מזלאטשוב",
+   "end_quote": "וכשנכנס בנבלה התחיל להזיע",
+   "hasidic": true,
+   "summary_en": "While R. Michel of Zlotchov travels to protest the burning of R. Jacob Joseph of Polonne's books, his sick son seems to die. His soul is judged in the heavenly court, where his father and R. Jacob Joseph forget to plead for him. The Besht arrives and secures his release, and he is forced back into a body and revives.",
+   "tags": [
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "לקחה מלאך א׳ והוליכו להיכל א׳",
+      "רעשו כל העולמות והכריזו פנו מקום"
+     ],
+     "confidence": 3,
+     "why": "The action takes place in a heavenly palace.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:journey_to_heaven",
+     "scope": "span",
+     "quotes": [
+      "תיכף כשיצאה נשמתו לקחה מלאך א׳"
+     ],
+     "confidence": 2,
+     "why": "The boy's soul ascends while he is apparently dead, then returns.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "ותיכף בא מלאך א׳ עם ספר הזכיות",
+      "ולא היה רשות להמלאך ליכנוס בהיכל"
+     ],
+     "confidence": 3,
+     "why": "Angels lead the soul and bring the book of merits.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "היה בנו הקטן חולה עד מאוד"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik's son is the protagonist.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "וראה שב\"ד הגדול יושבים",
+      "וביקש הרב מהב\"ד שיפטירו את הנער"
+     ],
+     "confidence": 2,
+     "why": "The heavenly court holds judgment proceedings.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "הי׳ רוצים לדונו למיתה",
+      "וביקש הרב מהב\"ד שיפטירו את הנער לשלום"
+     ],
+     "confidence": 3,
+     "why": "The Besht saves the boy from a death sentence.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_nefesh",
+     "scope": "span",
+     "quotes": [
+      "וביקש הרב מהב\"ד שיפטירו את הנער לשלום"
+     ],
+     "confidence": 2,
+     "why": "The Besht averts a heavenly decree of death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "מבקש אני מעלת כבוד קדושתו שימליץ טוב עבורי"
+     ],
+     "confidence": 2,
+     "why": "The theme is the tzaddik's power to intercede in heaven.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "נפל זיעה עליו וחזרה נשמתו לגופו"
+     ],
+     "confidence": 2,
+     "why": "An apparently dead child revives.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וסבורים היו שמת הילד"
+     ],
+     "confidence": 1,
+     "why": "Apparent death; he later revives.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "כשהבריא מעט סיפר להם כל המאורע"
+     ],
+     "confidence": 1,
+     "why": "The sick child recovers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "רוצים לשרוף ספרים הקדושים של הרב מו' יעקב יוסף"
+     ],
+     "confidence": 2,
+     "why": "The burning of the Toldot books frames the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ברעש גדול ובזעקה גדולה על זה שרוצים לשרוף הספרים"
+     ],
+     "confidence": 2,
+     "why": "Opponents seek to burn Hasidic books, and the tzaddikim protest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "באיזה מדינה רוצים לשרוף ספרים הקדושים"
+     ],
+     "confidence": 1,
+     "why": "The book burning implies mitnagdic opponents.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שאל אותו יוסף מה עסקך בכאן"
+     ],
+     "confidence": 2,
+     "why": "The soul converses with departed tzaddikim in heaven.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly weighing of sins and merits (books of sins, merits, sufferings)",
+    "suffering as atonement",
+    "burning of Hasidic books",
+    "soul returned into a body (carcass)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0157"
+}

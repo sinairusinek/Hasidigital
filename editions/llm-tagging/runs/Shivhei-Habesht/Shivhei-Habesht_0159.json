@@ -1,0 +1,130 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "One narrative: a man from Mohilev, denounced to the nobleman, consults the Besht. The Besht predicts he will be arrested at some point, and he is arrested and then released.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתנו שהי' איש א׳",
+   "end_quote": "ופטר אותו לביתו לשלום",
+   "hasidic": true,
+   "summary_en": "R. Israel Shapir of Mohilev, denounced to the nobleman, detours to the Besht, who tells him not to fear but that every man must be arrested at some time. The nobleman favors him and lends him more money, but on the way home the lord of Bar arrests him and then releases him when townspeople warn that he is a powerful man.",
+   "tags": [
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "והלשינו עליו לפני השר ונסע אל השר",
+      "ולקח אותו שר העיר לתפיסה"
+     ],
+     "confidence": 3,
+     "why": "denunciation to the nobleman and arrest by the town's lord",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ובבואו אליו נשא חן בעיניו והלוה לו עוד מעות"
+     ],
+     "confidence": 2,
+     "why": "dealings with Polish nobles",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אך כל אדם צריך להיות תפוס איזה פעם"
+     ],
+     "confidence": 3,
+     "why": "the Besht's hint of arrest comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the story's arc is a prediction that comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ואמר לו הבעש״ט אל תפחד מזה"
+     ],
+     "confidence": 2,
+     "why": "the Besht reassures him and the danger passes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "a hasid is shielded from hostile authorities",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "אל תפחד מזה",
+      "ונסע אל השר בפחד"
+     ],
+     "confidence": 3,
+     "why": "his fear of the nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והטה מן הדרך אל הבעש\"ט לספר לו ענינו"
+     ],
+     "confidence": 3,
+     "why": "detours to the Besht with his request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "ולקח אותו שר העיר לתפיסה",
+      "הנח אותו כי הוא איש שיכול לרדוף אותך"
+     ],
+     "confidence": 1,
+     "why": "townspeople secure a prisoner's release, without ransom",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהלתנו"
+     ],
+     "confidence": 1,
+     "why": "framed as a tale heard from the local rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "informing/denunciation (malshinut)",
+    "Jewish credit dealings with nobles",
+    "imprisonment as an inevitable decree"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0159"
+}

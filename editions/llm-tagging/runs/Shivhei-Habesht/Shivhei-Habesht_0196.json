@@ -1,0 +1,141 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht interrupts his prayer to buy wood from a gentile and pay him generously, so as to silence a heavenly accusation against village Jews.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א התפלל הבעש״ט לפני התיבה",
+   "end_quote": "בזה נסתתמו נטתתמו טענת המקטרג",
+   "hasidic": true,
+   "summary_en": "During prayer the Besht saw a heavenly accusation against village Jews for cheating gentiles, so he stopped, bought a cartload of wood from a gentile, paid him generously and gave him liquor, and the gentile's praise of the Jews silenced the accuser.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "התפלל הבעש״ט לפני התיבה",
+      "הפסיק תפלתו והלך לרחוב"
+     ],
+     "confidence": 3,
+     "why": "the Besht leads the prayer and breaks off in the middle of it",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "וראה גוי א' מוכר עצים",
+      "בריך אלההון דיהודאי אשר יש לו עם קדוש כזה"
+     ],
+     "confidence": 3,
+     "why": "dealings with the gentile wood-seller",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ראה קיטרוג למעלה על עמב\"י"
+     ],
+     "confidence": 3,
+     "why": "he perceives the heavenly accusation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "והוצרך לסתום פי המקטרג"
+     ],
+     "confidence": 3,
+     "why": "he shields the community from the accusation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the central arc is averting a heavenly accusation against Jews",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "מה שהם מטעים בחשבון את הגוים"
+     ],
+     "confidence": 2,
+     "why": "village Jews deceive gentiles over accounts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "צוה ליתן לו י\"ש"
+     ],
+     "confidence": 2,
+     "why": "liquor given to the gentile as an extra payment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "והוליך הגוי העצים אחריו לבהמ\"ד"
+     ],
+     "confidence": 2,
+     "why": "the wood is brought to the study hall",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ושאלו התלמידים את הבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "the disciples ask and the master explains",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והשיב שבעת תפלתו ראה קיטרוג למעלה"
+     ],
+     "confidence": 2,
+     "why": "the hidden meaning of his odd act is revealed afterwards",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והוצרך לסתום פי המקטרג"
+     ],
+     "confidence": 1,
+     "why": "the tzaddik acts on behalf of the community before Heaven",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly accuser / prosecution (kitrug, mekatreg)",
+    "honesty in business with gentiles",
+    "Kiddush Hashem / gentile praising Israel"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0196"
+}

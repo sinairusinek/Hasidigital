@@ -1,0 +1,120 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht, staying over Shabbat with a tzaddik, learns from a flickering candle that his host had marital relations by its light, and explains why the host was not culpable.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי ששבת הבעש״ט אצל צדיק אחד",
+   "end_quote": "להאיר כמו הנר לבסוף",
+   "hasidic": true,
+   "summary_en": "While the Besht spends Shabbat with a certain tzaddik, the candle flickers and tells the Besht that the host had marital relations by its light; this was true, but the host was not culpable because the candle had gone out and only later relit.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הנר אומר לי ששמשת מטתך לאור הנר"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows a hidden private act.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "הנר אומר לי ששמשת מטתך"
+     ],
+     "confidence": 2,
+     "why": "The candle speaks to the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "ששמשת מטתך לאור הנר",
+      "שלא הי' חייב בדבר זה"
+     ],
+     "confidence": 3,
+     "why": "The prohibition on marital relations by candlelight.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "אלא שלא הי' חייב בדבר זה",
+      "וסבר שכבה לגמרי"
+     ],
+     "confidence": 3,
+     "why": "Culpability is excused by a legal principle: he believed the candle was out.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "ששמשת מטתך לאור הנר"
+     ],
+     "confidence": 2,
+     "why": "The couple's sexual relations are the subject.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The wife is implied, never acting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ששבת הבעש״ט אצל צדיק אחד"
+     ],
+     "confidence": 2,
+     "why": "The Besht is a guest at another tzaddik's home.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ששבת הבעש״ט אצל צדיק אחד"
+     ],
+     "confidence": 1,
+     "why": "The verb שבת may mean he spent Shabbat there, or simply that he stayed there.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והאמת כן הי' אלא שלא הי' חייב"
+     ],
+     "confidence": 1,
+     "why": "It emerges that the act was not a sin.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "inanimate objects speaking or bearing witness",
+    "sexual modesty laws (relations by candlelight)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0137"
+}

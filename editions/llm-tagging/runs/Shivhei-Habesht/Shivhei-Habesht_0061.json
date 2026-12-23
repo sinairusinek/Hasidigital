@@ -1,0 +1,196 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the rabbi and R. Ber ben Bunim travel to ransom captives, R. Pinhas keeps R. Ber for Rosh Hashanah, and R. Ber is healed and later has a daughter.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר׳' הקצין שסיפר לפני הרב",
+   "end_quote": "ונולדה לו ג״כ בת בזה השנה",
+   "hasidic": true,
+   "summary_en": "On a journey to ransom captives before Rosh Hashanah, the rabbi and R. Ber ben Bunim decline to stay with the Maggid; R. Pinhas keeps the childless R. Ber, who falls ill, recovers when called up to the Torah, and has a daughter that year who later marries R. Pinhas's son, and the rabbi also has a daughter.",
+   "tags": [
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "נסעו בשביל פ\"ש קודם ר\"ה",
+      "צריכין אנחנו לפדות את השבוי'"
+     ],
+     "confidence": 3,
+     "why": "The purpose of the journey is ransoming captives.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:redemption_of_captives",
+     "scope": "span",
+     "quotes": [
+      "ר' ישוב לביתו לפדות השבוים"
+     ],
+     "confidence": 3,
+     "why": "This tag duplicates pidyon_shvuyim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסעו לדרכם ובאו לר׳ פנחס ועיכב אותם"
+     ],
+     "confidence": 3,
+     "why": "The story turns on stays with tsaddikim met along the way.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובא להרב המגיד הגדול ורצה המגיד לעכב",
+      "ובאו לר׳ פנחס ועיכב אותם"
+     ],
+     "confidence": 2,
+     "why": "The travellers visit the Maggid and R. Pinhas on the road.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "ולא יכול לילך בר\"ה לבה״כ להתפלל",
+      "אתה תבא על ש\"ע הבע\"ל"
+     ],
+     "confidence": 3,
+     "why": "The events take place on Rosh Hashanah and Shemini Atzeret.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "חלה ר׳ בער ולא יכול לילך",
+      "ולאחר ברכה שני' חזר לאיתנו"
+     ],
+     "confidence": 3,
+     "why": "R. Ber recovers when called to the Torah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולאחר ברכה שני' חזר לאיתנו"
+     ],
+     "confidence": 2,
+     "why": "The recovery is sudden and miraculous.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "כי אין לו בנים",
+      "וגם נולד לו בת בזו השנה"
+     ],
+     "confidence": 3,
+     "why": "The childless R. Ber has a child after staying with the tsaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "וגם נולד לו בת בזו השנה",
+      "ונולדה לו ג״כ בת בזה השנה"
+     ],
+     "confidence": 3,
+     "why": "Two births are reported.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ובא ר' פנחס לביתו לקרות בתורה"
+     ],
+     "confidence": 2,
+     "why": "A Rosh Hashanah service and Torah reading take place at R. Ber's home.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ר׳ בער צריך להיות בכאן כי אין לו בנים"
+     ],
+     "confidence": 2,
+     "why": "R. Pinhas's presence on the holiday is shown to bring offspring.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "והיא הית' כלתו של ר' פנחס"
+     ],
+     "confidence": 2,
+     "why": "The daughter later marries R. Pinhas's son.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והיא הית' כלתו של ר' פנחס"
+     ],
+     "confidence": 1,
+     "why": "The children of the tsaddikim are part of the outcome.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר׳' הקצין שסיפר לפני הרב"
+     ],
+     "confidence": 2,
+     "why": "The story is framed as told before the rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "וגם נולד לו בת בזו השנה"
+     ],
+     "confidence": 3,
+     "why": "The daughters are only mentioned.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "span",
+     "quotes": [
+      "ר׳ בער צריך להיות בכאן כי אין לו בנים"
+     ],
+     "confidence": 1,
+     "why": "The implied promise of a child is fulfilled.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "being called up to the Torah (aliyah) as the means of healing",
+    "a tsaddik keeping visitors with him for the holiday"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 22,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0061"
+}

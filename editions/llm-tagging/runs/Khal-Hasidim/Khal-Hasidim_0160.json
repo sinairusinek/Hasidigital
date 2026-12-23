@@ -1,0 +1,90 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: a close follower complains to the rabbi about his business partner, expecting favour, and the rabbi answers that he loves every Jew equally.",
+  "boundary_note": "the rabbi ('לפניו') is unnamed here; identity likely given in a preceding division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פעם אחד בא לפניו אדם א' מחשוביו",
+   "end_quote": "יותר מעליך ח\"ו",
+   "hasidic": true,
+   "summary_en": "A close follower comes to complain about his partner in a dispute, expecting the tsaddik to rebuke the partner for his sake, but the tsaddik answers that his love of Israel is equal for every Jew and he will not be angrier at one than at the other.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the point is the tsaddik's virtue of equal love for all Jews",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "אהבת ישראל שוה אצלי כל אחד ואחד בשוה"
+     ],
+     "confidence": 3,
+     "why": "ahavat Yisrael as the virtue at issue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "פעם אחד בא לפניו אדם א' מחשוביו"
+     ],
+     "confidence": 2,
+     "why": "a follower comes before the tsaddik with a request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "שהיה מקורב מאוד אצלו",
+      "כי הוא חשוב גדול אצלו"
+     ],
+     "confidence": 2,
+     "why": "the follower presumes on his closeness to the master",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ולמה אקצוף עליו יותר מעליך"
+     ],
+     "confidence": 1,
+     "why": "the tsaddik refuses to be angry at the partner",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "קובל לפניו על שותפו שיש לו טענה ומענה גדולה עמו"
+     ],
+     "confidence": 2,
+     "why": "a dispute between business partners prompts the visit",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "love of Israel (ahavat Yisrael)",
+    "impartiality in judging disputes",
+    "business partnership dispute"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0160"
+}

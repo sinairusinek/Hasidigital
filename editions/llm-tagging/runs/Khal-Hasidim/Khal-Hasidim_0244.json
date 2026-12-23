@@ -1,0 +1,184 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A single wonder tale about the Hida (R. Haim Yosef David Azulai), a non-Hasidic Sephardic sage, copied from Shem ha-Gedolim he-Hadash.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה נוראה מהגאון המובהק חסידא קדישא",
+   "end_quote": "לזכרון מעשה האיש הנורא הזה",
+   "hasidic": false,
+   "summary_en": "As rabbi of Livorno, the Hida orders a kohen to divorce his wife, whom he suspects of adultery. The judges object that he has no witnesses, so he reads the sotah portion from a Torah scroll to her. She dies on the stairs with the sotah's signs, and the townspeople recognize him as a man of God.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Praise of the Hida's wonder, explicitly copied from an earlier book",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "בקובלנא על אשתו לאשר כי נסתרה עם איש אחד"
+     ],
+     "confidence": 3,
+     "why": "The suspected adultery drives the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "וכל הכתוב בהפרשה נתקיים עליה"
+     ],
+     "confidence": 3,
+     "why": "The adulteress dies with the sotah's signs",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:divorce",
+     "scope": "span",
+     "quotes": [
+      "שמע בקולי וגרש את האשה הזאת",
+      "כפי מצות התורה מוכרח הוא לגרשה"
+     ],
+     "confidence": 3,
+     "why": "He orders the kohen to divorce her",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "מאין לו מקור דין זה לשפוט בלא עדים",
+      "ולא בשמים היא"
+     ],
+     "confidence": 3,
+     "why": "The judges dispute ruling without witnesses or by holy spirit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "גם דייני העיר המובהקים ישבו שם"
+     ],
+     "confidence": 2,
+     "why": "The case is heard before the town judges",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אין זה אלא דברי נביאות",
+      "ותהי עליו רוח ה'"
+     ],
+     "confidence": 3,
+     "why": "He knows of the hidden sin without witnesses",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "לא הפסיקה לרדת עד שפניה נהפכו לירקון"
+     ],
+     "confidence": 3,
+     "why": "The sotah ordeal takes effect miraculously",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "וילינו עליו את כל העדה"
+     ],
+     "confidence": 3,
+     "why": "The judges and the wife's relatives oppose him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "עתה ידענו כי איש אלקים קדוש הוא"
+     ],
+     "confidence": 3,
+     "why": "The town belatedly recognizes his holiness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ויבהלו מאוד",
+      "ומעת הזאת יראו לגשת אליו"
+     ],
+     "confidence": 3,
+     "why": "Terror of the onlookers and fear of him afterwards",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "ומעת הזאת יראו לגשת אליו ויקר שמו"
+     ],
+     "confidence": 2,
+     "why": "Reverential awe of the sage",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "את המעלות אשר מתה עליהם בזהב"
+     ],
+     "confidence": 3,
+     "why": "The woman dies on the steps",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "וישלח ויקרא את האשה ותבא אליו"
+     ],
+     "confidence": 3,
+     "why": "The accused wife is the central figure of the ordeal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "אשר שם הי' חדר למודו ובית תפלתו"
+     ],
+     "confidence": 1,
+     "why": "His study room is the setting; study is only mentioned in passing",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sotah ordeal (reading the sotah portion)",
+    "ruling by holy spirit vs. halakhic evidence (lo ba-shamayim)",
+    "commemorative object/relic (gilded steps)",
+    "Sephardic/Italian setting (Livorno)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0244"
+}

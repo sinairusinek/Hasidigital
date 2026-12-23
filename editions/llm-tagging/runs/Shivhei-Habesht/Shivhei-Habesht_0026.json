@@ -1,0 +1,171 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative, passed down a chain of tellers, about R. Gershon (the Besht's brother-in-law) immersing in the sea from a ship, nearly drowning, and being rescued by a mysterious stranger.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל שהרב החסיד",
+   "end_quote": "משמע מיניה מי' האי טעיי' הי'",
+   "hasidic": true,
+   "summary_en": "R. Gershon sees harsh judgments hanging over his ship and jumps into the sea to immerse and cancel them. The ship sails off, he nearly drowns chasing it, and a stranger rescues him. When he looks for the man to reward him, the man cannot be found, so he concludes his rescuer was a supernatural 'Arab' figure.",
+   "tags": [
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "ורציתי לטבול לבטל הדינים",
+      "שטבלת בים בשעה שהספינה מהלכת"
+     ],
+     "confidence": 3,
+     "why": "Immersion in the sea is the central act.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שראיתי דינים על הספינה"
+     ],
+     "confidence": 3,
+     "why": "He perceives heavenly judgments over the ship.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ותיכף יצא אחד מהספינה וראה אותי והוציא אותי"
+     ],
+     "confidence": 3,
+     "why": "A miraculous rescue by someone who then vanishes.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:elijah_the_prophet",
+     "scope": "span",
+     "quotes": [
+      "ולא היה שם שום ישמעאל",
+      "משמע מיניה מי' האי טעיי' הי'"
+     ],
+     "confidence": 2,
+     "why": "The vanishing 'Arab' rescuer echoes Elijah's talmudic guise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וחפשתי אותו בכל הספינ' ולא היה שם שום ישמעאל"
+     ],
+     "confidence": 3,
+     "why": "He realizes afterwards that his rescuer was not an ordinary man.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מחמי ז\"ל",
+      "ישבתי עם ר' גרשון הנ\"ל ושאלתי אותו"
+     ],
+     "confidence": 3,
+     "why": "The story is framed by a chain of tellers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "איך הותר להעמיד עצמו בסכנה גדולה כזו"
+     ],
+     "confidence": 2,
+     "why": "The tale answers whether it was permitted to endanger himself.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "שנתיגעתי שנבעתי מאוד והתחלתי לשקוע במים"
+     ],
+     "confidence": 2,
+     "why": "He is terrified as he begins to drown.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "והשיב בשחוק ואמ׳ מה בכך"
+     ],
+     "confidence": 2,
+     "why": "He first answers the question with a jest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "והצלתי את היהודי הזה"
+     ],
+     "confidence": 1,
+     "why": "Gershon once rescued a drowning Jew in the Dniester.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ורציתי לטבול לבטל הדינים"
+     ],
+     "confidence": 2,
+     "why": "He immerses to shield the ship from the judgments over it.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story is set on his sea voyage.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "This was probably R. Gershon's voyage to the Land of Israel, though the text does not say so.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "וגם לאבד עה״ב שהוא כמעט מאבד עצמו לדעת"
+     ],
+     "confidence": 1,
+     "why": "He fears losing his share in the world to come.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sea voyage / shipboard danger",
+    "self-endangerment and suicide (מאבד עצמו לדעת) as a halakhic concern",
+    "averting harsh judgments (המתקת דינים)",
+    "swimming"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0026"
+}

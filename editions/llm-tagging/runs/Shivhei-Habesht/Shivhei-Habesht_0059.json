@@ -1,0 +1,130 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: R. Yitzhak perceives that a man's tefillin are invalid, writes him new ones, and dies shortly after.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ועוד אירע שהכיר ר' יצחק בתפילין",
+   "end_quote": "אחיו של ר׳ יוסף מקאמינקע:",
+   "hasidic": true,
+   "summary_en": "Shortly before his death, while ill and confined at home, R. Yitzhak looks at a congregant named Berekh, perceives that his lifelong tefillin are invalid (confirmed on inspection), and later writes him a new set of tefillin parchments of unequalled quality; about two hours afterwards he dies.",
+   "tags": [
+    {
+     "tag": "practice:tefillin",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Invalid tefillin and the writing of new ones are the core of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "בירך נראה לי פסול בתפילין שלך",
+      "ומצא שהם פסולין מעת כתיבתם"
+     ],
+     "confidence": 3,
+     "why": "He perceives the hidden defect just by looking at the man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "שיכתוב לו תפילין",
+      "עד שכתב לו פרשיות של תפילין"
+     ],
+     "confidence": 2,
+     "why": "R. Yitzhak acts as a scribe of tefillin; the original scribe is also mentioned",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וכמו שני שעות אחר זה מת ונפטר מעילם"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik dies at the end of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story is framed by his final illness and last act before death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ועשה מנין בביתו",
+      "ואחר התפילה היה לומד"
+     ],
+     "confidence": 2,
+     "why": "Communal prayer in his home is the setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו להגיה ומצא שהם פסולין",
+      "שלא קיים מצות תפילין כל ימיו"
+     ],
+     "confidence": 2,
+     "why": "The halakhic validity of the tefillin is at issue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "והי׳ לו מר מאוד שלא קיים מצות תפילין"
+     ],
+     "confidence": 1,
+     "why": "Berekh's bitterness at having failed to fulfil the mitzvah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "שלא קיים מצות תפילין כל ימיו"
+     ],
+     "confidence": 2,
+     "why": "He realizes belatedly that for sixty years he never fulfilled the commandment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הי׳ אחיו של ר׳ יוסף מקאמינקע"
+     ],
+     "confidence": 1,
+     "why": "Only a closing genealogical note naming his brother",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "tzaddik's last act / final mitzvah before death",
+    "exceptional holiness of the tzaddik's ritual objects (tefillin unmatched since Ezra)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0059"
+}

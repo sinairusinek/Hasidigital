@@ -1,0 +1,141 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht hearing a call while on the road, returning home and ordering a bloodletting that heals a sick man named R. Yosef.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו פ\"א נסע הבעש״ט",
+   "end_quote": "לו מים לשתות ות\"ל שהבריא",
+   "hasidic": true,
+   "summary_en": "While travelling, the Besht hears a call to go home because R. Yosef is gravely ill. Over his servants' objections he returns on Friday, immerses in the mikveh and prays, then orders a reluctant doctor to bleed the patient; the townspeople murmur against him, but the patient soon recovers.",
+   "tags": [
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ושמע מה תחזור לביתך כי ר׳ יוסף חלש"
+     ],
+     "confidence": 2,
+     "why": "The Besht hears a disembodied voice telling him to return home.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ושמע מה תחזור לביתך כי ר׳ יוסף חלש"
+     ],
+     "confidence": 2,
+     "why": "He learns of the illness at a distance by supernatural means.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט לדרך ולן במקום א׳"
+     ],
+     "confidence": 3,
+     "why": "The story begins on the Besht's journey and turns on his return from it.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ואמר להרופא להקיז לו דם",
+      "ביקשהחולה שיתנו לו מים לשתות ות\"ל שהבריא"
+     ],
+     "confidence": 3,
+     "why": "The Besht's ordered remedy heals the sick man after the doctor hesitated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "וראה שהוא חלש מאד ואשתקל מלולי'"
+     ],
+     "confidence": 2,
+     "why": "The patient is near death and has lost speech; the Besht's intervention saves him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "והלך למקוה קודם התפלה"
+     ],
+     "confidence": 3,
+     "why": "The Besht immerses in the mikveh before praying.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והלך למקוה קודם התפלה ולאחר התפלה"
+     ],
+     "confidence": 2,
+     "why": "The Besht's morning prayer is part of the sequence before he acts.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "וכל העם ריננו על הבעש״ט על הקזת הדם",
+      "והרופא לא רצה באמרו שמסוכן הוא"
+     ],
+     "confidence": 2,
+     "why": "The doctor and the townspeople oppose the Besht's decision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ות\"ל שהבריא"
+     ],
+     "confidence": 1,
+     "why": "The recovery implicitly vindicates the Besht against the murmuring crowd.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The Besht shields a man from deadly illness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as heard from the town's rabbi.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "bloodletting / medical treatment ordered by the tsaddik against a doctor's judgement",
+    "tsaddik versus physician",
+    "servants' reluctance to obey (objection without actual disobedience)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0073"
+}

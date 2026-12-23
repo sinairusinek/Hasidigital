@@ -1,0 +1,118 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short first-person memorate by R. Nahman of Horodenka about his cold-mikveh immersions and his failure to banish alien thoughts until he turned to the Besht's wisdom.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א שמעתי מר׳ נחמן מהאראדענקע שאמר",
+   "end_quote": "עד שהוכרחתי לחכמת הבעש\"ט",
+   "hasidic": true,
+   "summary_en": "R. Nahman of Horodenka recounts that as an ascetic he immersed daily in an icy mikveh and later felt no heat in a scalding room for about an hour, yet he could not free himself of alien thoughts until he had to turn to the Besht's wisdom.",
+   "tags": [
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "הלכתי בכל יום למקוה קרה"
+     ],
+     "confidence": 3,
+     "why": "Daily immersion in a cold mikveh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "הלכתי בכל יום למקוה קרה",
+      "ומצאתי המקוה חם מאוד"
+     ],
+     "confidence": 2,
+     "why": "The mikveh is the scene of the ascetic practice.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:asceticism",
+     "scope": "span",
+     "quotes": [
+      "שבדור זה לא יוכל לסבול שום אדם מקוה כזו"
+     ],
+     "confidence": 3,
+     "why": "Extreme bodily austerity of icy immersions.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:coping_with_alien_thoughts",
+     "scope": "span",
+     "quotes": [
+      "לא הייתי יכול לפטור מן מחשבות זרות"
+     ],
+     "confidence": 3,
+     "why": "His struggle against alien thoughts is the point of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "ואעפ״כ לא הייתי יכול לפטור מן מחשבות זרות"
+     ],
+     "confidence": 1,
+     "why": "His ascetic remedy failed against alien thoughts. The failure is his own, not a tsaddik's remedy.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "עד שהוכרחתי לחכמת הבעש\"ט"
+     ],
+     "confidence": 2,
+     "why": "Only the Besht's wisdom succeeds where self-mortification failed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Implies he was drawn to the Besht after his own ascetic path failed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולא הרגשתי החמימות לערך שעה"
+     ],
+     "confidence": 1,
+     "why": "Not feeling the near-burning heat suggests a wondrous insensibility.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר׳ נחמן מהאראדענקע שאמר"
+     ],
+     "confidence": 1,
+     "why": "The text is framed as an oral report from a named hasid.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Hasidic critique of the pre-Hasidic ascetic (hasid gadol) path compared with the Besht's method"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0094"
+}

@@ -1,0 +1,150 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "One narrative, told by R. Meir and passed on by R. Zelig: the Besht takes R. Meir to Brody, gives away the only gold coin he receives, and still brings money home.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר' זעליג דק\"ק לעטשוב שהלך בדרך",
+   "end_quote": "וכן הי' שהביא ממון לביתו",
+   "hasidic": true,
+   "summary_en": "R. Meir recounts that the Besht took him to Brody, where the Besht gave away the single gold coin a wealthy man had given him, to the men of the Kloiz (on which he saw the Shekhinah resting) and to the poor; when the anxious Meir objected, the Besht said they need not worry while he lived, and indeed he brought money home.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "והמותר י\"ב זהובים תחלקו לעניים",
+      "י\"ב זהובים תתי לאנשי הקלוז"
+     ],
+     "confidence": 3,
+     "why": "The Besht gives away his only coin as alms.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט לק\"ק בראד",
+      "ואמר מאיר שב עמי על העגלה"
+     ],
+     "confidence": 3,
+     "why": "The story turns on the Besht's journey to Brody and his stay at the inn there.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The tale illustrates the Besht's generosity and his trust in God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Generosity and trust in God are the point of the tale.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שאמר שראה השכינה שורה על הקלוז"
+     ],
+     "confidence": 2,
+     "why": "The Besht sees the Shekhinah resting on the Kloiz.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "אנחנו נלך לבהמ״ד",
+      "שראה השכינה שורה על הקלוז"
+     ],
+     "confidence": 2,
+     "why": "The Kloiz and the study hall are places in the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "והי' יושב אצל הרב וסיפר לפניו"
+     ],
+     "confidence": 2,
+     "why": "The tale is framed as one R. Meir told R. Zelig.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "תדע נאמנה כל זמן שאני חי אין לנו מה לדאוג",
+      "וכן הי' שהביא ממון לביתו"
+     ],
+     "confidence": 2,
+     "why": "The Besht's assurance comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ואמר מאיר שב עמי על העגלה"
+     ],
+     "confidence": 2,
+     "why": "R. Meir accompanies the Besht as his attendant and disciple.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נמס לבי בקרבי כי ידעתי שאין לו",
+      "והייתי מצטער למה לא לקחתי"
+     ],
+     "confidence": 1,
+     "why": "R. Meir is anxious about money for the journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "והי׳ מתאכסן אצל שוחט"
+     ],
+     "confidence": 1,
+     "why": "A shochet appears in the frame only, as R. Zelig's host.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The Besht is indifferent to holding on to money.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "trust in God (bitachon)",
+    "Shekhinah resting on a place",
+    "chain of transmission for the story"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0089"
+}

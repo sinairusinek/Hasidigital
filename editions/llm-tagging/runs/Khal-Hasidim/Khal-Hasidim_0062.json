@@ -1,0 +1,313 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative. The Besht in Slutsk detects that a shochet deliberately damaged his knife. He escapes the angry town miraculously, and his disciple R. Leib of Polnoye later exposes the shochet. The story is framed as a correction of the version in Shivhei ha-Besht.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה המבואר בשבחי בעש״ט מהבעש״ט אשר",
+   "end_quote": "חתיכת עץ תולה כמעט באויר ממש",
+   "hasidic": true,
+   "summary_en": "In Slutsk a shochet nicks his knife to test the Besht, who smells carrion in the Sabbath soup. When the townsfolk and the duchess lock him in, he escapes through the gate by contraction of the road. His disciple R. Leib of Polnoye then exposes the shochet in incest with his daughter, the shochet confesses, and the town comes to recognize the Besht's holiness.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the shochet is the antagonist",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:ritual_slaughtering",
+     "scope": "span",
+     "quotes": [
+      "ותיכף צוה שיראו לו הסכין מהשו\"ב",
+      "דפק את הסכין בהסטראקעס של הקאפטין שלו"
+     ],
+     "confidence": 3,
+     "why": "knife inspection and a deliberately invalid slaughter",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ועתה אומר כי הוא נבילה לא טריפה",
+      "אשר הי' יכולים להעיד זה עפ\"י דת"
+     ],
+     "confidence": 2,
+     "why": "status of the meat and legally valid testimony",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "ושלח את הרב הק' המוכיח ר׳ ליב מפולנאי"
+     ],
+     "confidence": 3,
+     "why": "the Mokhiah of Polnoye acts as the preacher",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ויסע הרב המוכיח לסלוצק ודרש שם שלשה שבתים"
+     ],
+     "confidence": 2,
+     "why": "he preaches sermons in Slutsk",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והריח בו ואמר שמריח ריח של נבילה"
+     ],
+     "confidence": 3,
+     "why": "the Besht detects the invalid meat supernaturally",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:contraction_of_the_road",
+     "scope": "span",
+     "quotes": [
+      "ויסע משם בקפיצת הדרך לביתו"
+     ],
+     "confidence": 3,
+     "why": "explicit kefitzat ha-derekh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונגנבה השער עם הפצימים ונסעו והשומרים לא ראו מאומה",
+      "כי היתה קשורה בו ככלב"
+     ],
+     "confidence": 3,
+     "why": "the gate is carried off unseen; the shochet is miraculously stuck to his daughter",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "והנה הוא בא על בתו",
+      "גררו לו עבירות ניאוף"
+     ],
+     "confidence": 3,
+     "why": "incest and adultery by the shochet",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "והשוחט לא הודה על רשעתו כי ירא"
+     ],
+     "confidence": 3,
+     "why": "the shochet deceives the Besht and the town",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ולא הי' יכול לפרוש ממנה בשום אופן"
+     ],
+     "confidence": 3,
+     "why": "his sin is exposed as a punishment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "וסחבוהו לבהכנ\"ס והגידו לכל הקהל אשר ראו"
+     ],
+     "confidence": 2,
+     "why": "public exposure in the synagogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ולאנשי הקהילה חרה מאוד"
+     ],
+     "confidence": 2,
+     "why": "the shochet and the community are angry",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "ויצו ליקח אותה מעל השולחן"
+     ],
+     "confidence": 1,
+     "why": "forbidden meat is removed from the table",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the Besht is in conflict with the shochet and the community",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "עד אשר החם את לבבם כולם כאחד כי הוא צבוע"
+     ],
+     "confidence": 2,
+     "why": "hostile townspeople oppose the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "וילכו אנשי העיר להדוכסית",
+      "ישברו הדלתות ע\"י ערלים"
+     ],
+     "confidence": 2,
+     "why": "the duchess, the gentile servant and the gentiles who break the door",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "ותשלח הדוכסה ותסגור את שערי הגבירה במסגר"
+     ],
+     "confidence": 2,
+     "why": "the duchess uses her power against the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ונתודע למפרע כל המעשים אשר הגיד כי הריח ריח נבלה"
+     ],
+     "confidence": 3,
+     "why": "the town realizes afterwards that the Besht was right",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "אנכי אין אני אפי׳ מקטני תלמידיו"
+     ],
+     "confidence": 2,
+     "why": "the disciple acts on the master's mission",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "תדעו מי הוא הבעש״ט",
+      "ודעו וראו כי כל דבריו קודש המה"
+     ],
+     "confidence": 2,
+     "why": "proclamation of the tzaddik's authority",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הנה הבעש\"ט כאשר הי' בסלוצק אצל הנגיד ר׳ שמואל"
+     ],
+     "confidence": 3,
+     "why": "the story turns on the Besht's stay in Slutsk",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ואח״כ לסעודת ליל ש״ק באו כל חשובי העיר"
+     ],
+     "confidence": 3,
+     "why": "the key scene is the Sabbath meal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:music",
+     "scope": "span",
+     "quotes": [
+      "וזמרו זמירות ואכלו דגים"
+     ],
+     "confidence": 1,
+     "why": "zemirot sung at the meal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "והאמת כי אשתו טובעלע הפציר' את בעלה",
+      "אשר היתה בכעס בעת ההיא עם הגבירה"
+     ],
+     "confidence": 3,
+     "why": "Tovele brings about the visit; the duchess acts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "הפצירה בו אשתו ונעתר לבקשתה"
+     ],
+     "confidence": 2,
+     "why": "Tovele's urging sets off the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "the hostile town is brought to recognize the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ואנכי שמעתי ברור המעשה מתחילה ועד סוף"
+     ],
+     "confidence": 1,
+     "why": "frame of oral transmission correcting Shivhei ha-Besht",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "source criticism / correction of an earlier printed version (Shivhei ha-Besht)",
+    "incest",
+    "testing the tzaddik",
+    "local memorial relic (the lintel still visible)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 33,
+  "quotes_not_found": 1
+ },
+ "id": "Khal-Hasidim_0062"
+}

@@ -1,0 +1,395 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "One long biographical narrative about R. Shneur Zalman of Liadi: his youth, the dispute with the Vilna Gaon, Avigdor's denunciation, the arrest, the episodes in prison, R. Leib's mission in Vilna and the release on 19 Kislev. It contains many episodes but forms a single continuous story.",
+  "boundary_note": "Ends with an announcement that the second arrest and the stories of his son and disciple follow; a later division may continue the saga."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עתה נכתוב תולדות האיש אלקים קדוש",
+   "end_quote": "ותבין אנה ירמזון מילי)",
+   "hasidic": true,
+   "summary_en": "After the youth of R. Shneur Zalman and the rise of the mitnagdic dispute, the informer Avigdor has him arrested and taken to Petersburg, where he shows wisdom and wonders before ministers and the Tsar Paul, while R. Leib, the Gaon's nephew, secures an honest translation of his written defense, leading to his release on 19 Kislev, which becomes a festival.",
+   "tags": [
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole story turns on his denunciation, arrest and interrogation by the Tsar's officials.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ונבאר התחלות הריב אשר נתגלגלה אז בין תלמידי הרה\"מ ממעזריטש",
+      "וילשין לפני הקיסר פאוויל בעצמו את ארבעה גדולים"
+     ],
+     "confidence": 3,
+     "why": "Conflict with the Vilna Gaon, Avigdor and the mitnagdim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ונתרבה המחלוקות מאוד",
+      "וילשין לפני הקיסר פאוויל בעצמו את ארבעה גדולים"
+     ],
+     "confidence": 3,
+     "why": "Avigdor and the mitnagdim act against the Hasidim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "השר הממונה על המבצר (שהי׳ יעניראל גדול)",
+      "וימאן הדירעקטר לקחת מידם"
+     ],
+     "confidence": 3,
+     "why": "His dealings with the prison commander, the sergeant and the translator-director.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "כי אביגדור בדה שקרי׳ מלבו על הרב",
+      "וירק האיש ויקללם ויאמ' ח\"ו כי תחשדני לזאת"
+     ],
+     "confidence": 3,
+     "why": "Avigdor slanders him; R. Leib deceives the Gaon's circle while acting as a spy.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "נסע תלמידו הקדוש ר׳ אהרן הלוי זצ״ל לאסוף מעות עבורו"
+     ],
+     "confidence": 3,
+     "why": "Money is collected and bribes are paid to free the imprisoned rebbe.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:redemption_of_captives",
+     "scope": "span",
+     "quotes": [
+      "נסע תלמידו הקדוש ר׳ אהרן הלוי זצ״ל לאסוף מעות עבורו"
+     ],
+     "confidence": 3,
+     "why": "Duplicate of pidyon_shvuyim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "והרב היה לבוש תפילין אז ופתח החלון",
+      "נפל בדעתו לשנות הקשר של תפילין שלו"
+     ],
+     "confidence": 3,
+     "why": "The power of his tefillin; the Habad tefillin knot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ותיכף נפל הסרדיוט הנשלח אחרי' מהמדרכה ושבר רגלו אחת",
+      "ומיד נשברו אופני העגלה"
+     ],
+     "confidence": 3,
+     "why": "The sergeant falls; the wagon wheels break before Shabbat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "והתחיל ליסע אתו בשבת",
+      "ובליל ש״ק ראו כי רקדו האנשים בלילה"
+     ],
+     "confidence": 2,
+     "why": "The Shabbat travel episode; the Shabbat-night dancing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "כי הלכה א׳ מהלכות שבת היה רפויה בידו",
+      "כי בשולי עכו״ם שאסרו לנו חז\"ל לא אוכל",
+      "כי הי׳ איזה שו\"ת מנידון ריאה אחת"
+     ],
+     "confidence": 3,
+     "why": "Points of Shabbat law, food cooked by gentiles, and the ruling on the lung.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "כי בשולי עכו״ם שאסרו לנו חז\"ל לא אוכל"
+     ],
+     "confidence": 2,
+     "why": "He refuses forbidden food in prison.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "וע\"ז אמר הרב אח״כ הלצה"
+     ],
+     "confidence": 3,
+     "why": "His jest about the wheels.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:dance",
+     "scope": "span",
+     "quotes": [
+      "ובליל ש״ק ראו כי רקדו האנשים בלילה",
+      "ודרכם הי׳ לפזז ולרקד בעת תפילתם"
+     ],
+     "confidence": 3,
+     "why": "The Hasidim dance during prayer in Mezritch.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ובת הבעש\"ט מרת אדל ז\"ל",
+      "ותוליכהו אחותו לבהמ״ד של הגאון"
+     ],
+     "confidence": 3,
+     "why": "Adel and R. Leib's sister act in small roles.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ויולד האיש לעת זקנתו שני בנים",
+      "ובת הבעש\"ט מרת אדל ז\"ל"
+     ],
+     "confidence": 2,
+     "why": "His father and brother; the Besht's daughter.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "רצה לכתת הבחור ש\"ז רגליו לק\"ק מעזריטש"
+     ],
+     "confidence": 3,
+     "why": "He journeys to the Maggid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ללמוד יום ולילה בעמידה",
+      "גמר את כל הש\"ס עם כל המפרשים"
+     ],
+     "confidence": 3,
+     "why": "His devotion to Torah study.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "כי היום היה אצלי הבעש״ט הקדוש ומורי הרב המגיד הק'",
+      "אמר אליו מורו הרה\"מ ז\"ל ר' זלמן עשה לי קשר"
+     ],
+     "confidence": 2,
+     "why": "His bond with the Maggid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והרגיש הרב תיכף ועשה לו הכבוד השייך להקיסר",
+      "כי ביום מאירים י\"ב צירופי הויה ולילה י\"ב צירופי אדוני"
+     ],
+     "confidence": 2,
+     "why": "He knows the disguised Tsar and the exact hour without a clock.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "כי ביום מאירים י\"ב צירופי הויה ולילה י\"ב צירופי אדוני"
+     ],
+     "confidence": 2,
+     "why": "He tells the hour by the combinations of divine names.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויגער בו פאוויל ויכחש לו ויאמר איני קיסר"
+     ],
+     "confidence": 2,
+     "why": "The disguised emperor is unmasked.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "כי היום היה אצלי הבעש״ט הקדוש ומורי הרב המגיד הק'"
+     ],
+     "confidence": 3,
+     "why": "The dead Besht and Maggid visit him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "כי היום היה אצלי הבעש״ט הקדוש ומורי הרב המגיד הק'"
+     ],
+     "confidence": 2,
+     "why": "A waking vision of the departed masters.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "וירא והנה קאחיל אחת מהתנור רועדת"
+     ],
+     "confidence": 2,
+     "why": "The tile and the chair tremble after the visitation.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "פעם אחד בא אליו הר\"ש הנ\"ל בחג השבועות",
+      "ואנשי שלומו קבעו את יום י\"ט כסליו ליו״ט"
+     ],
+     "confidence": 3,
+     "why": "The Shavuot visitation; the founding of 19 Kislev.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ואמרתי להם מאמר מה שקבלתי ממורי על הפטורה"
+     ],
+     "confidence": 2,
+     "why": "He delivers Torah before the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ובכה הרב ואמר כי בעיתותיו יהיה ישרא׳ נתוני' בצר׳"
+     ],
+     "confidence": 2,
+     "why": "He predicts suffering in the days of the Tsar's son.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:recitation_of_psalms",
+     "scope": "span",
+     "quotes": [
+      "בעת אשר הרב אמר תהלים והגיע לפסוק פדה בשלום נפשי"
+     ],
+     "confidence": 3,
+     "why": "His release arrives while he recites Psalms.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וירא מאוד לנפשו פן יענש",
+      "אבדנו כולנו אבדנו כי הקיסר הולך אליך"
+     ],
+     "confidence": 2,
+     "why": "The sergeant and the prison commander are afraid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:resisting_temptation",
+     "scope": "span",
+     "quotes": [
+      "וימאן הדירעקטר לקחת מידם"
+     ],
+     "confidence": 2,
+     "why": "The director refuses the mitnagdim's bribe.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The 1798 arrest of the Alter Rebbe under Paul I.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story displays his wisdom, faith and self-sacrifice.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ובחרו את החסיד המפורסם ר' שאול מסיראטשינע"
+     ],
+     "confidence": 2,
+     "why": "Hasidim work together for his release.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "ולעשות בו משתה ושמחה"
+     ],
+     "confidence": 1,
+     "why": "The festive celebration of his release.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "imprisonment / interrogation",
+    "informer (moser) and denunciation",
+    "bribery",
+    "translation of a defense document",
+    "espionage among the opponents",
+    "origin of the 19 Kislev festival"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 49,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0174"
+}

@@ -1,0 +1,189 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Gershon of Kutov in Jerusalem leading the prayers on a public fast for rain and stopping the penitential prayers out of fear of pride.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מפי מ״מ הנ' פעם א׳",
+   "end_quote": "רצופי' לאחר זה וכן היה",
+   "hasidic": true,
+   "summary_en": "On a fast for rain in Jerusalem, R. Shalom from the Maghreb asks R. Gershon to lead the prayers. R. Gershon loses his voice while preparing his sermon, then recovers it. He recites only the opening of the penitential prayers and stops, explaining that more would bring rain at once and he feared pride. He predicts rain in two or three days, and so it happens.",
+   "tags": [
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Set in Jerusalem",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "גזר ר׳ שלם מארץ המערב תענית על הגשמי' בירושלי'"
+     ],
+     "confidence": 1,
+     "why": "A public fast for drought frames the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "תענית על הגשמי' בירושלי'"
+     ],
+     "confidence": 2,
+     "why": "A public fast day is the setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "שהוא יתפלל לפני התיבה",
+      "התחיל לאמר סליחות ואמר הפתיח'"
+     ],
+     "confidence": 3,
+     "why": "He leads the prayers and the penitential prayers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "והי' מכין את עצמו לדרוש"
+     ],
+     "confidence": 2,
+     "why": "The custom of words of rebuke and his preparation of a sermon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "ויראתי מגסות רוח לכן לא התפללתי"
+     ],
+     "confidence": 3,
+     "why": "He holds back so as not to become proud",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ויראתי מגסות רוח"
+     ],
+     "confidence": 2,
+     "why": "Pride is the danger he avoids",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ויראתי מגסות רוח"
+     ],
+     "confidence": 1,
+     "why": "He fears falling into pride",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The point is to show his humility",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי בפתיחה היתה תפלתי שגורה בפי והרגשתי"
+     ],
+     "confidence": 2,
+     "why": "He senses that his prayer has been accepted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "כי יודע אני שירדו גשמים ב׳ או ג' ימים",
+      "וכן היה"
+     ],
+     "confidence": 3,
+     "why": "He predicts the rain and it comes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story ends on a prediction that comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ירדו גשמים ב׳ או ג' ימים רצופי'"
+     ],
+     "confidence": 2,
+     "why": "Rain comes in answer to his prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אמר לבנו ר׳ ליב הנ\"ל",
+      "ושאל אותו בנו ר' ליב הנ\"ל"
+     ],
+     "confidence": 3,
+     "why": "His son R. Leib acts in the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ר׳ שלם מארץ המערב",
+      "ור׳ שלום בבה״מ שלו במקומו"
+     ],
+     "confidence": 1,
+     "why": "He interacts with a non-Hasidic Sephardi kabbalist",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "והרגשתי אם אמרתי עוד סליחות ירדו גשמים תיכף"
+     ],
+     "confidence": 1,
+     "why": "An inner disclosure about the power of his prayer",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "praying for rain / ending a drought",
+    "losing and regaining one's voice",
+    "customs of the Jerusalem community (Sephardi practice)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0028"
+}

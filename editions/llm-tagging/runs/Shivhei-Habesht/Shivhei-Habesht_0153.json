@@ -1,0 +1,80 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A very short memorate reported in the author's chain of transmission: the Besht saw the angel Hadarniel. It is a minimal event, with no wider plot.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "גם שמעתי מהרב הנ\"ל שראה הבעש״ט",
+   "end_quote": "בהר סיני כאמור בזוהר הקדוש",
+   "hasidic": true,
+   "summary_en": "The author heard from the aforementioned rabbi that the Besht saw the angel Hadarniel, whom Moses met during his ascent at Sinai according to the Zohar.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "ראה הבעש״ט את המלאך הדרניאל"
+     ],
+     "confidence": 3,
+     "why": "The angel Hadarniel is the object of the vision",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "ראה הבעש״ט את המלאך הדרניאל"
+     ],
+     "confidence": 3,
+     "why": "The Besht sees a supernatural being",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ראה הבעש״ט את המלאך הדרניאל"
+     ],
+     "confidence": 2,
+     "why": "He sees what others cannot see",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "ראה הבעש״ט את המלאך הדרניאל"
+     ],
+     "confidence": 1,
+     "why": "Seeing the angel is a form of supernatural disclosure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "כאמור בזוהר הקדוש"
+     ],
+     "confidence": 1,
+     "why": "The Zohar's angelology frames the account",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Comparison of the Besht with Moses (Moses' ascent at Sinai)",
+    "Chain of oral transmission (שמעתי מהרב)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 5,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0153"
+}

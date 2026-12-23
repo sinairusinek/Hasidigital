@@ -1,0 +1,297 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative, told through a chain of tellers, about R. Meir of Suwałki. He joins R. Shlomo of Karlin, burns forbidden writings on the order of R. Levi Yitzhak of Pinsk, and later meets the hidden tzaddik R. Leib Sarahs in a forest.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עתה נספר אחת אשר סיפר החסיד המפורסם",
+   "end_quote": "שמעתי והצעתי לפני הקורא",
+   "hasidic": true,
+   "summary_en": "Rich young scholar R. Meir runs away to R. Shlomo of Karlin, and his family disown him and his wife. When his sons fall ill, R. Levi Yitzhak of Pinsk tells him this is punishment for keeping the writings of a certain heretic. He burns them, his son recovers and he grows rich. Later he recognises a beggar who is strict about challah as the hidden tzaddik R. Leib Sarahs, who reveals himself and blesses him.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "וישער ר\"מ בדעתו אולי הוא מהנסתרים",
+      "ויאמר לו הזקן אנכי ליב בן שרה"
+     ],
+     "confidence": 3,
+     "why": "R. Leib Sarahs disguised as a beggar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "span",
+     "quotes": [
+      "ויאמר לו הזקן אנכי ליב בן שרה"
+     ],
+     "confidence": 3,
+     "why": "the hidden tzaddik reveals himself to R. Meir",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "כי לא איש פשוט הוא הזקן הזה"
+     ],
+     "confidence": 2,
+     "why": "R. Meir realises the beggar is not what he seems",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:secret_texts",
+     "scope": "span",
+     "quotes": [
+      "וזה לך עונש אשר אתה מחזיק תחת ידיך כתבים",
+      "ועשה להב גדול מכל הכתבים עדכי נתבערו מן העולם"
+     ],
+     "confidence": 3,
+     "why": "forbidden manuscripts he treasured and then burned",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:sabbatai_zevi",
+     "scope": "span",
+     "quotes": [
+      "לתקן את אשר עוות האיש ההוא אשר ממנו נובעים הכתבים"
+     ],
+     "confidence": 1,
+     "why": "the writings of an unnamed heretic are probably Sabbatean",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "הנה בנך אחד כבר מת והשני הוא חולה גדול"
+     ],
+     "confidence": 3,
+     "why": "the son's death is punishment for keeping the writings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וזה לך עונש אשר אתה מחזיק תחת ידיך כתבים"
+     ],
+     "confidence": 3,
+     "why": "the Pinsk rabbi knows about the writings and the son's death without being told",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "כאשר תתם על האש אשר על האח יתרפא בנך"
+     ],
+     "confidence": 3,
+     "why": "the promised recovery and wealth come true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ומצא את אשתו ובנו בריא אולם"
+     ],
+     "confidence": 2,
+     "why": "the son recovers after the writings are burned",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "הנה בנך אחד כבר מת"
+     ],
+     "confidence": 2,
+     "why": "one son's death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ועל כן שמע לקולו ועשה מהרה את אשר",
+      "לקיים הלאו דלא תסור וכל אשר יגידו לך"
+     ],
+     "confidence": 2,
+     "why": "obedience to the tzaddik as a duty",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובא לקארלין מקום משכן כבודו של הרב הקדוש"
+     ],
+     "confidence": 3,
+     "why": "he runs away to find a true rebbe",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_advent",
+     "scope": "span",
+     "quotes": [
+      "ותהלה לאל מצאתי את אשר בקשתי"
+     ],
+     "confidence": 2,
+     "why": "his first finding of the Karliner",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "איעצך לך נא להרב מפינסק"
+     ],
+     "confidence": 3,
+     "why": "his own rebbe sends him to the Pinsk rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "וישב הר\"ר מאיר עוד כששה שבועות בקארלין",
+      "ונתן לו עצה מה לעשות"
+     ],
+     "confidence": 2,
+     "why": "R. Meir's bond with R. Shlomo of Karlin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "כששמעם אשר נתהוה חסיד נדרו הנאה ממנו"
+     ],
+     "confidence": 3,
+     "why": "his non-Hasidic family disown him for becoming a hasid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:divorce",
+     "scope": "span",
+     "quotes": [
+      "וחותנו הפציר בבתו שתקבל גט ממנו"
+     ],
+     "confidence": 2,
+     "why": "the father-in-law presses for a divorce",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "ותכתוב אז מכתב לבעלה מכל הקורות"
+     ],
+     "confidence": 2,
+     "why": "the abandoned wife's loyalty and her letter",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "והיתה מתפרנס ממעשה ידיה מלאכת התפירה",
+      "וילך לבעלת הבית וישאל אותה האם הפרשתם חלה"
+     ],
+     "confidence": 3,
+     "why": "the wife, the innkeeper's wife and the daughter-in-law act in small roles",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "הבין כי עבו\"ז לא רצה הזקן לאכול מלחמם"
+     ],
+     "confidence": 3,
+     "why": "bread from which challah was not separated",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "ויתן לו ר' מאיר לחם בלא כסף"
+     ],
+     "confidence": 2,
+     "why": "he gives the beggar bread for free",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "ויעמוד לפוש בקרעטשמע אחת"
+     ],
+     "confidence": 1,
+     "why": "the inn family's lapse over challah drives the episode",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "הולך לבדו ביער ומתחבא מאתנו"
+     ],
+     "confidence": 2,
+     "why": "the hidden tzaddik withdraws alone into the forest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "span",
+     "quotes": [
+      "נסע ר\"מ הנ\"ל לאה״ק"
+     ],
+     "confidence": 2,
+     "why": "in old age he moves to the Holy Land",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "אשר סיפר החסיד המפורסם ר' מאיר מבארדיטשוב לפני",
+      "ומהאיש ששמע מר' מאיר הנ\"ל שמעתי"
+     ],
+     "confidence": 2,
+     "why": "the tale is framed as told before R. Moshe of Savran",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "והיה לומד בישיבת הגאון מסוואלק"
+     ],
+     "confidence": 1,
+     "why": "only mentioned as his background",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "renouncing family wealth for Hasidism",
+    "hidden tzaddik's mission to repair a dead heretic's soul",
+    "chain-of-transmission frame"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 32,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0168"
+}

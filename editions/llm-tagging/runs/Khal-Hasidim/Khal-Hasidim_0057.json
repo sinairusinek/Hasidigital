@@ -1,0 +1,215 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht rescues a toll-keeper who lost his lease from the nobleman, who had taken the toll-keeper's son prisoner.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי שהי' מוכסין אחד סמוך לק\"ק מעזיבוז",
+   "end_quote": "עגלה עם כל מיני קמחים ועופות",
+   "hasidic": true,
+   "summary_en": "A toll-keeper loses his lease to a rival bidder and goes to the Besht against the nobleman's order. The rival denounces him as having gone to a sorcerer, so the nobleman imprisons his son. The Besht immerses in a river and sends the man home to the fortress. The frightened nobleman releases the son and expels the family, then complains to the Medzhybizh commissar, who warns him to appease the Besht, which he does with gifts.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "שהי' מוכסין אחד סמוך לק\"ק מעזיבוז",
+      "ונתן הוספה על הארענדע"
+     ],
+     "confidence": 2,
+     "why": "lessee/toll-keeper (arendar)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ונשאר חייב להאדון דכפר הנ\"ל",
+      "וכשראה אותו האדון מן החלון נתפחד"
+     ],
+     "confidence": 3,
+     "why": "nobleman as antagonist",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "שלח האדון אגרת להקאמיסאר דק\"ק מעזיבוז"
+     ],
+     "confidence": 2,
+     "why": "complaint to the commissar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "הלשין עליו אצל האדון באמרו שנסע למכשף",
+      "בקובלנא רבא על הבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "informer and the nobleman against the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "ולקח את בנו לתפיסה",
+      "וגירש את בנו מן התפיסה"
+     ],
+     "confidence": 3,
+     "why": "the imprisoned son is freed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אעפ\"כ נסע המוכסן העבר להבעש״ט",
+      "ונסע אחריו לעיר קאמינקע ולא מצאו"
+     ],
+     "confidence": 3,
+     "why": "journey to the Besht with a request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כי הוא היה בק\"ק קאמינקע",
+      "ונסע אחריו והשיגו בדרך"
+     ],
+     "confidence": 2,
+     "why": "the encounter happens while the Besht is on the road",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ובדרך ראה הבעש\"ט שתפס האדון את בנו לתפיסה"
+     ],
+     "confidence": 3,
+     "why": "the Besht sees at a distance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "ובאו אל נהר אחד וטבל בו"
+     ],
+     "confidence": 3,
+     "why": "immersion in a river",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the Besht shields the man from the nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the central arc is protection from a hostile noble",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "שנסע למכשף לעשות לך כישוף",
+      "באשר שאתה מחזיק בעיר שלך מכשף"
+     ],
+     "confidence": 2,
+     "why": "the Besht is accused of sorcery",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נתפחד פן יזיק לו בכשפיו"
+     ],
+     "confidence": 3,
+     "why": "the nobleman is afraid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "וכעס עליו האדון ולקח את בנו"
+     ],
+     "confidence": 2,
+     "why": "the nobleman's anger",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "הלשין עליו אצל האדון באמרו שנסע למכשף"
+     ],
+     "confidence": 2,
+     "why": "false denunciation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "שלא יניחו אותו ליסע מכפר הלז לשום מקום אעפ\"כ נסע"
+     ],
+     "confidence": 2,
+     "why": "defies the nobleman's travel ban",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ואם לא תפייסו תענש מן השמים"
+     ],
+     "confidence": 1,
+     "why": "warning about the Besht's power",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי שהי' מוכסין אחד"
+     ],
+     "confidence": 1,
+     "why": "framed as a heard report",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "informing (malshinut) by a rival Jew",
+    "loss of a lease through outbidding (hasagat gevul)",
+    "tzaddik perceived as a sorcerer by non-Jews",
+    "appeasement gift from a nobleman to the tzaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 23,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0057"
+}

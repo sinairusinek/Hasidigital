@@ -1,0 +1,159 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative, told by R. Meir via R. Zelig, about travelling with the Besht to Brody, where the Besht gives away his only gold coin and then earns money from healing.",
+  "boundary_note": "Trailing page numbers and the running head 'מעשה שבחי הבעש״ט כה' are print artifacts."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר׳ זעליג דק\"ק לעטשוב שהלך בדרך",
+   "end_quote": "עד שהביא ממון",
+   "hasidic": true,
+   "summary_en": "R. Meir recalls riding with the Besht to Brody. Though the Besht had no money, he gave away a rich man's gold coin to the kloyz scholars and the poor, saying that as long as God lives there is nothing to worry about, and afterwards people came to him for remedies wherever he went.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "והמותר י״ב זהוב' תחלקו לעניים"
+     ],
+     "confidence": 3,
+     "why": "The Besht gives the gold coin to the poor and the kloyz.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story illustrates the Besht's trust in God and his generosity.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "כל זמן שהי״ת חי אין לנו מה לדאוג"
+     ],
+     "confidence": 3,
+     "why": "Trust in God (bitachon).",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט לק\"ק בראד"
+     ],
+     "confidence": 3,
+     "why": "The plot follows the Besht's journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "התחילו לילך אצלו בני העיר אחר רפואות"
+     ],
+     "confidence": 2,
+     "why": "People seek remedies from him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "והי׳ יושב אצל הרב וסיפר לפניו"
+     ],
+     "confidence": 2,
+     "why": "The story is framed as told by R. Meir.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "והוא התאכסן אצל שוחט"
+     ],
+     "confidence": 1,
+     "why": "The narrator lodges with a shochet; a minor role.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "אנחנו נלך לבהמ\"ד",
+      "ראה השכינה שורה על הקלוז"
+     ],
+     "confidence": 2,
+     "why": "The beit midrash and kloyz of Brody.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שאמר שראה השכינה שורה על הקלוז"
+     ],
+     "confidence": 2,
+     "why": "The Besht sees the Shekhinah resting on the kloyz.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נמס לבי בקרבי כי ידעתי"
+     ],
+     "confidence": 1,
+     "why": "R. Meir is anxious about the lack of money.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "מאיר שב עמי על העגלה"
+     ],
+     "confidence": 2,
+     "why": "R. Meir accompanies and questions the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "אין בידו אפילו פ\"א"
+     ],
+     "confidence": 2,
+     "why": "The Besht has no money yet gives it all away.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וכן היה כשבאו לק\"ק ראדוויל"
+     ],
+     "confidence": 1,
+     "why": "R. Meir's worry proves unfounded.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "trust in God (bitachon)",
+    "the Besht's financial situation / earning from healing"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 1
+ },
+ "id": "Shivhei-Habesht_0138"
+}

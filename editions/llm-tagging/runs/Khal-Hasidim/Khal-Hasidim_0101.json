@@ -1,0 +1,108 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht promising a son to a childless man, foreseeing the boy's drowning on his bar mitzvah, and the boy being saved by his father's watchfulness.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בק\"ק קאשטאנטין ישן היה איש א׳ חשוכי בנים",
+   "end_quote": "נתגדל בטוב לאי\"ט כמאמר הבעש״ט ז\"ל",
+   "hasidic": true,
+   "summary_en": "The Besht promises a childless man of Old Konstantin a son, then weeps on hearing of the birth: he foresees the boy will drown on his bar-mitzvah day and gives a sign (two socks on one foot). The father remembers the sign and locks the boy in a room, and a figure rises from the river saying 'this one of mine is not here'. The boy survives.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The plot turns on the Besht's prediction and the sign he gave, both of which come true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ביום שיעשה הילד בר מצוה יטבע בנהר",
+      "באותו יום ילבש שני הפזמקאות על רגל א'"
+     ],
+     "confidence": 3,
+     "why": "He predicts the drowning and the sign, and both come about.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "הבטיח לו שתלד אשתו בן זכר",
+      "וכן היה שילדה אשתו ב\"ז"
+     ],
+     "confidence": 3,
+     "why": "A childless couple has a son after the Besht's promise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "וכן היה שילדה אשתו ב\"ז"
+     ],
+     "confidence": 2,
+     "why": "The birth is a depicted event.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "אז בת דינא בטל דינא",
+      "זה שלי אינו בכאן ומיד נשקע"
+     ],
+     "confidence": 3,
+     "why": "Following the Besht's instruction saves the boy from a foretold death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The Besht's warning protects the boy from the danger in the river.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ואם תשמרנו אז כל היום בשמירה בשמורה מעולה"
+     ],
+     "confidence": 2,
+     "why": "The Besht's instruction shields the boy from harm.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי אני רואה אשר ביום שיעשה הילד בר מצוה"
+     ],
+     "confidence": 3,
+     "why": "The Besht sees the boy's future fate.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [
+   "travel_to_the_tsaddik"
+  ],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0101"
+}

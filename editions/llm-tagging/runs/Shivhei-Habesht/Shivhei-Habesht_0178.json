@@ -1,0 +1,100 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: on a journey the Besht's pipe is snatched by an officer and soldiers, and his servant later takes it back while they sit asleep on their horses.",
+  "boundary_note": "Page numbers and a running header are embedded mid-text ('176 177 178 מהעגלה שבחי הבעש״ט לא 179 180 181')."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א נסע הרב, ובדרך עישן את הלולקע",
+   "end_quote": "לקח הלולקע והלך לדרכו",
+   "hasidic": true,
+   "summary_en": "While the Besht travels smoking a pipe with a very long stem, an officer and two soldiers seize the pipe; the Besht sends his servant after them, and the servant finds them asleep on their horses and takes the pipe back.",
+   "tags": [
+    {
+     "tag": "practice:smoking",
+     "scope": "span",
+     "quotes": [
+      "ובדרך עישן את הלולקע",
+      "והציבוק' הי' ארוך מאוד"
+     ],
+     "confidence": 3,
+     "why": "The Besht's pipe is the object around which the whole story turns.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הרב, ובדרך עישן"
+     ],
+     "confidence": 3,
+     "why": "The events happen while the Besht is on the road.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "באו כנגדם שר א׳ ושני אנשי חיל"
+     ],
+     "confidence": 3,
+     "why": "The encounter is with a gentile officer and soldiers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ונטלו הלולקע ממנו ונסעו לדרכם"
+     ],
+     "confidence": 2,
+     "why": "The soldiers seize the Besht's property.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ראה שהם יושבים על סוסיהם וישינים"
+     ],
+     "confidence": 2,
+     "why": "The thieves are found miraculously asleep in the saddle, which lets the servant recover the pipe.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ואחר שעה עמד הרב ואמר למשרתו"
+     ],
+     "confidence": 1,
+     "why": "The Besht's timing implies he knew the soldiers would be helpless.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "This is a short wonder-anecdote showing the Besht's power.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "recovery of stolen property",
+    "the tsaddik's servant (meshares) as agent",
+    "magical sleep imposed on adversaries"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0178"
+}

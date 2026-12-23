@@ -1,0 +1,132 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about R. Leib (Sarah's) going to fairs, where he reveals to his disciples a porter who is a wandering dead soul and gives it a tikkun.",
+  "boundary_note": "Starts with 'ועוד' and refers to 'הרב הנ\"ל': continues a series about R. Leib from the previous division, but is a self-contained tale."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ועוד היה דרכו של הרב הנ\"ל",
+   "end_quote": "שהיתה כוונתו לצורך הנ\"ל וד\"ל",
+   "hasidic": true,
+   "summary_en": "The rebbe (R. Leib) rents a shop at every great fair. He shows his disciples a porter he spoke with, who quits his job and turns out to be a dead man in shrouds wandering in the world of chaos. The rebbe has given him a tikkun, which explains why he travels to fairs, besides collecting money for the tzaddikim.",
+   "tags": [
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "ועתה הגיד לי הרב ונתן לי תיקון"
+     ],
+     "confidence": 3,
+     "why": "rebbe gives a tikkun to a wandering dead soul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בכל היארידן הגדולים היה נוסע והיה שוכר חנות"
+     ],
+     "confidence": 3,
+     "why": "the story turns on his travels to fairs",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "הראה פעם אחד לתלמידיו אשר הפציר בו מאוד"
+     ],
+     "confidence": 2,
+     "why": "disciples press the master, who teaches them by showing",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ראו התלמידים כי הוא הולך בתכריכין",
+      "ואז הבינו התלמידים כוונת נסיעתו על היארידים"
+     ],
+     "confidence": 3,
+     "why": "porter revealed as a dead man; disciples grasp the purpose of the trips",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "וידבר עמו מפה לאזן דברים אחדים"
+     ],
+     "confidence": 2,
+     "why": "rebbe converses with a dead soul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי שמה מצויים נשמות מעולם התוהו"
+     ],
+     "confidence": 2,
+     "why": "rebbe recognizes wandering souls among the fairgoers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ולא ידעתי כי מת אנכי זה כמה"
+     ],
+     "confidence": 1,
+     "why": "a past death is central, though it is not depicted as an event",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "אסף וקיבץ מעות לצורך הצדיקים הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "collecting money for the tzaddikim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כי כל מעשיו לש\"ש"
+     ],
+     "confidence": 1,
+     "why": "the tzaddik's hidden purpose behind worldly acts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "illustrates the rebbe's hidden holy service",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "wandering dead soul / ghost (נשמה ערטילאית, עולם התוהו)",
+    "fair (יריד) as setting",
+    "oath adjuring a ghost",
+    "returning goods / restitution",
+    "letter of the Great Maggid as testimony"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0163"
+}

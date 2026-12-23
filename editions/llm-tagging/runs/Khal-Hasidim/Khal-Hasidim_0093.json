@@ -1,0 +1,170 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht following a bear that uncovers a dead child buried under the judge's house, foiling a blood libel.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ״א בשבת שקודם פסח התפלל הרב",
+   "end_quote": "והלך לבהכ\"ס להשלים את התפלה",
+   "hasidic": true,
+   "summary_en": "On the Sabbath before Passover the Besht leaves his prayers to follow a bear, which breaks loose, runs into the judge's house and digs up a dead bastard child buried there to frame the Jews, crying 'protest' in Polish; the Besht then returns to finish praying.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Besht's action averts a blood libel against the Jews.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "כי היה רצונם להעליל על היהודים"
+     ],
+     "confidence": 3,
+     "why": "The community is shielded from a blood libel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "פ״א בשבת שקודם פסח התפלל הרב"
+     ],
+     "confidence": 3,
+     "why": "The story takes place on the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "בשבת שקודם פסח"
+     ],
+     "confidence": 2,
+     "why": "It is the Sabbath before Passover, the usual season for blood libels.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "התפלל הרב תפלת שחרית ואחר התפלה הסיר הטלית",
+      "והלך לבהכ\"ס להשלים את התפלה"
+     ],
+     "confidence": 3,
+     "why": "The Besht interrupts his prayer and then returns to complete it.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וצעק הדוב אתם עדים בלשון פולין פראטעסט",
+      "וחפר בקרקע עד שמצא ממזר א׳ מת"
+     ],
+     "confidence": 3,
+     "why": "The bear digs up the hidden body and speaks.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ומיד עמד הבעש״ט אצל החלון לראות מה יעשה לו"
+     ],
+     "confidence": 2,
+     "why": "The Besht knows something will happen and follows the bear deliberately.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "והוליכו את הדוב נגד בית השופט"
+     ],
+     "confidence": 3,
+     "why": "The plot involves gentile townspeople and the judge.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "והדוב רץ על חור השופט ונכנס לפרוזדור שלו"
+     ],
+     "confidence": 3,
+     "why": "The plotter is the town judge.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "כי היה רצונם להעליל על היהודים"
+     ],
+     "confidence": 2,
+     "why": "Gentile hostility toward the Jews.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "כשהיה בחצר בה\"כ ראה שמוליכין את הדוב"
+     ],
+     "confidence": 2,
+     "why": "The synagogue and its courtyard frame the action.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וברחו כל העם ההולכים אחריו מפני היראה"
+     ],
+     "confidence": 2,
+     "why": "The crowd flees in fear of the bear.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "כי היה רצונם להעליל על היהודים"
+     ],
+     "confidence": 2,
+     "why": "The judge plants a body to frame the Jews falsely.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויפלא בעיני העם מאד"
+     ],
+     "confidence": 1,
+     "why": "The Besht's puzzling behaviour is explained only once the body is found.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "blood libel",
+    "animal as agent of divine justice (speaking bear)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0093"
+}

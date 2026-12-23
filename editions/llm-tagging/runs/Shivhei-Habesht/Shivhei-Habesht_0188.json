@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: R. Nahman of Kosov, an opponent of the Besht, travels to Medzhybizh at his disciples' urging, tests the Besht's claim to read thoughts, concedes, and they discuss Torah secrets.",
+  "boundary_note": "Contains a page-header/catchword stub ('188 פלוני שבחי הבעש״ט לג 189 190') inside the text"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב מ׳ נחמן קאסווער היה מתנגד להבעש״ט",
+   "end_quote": "ואח\"ז דברו בסודות התורה",
+   "hasidic": true,
+   "summary_en": "R. Nahman of Kosov, an opponent of the Besht who is said to seek his death, comes to Medzhybizh at his disciples' urging, tests the Besht's claim to know thoughts, admits the Besht is right, and the two discuss the secrets of the Torah.",
+   "tags": [
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "הרב מוהר\"ן רודף אחרי להמיתני",
+      "היה מתנגד להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman opposes the Besht and is said to pursue him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "לתהות על קנקנו ונדע האמת עם מי"
+     ],
+     "confidence": 2,
+     "why": "rival masters test each other to see who holds the truth",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "an opponent tests the Besht and concedes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שאתה אומר שיודע אתה מחשבות ב\"א",
+      "ויאמר הבעש״ט שם הוי\"ה במחשבתך"
+     ],
+     "confidence": 3,
+     "why": "the Besht reads thoughts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע לק\"ק מעזבוז מעזביז להרב הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "another master travels to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שכל העולם נוסעים להרב הבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "mentions people in general travelling to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "שהבש״ט הי' מנשמת דהע\"ה והרב מוהרן מנשמת שאול"
+     ],
+     "confidence": 2,
+     "why": "their souls are identified as those of David and Saul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "kabbalah:kabbalistic_terms_kavvanot",
+     "scope": "span",
+     "quotes": [
+      "כידוע שיש כוונה בנפ\"א להרוג השונא",
+      "ותוכל לכווין באיזה שתרצה"
+     ],
+     "confidence": 2,
+     "why": "mystical intentions, including one for killing an enemy in prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "ואח\"ז דברו בסודות התורה"
+     ],
+     "confidence": 3,
+     "why": "they discuss the secrets of the Torah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "שויתי ה׳ לנגדי תמיד"
+     ],
+     "confidence": 1,
+     "why": "constant awareness of the divine Name",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "אם תצמצם מחשבתך בדבר א׳ אז אדע"
+     ],
+     "confidence": 2,
+     "why": "concentrating the mind on holy names",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "נגשו התלמידים לרבם מ׳ נחמן"
+     ],
+     "confidence": 1,
+     "why": "R. Nahman's disciples prompt the visit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "וקיבל אותו בכבוד גדול"
+     ],
+     "confidence": 2,
+     "why": "the Besht receives the visitor",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "testing a tzaddik's powers (a challenge or ordeal)",
+    "a hidden eavesdropper as the source of the tale",
+    "the Name of God held in the mind (holy names in contemplation)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0188"
+}

@@ -1,0 +1,118 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about the Besht pursuing R. Nachman on the road so that he would lack fish for Shabbat, and R. Nachman catching a fish in a village pond.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א ראה הבעש״ט שהרב מוהר\"ן נוסע לדרכו",
+   "end_quote": "בוודאי לא השגח דגים בשום אופן",
+   "hasidic": true,
+   "summary_en": "The Besht playfully pursues R. Nachman on a journey so that he will reach a lodging with no fish for Shabbat and be shamed; R. Nachman takes winding roadless paths, yet reaches a remote village where his servant miraculously catches a large fish in a murky pond; when the Besht arrives, he says the fish came only because of the trouble he caused him.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole plot is the two tzaddikim's journey and their stay at a lodging on the way.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "לאכסניא מקודם על שבת",
+      "ולהרב מוהר\"ן לא יהיה דגים על שבת"
+     ],
+     "confidence": 3,
+     "why": "The plot turns on securing fish for Shabbat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "וכאשר ראה הרב מוהר\"ן שהבעש״ט רודף אחריו",
+      "עיקם את הדרך בארחות עקלקלות"
+     ],
+     "confidence": 2,
+     "why": "A playful contest between the Besht and R. Nachman.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והעלה מן הבריכה דג גדול"
+     ],
+     "confidence": 2,
+     "why": "A large fish is caught in a pond far from any river.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והבעש״ט הכיר דרכו ונסע אחריו ג״כ"
+     ],
+     "confidence": 2,
+     "why": "The Besht knows R. Nachman's hidden, roadless route.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "ת\"ח לך על אשר שלחת עלי דונצעם"
+     ],
+     "confidence": 2,
+     "why": "The Besht's closing remark is a witty jest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ויהי' לו לחרפה"
+     ],
+     "confidence": 2,
+     "why": "The Besht's aim is to embarrass R. Nachman.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "הלך לקראתו בשמחה להקביל פניו"
+     ],
+     "confidence": 1,
+     "why": "R. Nachman greets the Besht joyfully.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story is about an interaction between two Hasidic figures.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "fish for Shabbat (honouring the Sabbath meal)",
+    "playful testing between tzaddikim"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0189"
+}

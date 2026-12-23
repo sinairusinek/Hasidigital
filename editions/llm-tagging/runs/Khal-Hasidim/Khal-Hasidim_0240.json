@@ -1,0 +1,150 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a jealous young man of the Seer of Lublin's circle gets a match whose in-laws exactly resemble his friend's; the Seer recognizes them as demons and tears up the engagement contract.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בין היושבים היושבום בלובלין היו שמה",
+   "end_quote": "והתקין את כל אלה. ובעצמו קרע התנאים",
+   "hasidic": true,
+   "summary_en": "A young man in Lublin envies his friend's fine match and is offered an identical-looking bride and in-laws. Troubled by the exact likeness, he asks the Seer of Lublin, who has the family summoned. The Seer sees that they are demons, not humans, and tears up the engagement contract himself.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "לא מבני אנשא המה אך מרוחיןשדין ופגעין"
+     ],
+     "confidence": 3,
+     "why": "the in-laws and bride are revealed as demons",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "ועשה שידוך הגון עם איש נגיד ועשיר",
+      "ובעת התנאים שמח העלם שמחה גדולה"
+     ],
+     "confidence": 3,
+     "why": "the plot turns on matches, the engagement contract and the dowry",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הציץ הצדיק היטב והתבונן בצורתם"
+     ],
+     "confidence": 3,
+     "why": "the Seer recognizes the demonic nature of the family",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the tzaddik saves the youth from marrying into a demon family",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ובעצמו קרע התנאים"
+     ],
+     "confidence": 3,
+     "why": "he annuls the demonic engagement",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ויתקנא בו חבירו העלם השני עד מאוד"
+     ],
+     "confidence": 1,
+     "why": "envy between the two friends sets off the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "לא מבני אנשא המה אך מרוחיןשדין ופגעין"
+     ],
+     "confidence": 3,
+     "why": "the in-laws turn out to be demons",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "הקריב שאלתו להרב הקדוש מלובלין"
+     ],
+     "confidence": 2,
+     "why": "the youth brings his question to the rebbe",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "תחת כנפי הקדוש מלובלין"
+     ],
+     "confidence": 2,
+     "why": "the youth lives under the Seer's wing as his follower",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "שמח העלם שמחה גדולה כי נתמלא"
+     ],
+     "confidence": 1,
+     "why": "his joy at the engagement",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ובא המחותן הזה עם זוגתו ועם הכלה"
+     ],
+     "confidence": 2,
+     "why": "the demon bride and mother-in-law travel and act in a peripheral role",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lust",
+     "scope": "span",
+     "quotes": [
+      "כי נתמלא מאויי מאוי נפשו ולבבו"
+     ],
+     "confidence": 1,
+     "why": "his desire for a match like his friend's",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "envy/jealousy (קנאה)",
+    "demon marriage / demonic doubles",
+    "engagement contract (תנאים)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0240"
+}

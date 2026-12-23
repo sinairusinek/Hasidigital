@@ -1,0 +1,165 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A biographical narrative about R. Aharon Halevi Horowitz of Staroselye. It covers the succession after his master's death, the master's attempt to arrange a match with him as a child, and his discipleship and ordination.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויהי אחרי פטירת רבינו הקדוש מלאו מקומו",
+   "end_quote": "ושמש אותו שלשים שנים כאשר כתבנו למעל'",
+   "hasidic": true,
+   "summary_en": "After the rebbe's death the hasidim split between R. Aharon Halevi and the rebbe's son R. Dov Ber. The text then tells how the rebbe, passing through a village, recognized the greatness of the three-year-old Aharon and sought him as a match for his daughter Freidke, and how Aharon later served him for thirty years and was ordained with three white garments.",
+   "tags": [
+    {
+     "tag": "social:inter_hasidic_inheritance_of_leadership",
+     "scope": "span",
+     "quotes": [
+      "מלאו מקומו הני תרי צנתרי דדהבא",
+      "ואז נחלקו העם לשתי מחנות"
+     ],
+     "confidence": 3,
+     "why": "Succession split between the disciple and the son",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "אשר יצק מים על ידי רבנו הקדוש שלשים שנה",
+      "וכל רז לא הוה אניס ליה"
+     ],
+     "confidence": 3,
+     "why": "Thirty years of discipleship and the transmission of secrets",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:inauguration",
+     "scope": "span",
+     "quotes": [
+      "סמך רבינו את ידיו עליו ונתן לו שלוש חליפות",
+      "ושמה החל להראות זרוע קדשו"
+     ],
+     "confidence": 2,
+     "why": "The master lays hands on him and sends him to lead",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו שלוש חליפות שמלות לבנות"
+     ],
+     "confidence": 2,
+     "why": "White garments given as a token of ordination",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וכראותו את הנער הזה עמד רבינו הקדוש"
+     ],
+     "confidence": 2,
+     "why": "The rebbe recognizes the child's future greatness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "חפץ אני שתתקשר עמי בשידוכין את הנער הזה",
+      "כי הוא נתקשר בשידוכין כבר עבור הנער"
+     ],
+     "confidence": 3,
+     "why": "A proposed match that fails",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בנו הרב הקדוש האלקי ר׳ דוב בער",
+      "עבור בתי הקטנ׳ פריידקע"
+     ],
+     "confidence": 3,
+     "why": "The rebbe's son and daughter appear",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ורבינו הק׳ נסע אז דרך הכפר ההיא"
+     ],
+     "confidence": 3,
+     "why": "The encounter happens on the rebbe's journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_advent",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The tzaddik's first encounter with the future disciple",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "היה בקי גם בכל כתבי האר\"י"
+     ],
+     "confidence": 2,
+     "why": "His learning in revealed Torah and the Ari's writings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "עד שגיל׳ לו כל תעלומות חכמתו",
+      "וכל דמטמרן אתגלייא ליה"
+     ],
+     "confidence": 2,
+     "why": "Hidden wisdom revealed to the disciple",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ויהי אחרי פטירת רבינו הקדוש"
+     ],
+     "confidence": 1,
+     "why": "The rebbe's death frames the opening",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "עבור בתי הקטנ׳ פריידקע"
+     ],
+     "confidence": 3,
+     "why": "The daughter is named but does not act",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "child prodigy / early signs of greatness",
+    "authorship of Hasidic books (Sha'ar ha-Yihud ve-ha-Emunah)",
+    "split of a Hasidic following into two camps"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0192"
+}

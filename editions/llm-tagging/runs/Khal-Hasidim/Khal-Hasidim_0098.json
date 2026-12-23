@@ -1,0 +1,172 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "Two separate anecdotes. In each, the Besht at a meal sees from afar a man in danger in a river and calls out rescue instructions, which a later arrival confirms.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א ישב הבעש״ט בסעודה עם אנשיו",
+   "end_quote": "שהועילה לי ויצאתי מן הנהר",
+   "hasidic": true,
+   "summary_en": "At a meal the Besht makes swimming motions and tells a fool to do so-and-so. An hour later a man arrives who fell into a river with his wagon, could not swim, thought of those very movements and was saved.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הרים את ידיו ועשה תנועות רבות כמו ששט בנהר"
+     ],
+     "confidence": 3,
+     "why": "He sees a distant drowning man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "וב\"ה שהועילה לי ויצאתי מן הנהר"
+     ],
+     "confidence": 3,
+     "why": "The Besht saves a drowning man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The tzaddik rescues someone from danger",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "אמר שוטה עשה כך וכך ותנצל"
+     ],
+     "confidence": 2,
+     "why": "He shields the man from drowning",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "אנסה נא לעשות ביד כך וכך"
+     ],
+     "confidence": 2,
+     "why": "A wondrous rescue at a distance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויהי בעיני הרואים לפלא",
+      "בא איש א׳ וסיפר איך שנפל"
+     ],
+     "confidence": 2,
+     "why": "Onlookers later learn what the gestures meant",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "telepathic guidance at a distance",
+    "rescue from drowning"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "וכמו כן פ״א בסעודה צעק ואמר",
+   "end_quote": "ומיד באו והצילו אותו בעז\"ה",
+   "hasidic": true,
+   "summary_en": "At another meal the Besht cries out to throw a bagel toward the gentiles in the field. Later a man arrives who fell into a river unseen, threw his bagel toward the gentiles on the hill, and was rescued by them.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שוטה הלא ראית כמה ערלים ע״פ השדה"
+     ],
+     "confidence": 3,
+     "why": "He sees distant events",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "וזרק הבייגל לערלים ומיד באו והצילו אותו"
+     ],
+     "confidence": 3,
+     "why": "A drowning man is saved",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The tzaddik rescues someone from danger",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "טול בייגל שלך וזרוק אותו לעיניהם ויבואו אליך"
+     ],
+     "confidence": 2,
+     "why": "His instruction protects the man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "וזרק הבייגל לערלים ומיד באו והצילו אותו"
+     ],
+     "confidence": 3,
+     "why": "Gentiles rescue the Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונזכר שיש אצלו בייגל"
+     ],
+     "confidence": 2,
+     "why": "A wondrous rescue at a distance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וג\"כ אחר שעה בא איש א' ואמר שנפל בנהר"
+     ],
+     "confidence": 2,
+     "why": "The meaning of the outcry becomes clear later",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "telepathic guidance at a distance",
+    "rescue from drowning"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0098"
+}

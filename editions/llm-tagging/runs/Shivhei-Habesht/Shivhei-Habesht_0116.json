@@ -1,0 +1,161 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht passes on a warning from the dead Hakham Zvi to his son, the rabbi of Ostroh, who heeds it and later dies in Ukraine.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מעשה מהרב דקהילתינו שהבעש״ט הי'",
+   "end_quote": "נסע לאוקריינא ומת בק\"ק חוואסטווי ׳",
+   "hasidic": true,
+   "summary_en": "In Kaminka the Besht tells R. Baruch that the deceased Hakham Zvi appeared to him with a message for his son, the rabbi of Ostroh, not to travel to Ukraine, and gives signs of the father's appearance. The son believes, admires a Torah interpretation of the Besht and turns back, but in old age he travels to Ukraine and dies in Chvastov.",
+   "tags": [
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שהרב החכם צבי אביו נתראה לי וביקש אותי"
+     ],
+     "confidence": 3,
+     "why": "The soul of the dead father appears to the Besht and gives him a message.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "שהרב החכם צבי אביו נתראה לי"
+     ],
+     "confidence": 2,
+     "why": "The appearance of the dead man is a supernatural disclosure.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "סימן של צורת אביו וכל תנועותיו ובגדיו"
+     ],
+     "confidence": 2,
+     "why": "The Besht knows the dead man's appearance, gestures and clothes, which he could not know by ordinary means.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "שלא יסע למדינות אוקריינא",
+      "ובימי זקנתו נסע לאוקריינא ומת"
+     ],
+     "confidence": 2,
+     "why": "The warning against Ukraine is implicitly borne out when he dies there later.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The story's arc is a warning followed by fulfilment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "כשיבוא הרב דק\"ק אסטראהי ׳ לכאן"
+     ],
+     "confidence": 2,
+     "why": "The Besht deals with a non-Hasidic rabbinic figure, the son of the Hakham Zvi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "span",
+     "quotes": [
+      "וכששמע הסימנים הללו האמין",
+      "פירוש פירש כזה נאה להרב"
+     ],
+     "confidence": 2,
+     "why": "The skeptical rabbi comes to believe the Besht and admire his Torah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "מה שאמר הבעש״ט על פירוש רש\"י על פסוק",
+      "אשר נשיא יחט'"
+     ],
+     "confidence": 3,
+     "why": "A Torah interpretation of the Besht is quoted within the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מעשה מהרב דקהילתינו"
+     ],
+     "confidence": 2,
+     "why": "The tale is framed as told by the local rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ומת בק\"ק חוואסטווי ׳"
+     ],
+     "confidence": 3,
+     "why": "The rabbi's death is narrated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "ובימי זקנתו נסע לאוקריינא ומת"
+     ],
+     "confidence": 1,
+     "why": "In old age he goes against the warning, and dies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "ובאיזה פוזמקאות שקורון שקארפטקעס הלך"
+     ],
+     "confidence": 1,
+     "why": "The father's socks serve as an identifying sign.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שהבעש״ט הי' בק\"ק קאמינקע"
+     ],
+     "confidence": 1,
+     "why": "The Besht is staying in Kaminka, away from home.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "apparition of a dead person's soul bearing a message",
+    "authentication by identifying signs"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0116"
+}

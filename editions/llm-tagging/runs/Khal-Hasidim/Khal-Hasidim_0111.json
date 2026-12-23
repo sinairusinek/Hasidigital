@@ -1,0 +1,191 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht perceives that a passer-by struck his father, prescribes penance, and the man dies after abandoning it at his mother's urging.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א היה הבעש\"ט באיזה קהילה",
+   "end_quote": "כן ספר הרב מטוראווע שהי׳ המעשה לפניו",
+   "hasidic": true,
+   "summary_en": "The Besht summons a passer-by and reveals that he struck his drunken old father that day. The Besht imposes a penance with fasts and a warning. The man's mother mocks the Besht and persuades him to abandon the penance, and he dies within the year.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אתה עשית היום עבירה",
+      "הלא עשית עבירה גדולה כי הכית את אביך"
+     ],
+     "confidence": 3,
+     "why": "Besht knows the hidden sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ביקש שיתן לו תשובה ע\"ז",
+      "וקיבל ע״ע לעשות סדר התשובה"
+     ],
+     "confidence": 3,
+     "why": "penance taken on",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו תשובה שיתענה ב׳ וה׳"
+     ],
+     "confidence": 3,
+     "why": "tikkun prescribed for the sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "שיתענה ב׳ וה׳"
+     ],
+     "confidence": 3,
+     "why": "fasts on Mondays and Thursdays",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ונתכעס האיש מאד והכה את אביו"
+     ],
+     "confidence": 3,
+     "why": "anger leads to the sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וראה איך שהוא שותה י\"ש מכלי גדול"
+     ],
+     "confidence": 2,
+     "why": "father drinking spirits",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "וכן עלתה לו שלא הוציא שנתו ר\"ל"
+     ],
+     "confidence": 3,
+     "why": "dies for abandoning the penance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "ובטל סדר התשובה",
+      "שבאם ישנה איזה דבר ח\"ו אזי לא ישלים שנתו"
+     ],
+     "confidence": 3,
+     "why": "disobeys the Besht's instruction",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אזי לא ישלים שנתו"
+     ],
+     "confidence": 3,
+     "why": "warning comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the plot ends with the prediction fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "שלא הוציא שנתו ר\"ל"
+     ],
+     "confidence": 2,
+     "why": "the man's death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "התחלה אמו לדבר עם בנה ולפתותו"
+     ],
+     "confidence": 3,
+     "why": "the mother causes the abandonment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "הכית את אביך"
+     ],
+     "confidence": 2,
+     "why": "violation of honoring one's father",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "כן ספר הרב מטוראווע שהי׳ המעשה לפניו"
+     ],
+     "confidence": 2,
+     "why": "framed as told by a named rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "היה הבעש\"ט באיזה קהילה והי' אכסניתו על העלי'"
+     ],
+     "confidence": 2,
+     "why": "Besht lodging en route",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ולגלגה מאד מהרב"
+     ],
+     "confidence": 1,
+     "why": "mocking the tsaddik leads to doom",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "honoring parents / striking a parent",
+    "a fixed penance regimen (seder teshuvah) and mourners' place in the synagogue"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0111"
+}

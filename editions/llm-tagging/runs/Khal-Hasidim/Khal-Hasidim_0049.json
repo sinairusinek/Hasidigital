@@ -1,0 +1,148 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: R. Yitzhak perceives that a man's tefillin are invalid, then writes him new ones shortly before his own death.",
+  "boundary_note": "Opens with 'ועוד אירע', so it likely continues a series about R. Yitzhak from the previous division, but it stands as its own tale."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ועוד אירע שהכיר ר' יצחק בתפילין",
+   "end_quote": "אחיו של רבי יוסף מקאמינקע",
+   "hasidic": true,
+   "summary_en": "R. Yitzhak, the brother of R. Yosef of Kaminka, lies ill and holds a minyan at home; he sees that a man's tefillin have been invalid since they were written, writes him new ones of unprecedented holiness, and dies about two hours later.",
+   "tags": [
+    {
+     "tag": "practice:tefillin",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole tale turns on invalid tefillin and the writing of new ones.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "בירך נרא׳ לי פסול בתפילין שלך"
+     ],
+     "confidence": 3,
+     "why": "He senses the defect just by looking at the tefillin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "שיכתוב לו תפילין והבטיח לו ר' יצחק",
+      "עד שכתב לו פרשיות של תפילין"
+     ],
+     "confidence": 2,
+     "why": "R. Yitzhak acts as scribe of the tefillin parchments.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וכמו שני שעות אחר זאת מת ונפטר מעולם"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik's death ends the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The tale is set in his last days and closes with his death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ועשה מנין בביתו ואיש א׳ מבני העיר הי׳ מתפלל שם"
+     ],
+     "confidence": 2,
+     "why": "Minyan prayer is the setting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ואחר התפלה היה לומד"
+     ],
+     "confidence": 1,
+     "why": "Study after prayer is mentioned briefly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ומצא שהם פסולין מעת כתיבתם"
+     ],
+     "confidence": 2,
+     "why": "The tefillin are halakhically invalid, so the commandment was never fulfilled.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והיה לבו מר מאוד שלא קיים מצות תפילין כל ימיו"
+     ],
+     "confidence": 2,
+     "why": "The man realizes he never truly fulfilled the commandment of tefillin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "והיה לבו מר מאוד"
+     ],
+     "confidence": 1,
+     "why": "The man is bitterly grieved.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אחיו של רבי יוסף מקאמינקע"
+     ],
+     "confidence": 1,
+     "why": "A family tie to R. Yosef of Kaminka is mentioned only at the end.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "מימות עזרא ואילך לא היו תפילין כאלו"
+     ],
+     "confidence": 1,
+     "why": "This is a claim about the tefillin's holiness, not really a prediction; borderline at most.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "tzaddik's illness before death",
+    "sanctity of tefillin written by a tzaddik",
+    "fulfilling a promise on the deathbed"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0049"
+}

@@ -1,0 +1,118 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht, lodging with a villager, asks for a horse and then a worthless note of debt, tears it up, and the horse dies, being the reincarnated debtor.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א בנסיעת הרב התאכסן בכפר אצל א׳ מאנשיו",
+   "end_quote": "ונפסק חיות הסוס ולכן מת לגמרי",
+   "hasidic": true,
+   "summary_en": "While travelling, the Besht stays with a village host. He asks for a beloved small horse and for an old note of debt owed by a dead debtor. He tears up the note and forgives the debt, and the horse dies. The Besht explains that the debtor had been reincarnated as the horse to work off his debt.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א בנסיעת הרב התאכסן בכפר אצל א׳ מאנשיו"
+     ],
+     "confidence": 3,
+     "why": "The story happens during the Besht's lodging on a journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "ונתגלגל בסוס ולכן עשה לך נח\"ר"
+     ],
+     "confidence": 3,
+     "why": "The debtor is reincarnated as the horse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "וקרע אותו לשנים קרעים ומחלו במחילה גמורה להמת"
+     ],
+     "confidence": 3,
+     "why": "The Besht redeems the transmigrated soul by having the debt forgiven.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והבין כי לא דבר רק הוא"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows the horse's hidden identity.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "והנה הסוס ומוטל מת"
+     ],
+     "confidence": 3,
+     "why": "The horse dies, and the debtor's death lies behind the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והבין כי לא דבר רק הוא"
+     ],
+     "confidence": 3,
+     "why": "The host realizes afterwards what the Besht's requests meant.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "נפסק דינו שיעשה לך נח\"ר ויעבוד לך עבור המעות"
+     ],
+     "confidence": 2,
+     "why": "Heaven sentenced the debtor to serve as a horse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והנה הסוס ומוטל מת"
+     ],
+     "confidence": 1,
+     "why": "The horse dies the moment the debt is forgiven.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The Besht implicitly foresees the outcome; borderline.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "debt and forgiveness of debts",
+    "an animal as the reincarnation of a human soul"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0175"
+}

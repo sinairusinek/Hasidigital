@@ -1,0 +1,111 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about the Besht: his wife secretly keeps some of the money meant for charity, he senses it through a hindrance in his night worship, and he has it given to the poor.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א הביא מעות הרבה מן הדרך",
+   "end_quote": "וחלק להם המעות:",
+   "hasidic": true,
+   "summary_en": "The Besht brings home much money, pays debts and gives charity, but his wife hides some for household credit; at night he feels a hindrance in his worship, discerns the cause, makes her confess and return it, and has it distributed to the poor that night.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "ושילם חובות ועש' צדקה",
+      "צוה לאסוף העניים וחלק להם המעות"
+     ],
+     "confidence": 3,
+     "why": "Distributing all the money to the poor is the point of the tale.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ובלילה הי' לו עיכוב בעבודתו והבין",
+      "תודו לי מי לקח מהמעות שלי"
+     ],
+     "confidence": 3,
+     "why": "He perceives the hidden taking of the money through a spiritual hindrance.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובין כך נעלה אשתו מהמעות"
+     ],
+     "confidence": 3,
+     "why": "The Besht's wife is a character.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ובין כך נעלה אשתו מהמעות",
+      "והודת לו אשתו שלקח' מהמעות והחזירה"
+     ],
+     "confidence": 3,
+     "why": "The wife acts: she hides the money, confesses and returns it, in a supporting role.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "והודת לו אשתו שלקח' מהמעות והחזירה"
+     ],
+     "confidence": 2,
+     "why": "The exchange between the Besht and his wife over household money.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "וביקש מאנשיו להמציא לו מצו׳ לפזר את הממון"
+     ],
+     "confidence": 2,
+     "why": "The tzaddik refuses to keep money, even for household needs.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The tale illustrates the Besht's charity and his detachment from money.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "ובין כך נעלה אשתו מהמעות"
+     ],
+     "confidence": 1,
+     "why": "The wife conceals the money she took, until she confesses.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "hindrance in worship caused by money kept in the house",
+    "household credit / buying on credit (הקפה)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0122"
+}

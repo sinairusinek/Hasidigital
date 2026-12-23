@@ -1,0 +1,232 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "The division holds two separate narratives: the Besht's Minhah prayer, during which the grain barrels danced from his trembling, and R. Yosef Ashkenazi's dream of a dead hasid, which the Besht explains as a true vision.",
+  "boundary_note": "A transmission note about R. Falk and R. Yosef Ashkenazi's flight to Crimea, with page and catchword marks, sits between the two stories."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "גם שמעתי מפי הרב החסיד מ׳ גדליה",
+   "end_quote": "שראיתי בחינו' נשמת משה ז\"ל",
+   "hasidic": true,
+   "summary_en": "While the Besht prayed Minhah in a village storeroom, the barrels of grain danced because of his trembling, which the narrator likens to Mount Sinai quaking and to the soul of Moses.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "התפלל בעש״ט תפלת מנחה בכפר א'"
+     ],
+     "confidence": 3,
+     "why": "The Besht is shown praying Minhah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "הי׳ הרקדה גדולה בין החביות מחמ' הרעד"
+     ],
+     "confidence": 3,
+     "why": "His trembling during prayer shakes the room.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "הי׳ הרקדה גדולה בין החביות"
+     ],
+     "confidence": 2,
+     "why": "The barrels dance supernaturally.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "ירד עליו ה' באש ויחר' כל ההר מאוד"
+     ],
+     "confidence": 2,
+     "why": "Fiery fervor in prayer, compared to Sinai.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Ecstatic absorption in prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The tale illustrates the Besht's holiness in prayer.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "comparison of the tsaddik to Moses / the Sinai theophany"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "פ\"א חלם ר׳ יוסף הנ\"ל שראה חסיד",
+   "end_quote": "ואמר לה הדברי' אודות השידוך",
+   "hasidic": true,
+   "summary_en": "R. Yosef dreams that a dead hasid asks him to stop his widow from making an unsuitable match for their son, and then sees the dead man recite 'Aneinu' on an altar and rise to heaven; the Besht says it was a true vision he also saw, explains it, and tells the widow about the match.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "ובא החסיד לר׳ יוסף בחלום וביקש ממנו"
+     ],
+     "confidence": 3,
+     "why": "The plot rests on a dream.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "כסבור אתה שחלמת חלום לא כן ראית חזיון"
+     ],
+     "confidence": 3,
+     "why": "The Besht calls it a vision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ובא החסיד לר׳ יוסף בחלום וביקש ממנו",
+      "ושאל אותו מפני מה אמר אותן ענינו"
+     ],
+     "confidence": 3,
+     "why": "The dead man's soul speaks with the living.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "המזבח שמקריב מיכאל הנשמות לפני השי\"ת"
+     ],
+     "confidence": 3,
+     "why": "The angel Michael offers up the souls.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "ושט לרקיע",
+      "אין מלאך ונשמות יכולין לעלות מעול' לעולם"
+     ],
+     "confidence": 2,
+     "why": "The soul ascends through the upper worlds.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "גם אני ראיתי' ובעיני נתגשם"
+     ],
+     "confidence": 3,
+     "why": "The Besht saw the same vision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתחיל לצעוק הסליחה ענינו ה' ענינו"
+     ],
+     "confidence": 3,
+     "why": "The Aneinu selihah is recited, and its form is explained.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "וקפץ עליו שידוך נחות דרגא",
+      "עם זה תעשה שידוך"
+     ],
+     "confidence": 3,
+     "why": "The son's match is at the centre of the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ושלח הבעש״ט אחר אשת המת"
+     ],
+     "confidence": 2,
+     "why": "The widow is summoned and told about the match.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "כסבור אתה שחלמת חלום לא כן ראית חזיון"
+     ],
+     "confidence": 2,
+     "why": "The dream is recognised as a true vision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The vision discloses heavenly workings.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "שאין מלאך ונשמות יכולין לעלות מעול' לעולם אלא ע״י תפילות ענינו"
+     ],
+     "confidence": 2,
+     "why": "Hidden knowledge about how souls ascend.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובבוקר הלך להבעש״ט וסיפר לפניו החלום"
+     ],
+     "confidence": 1,
+     "why": "R. Yosef goes to the Besht with his dream.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the dead intervening in matchmaking for their children",
+    "the heavenly altar where souls are offered",
+    "the liturgical form used in heaven"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0016"
+}

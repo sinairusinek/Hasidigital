@@ -1,0 +1,132 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single tale of a skeptical Medzhybizh shopkeeper who asks the Besht where his son is; the Besht looks, sees him in Breslau, and the son's account later confirms it.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה בחנוני אחד בק\"ק מעזיבוז",
+   "end_quote": "ועי\"ז איחרתי לבוא לביתי.",
+   "hasidic": true,
+   "summary_en": "A skeptical shopkeeper, pushed by his worried wife, mockingly asks the Besht where their long-absent son is; the Besht takes his pipe, goes to the privy and reports seeing the son in Breslau in a German hat, sealing a deal; the son later confirms the day and the details.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אני ראיתי אותו שהוא שהיא עדיין בברעסלא",
+      "והולך בכובע של דייטש"
+     ],
+     "confidence": 3,
+     "why": "Besht sees the distant son",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:smoking",
+     "scope": "span",
+     "quotes": [
+      "לקח הלולקע והלך לבה״כ"
+     ],
+     "confidence": 3,
+     "why": "takes his pipe before 'looking'",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ואמר לו באותו יום כאשר נרשם אצלו",
+      "ושהחליפו על כובעותיהם"
+     ],
+     "confidence": 3,
+     "why": "the son's account confirms the Besht's vision",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "a skeptic tests the Besht and his vision is verified",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ובא אל הבעש״ט ושחק ואמר"
+     ],
+     "confidence": 2,
+     "why": "the Besht receives a visitor's request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שילך להבעש״ט לשאול עליו היכן הוא"
+     ],
+     "confidence": 1,
+     "why": "goes to the Besht with a request (same town)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "והיתה אמו מצטערת מאד ואמרה לבעלה",
+      "והקניטתו אשתו עד שהוצרך לילך"
+     ],
+     "confidence": 3,
+     "why": "the wife pushes the husband to go",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "והקניטתו אשתו עד שהוצרך לילך"
+     ],
+     "confidence": 2,
+     "why": "the wife nags the husband",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "והבעש\"ט לא היה חשוב בעיני בעלה"
+     ],
+     "confidence": 2,
+     "why": "a Jew who does not respect the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:business_advice",
+     "scope": "span",
+     "quotes": [
+      "שאתרחש לו קונה טוב בדרך ומכרתי לו הסחורה"
+     ],
+     "confidence": 1,
+     "why": "trade is the background; the Besht gives no advice",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "testing the tsaddik's powers by a skeptic",
+    "merchant trade fairs and customs (Breslau, exchanging hats to close a deal)",
+    "parental anxiety over an absent child"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0083"
+}

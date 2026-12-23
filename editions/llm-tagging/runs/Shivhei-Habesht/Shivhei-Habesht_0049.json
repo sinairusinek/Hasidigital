@@ -1,0 +1,111 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A memorate about the Besht: his claim to be Saadia Gaon reincarnated, his study of Saadia's books, and a sermon in which he trembled and lamented that he had no one to reveal his knowledge to.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל שאמר הבעש״ט על עצמו",
+   "end_quote": "ואין איש כזה שאוכל לגלות לו",
+   "hasidic": true,
+   "summary_en": "The Besht said he was a reincarnation of Saadia Gaon and was known to study Saadia's books diligently. Once, while preaching after prayer, he trembled as if praying and cried to God that he knew and could do much but had no one to reveal it to.",
+   "tags": [
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "שהוא גלגול רבינו סעדי׳ גאון"
+     ],
+     "confidence": 3,
+     "why": "The Besht claims to be Saadia Gaon's gilgul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ביקשו אנשים שידרוש להם אחר התפילה ודרש",
+      "ואמר בתוך הדרשה"
+     ],
+     "confidence": 3,
+     "why": "The Besht delivers a derasha.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "ובתוך כך זע וחרד כמו בתוך התפילה"
+     ],
+     "confidence": 3,
+     "why": "He physically trembles during the sermon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "שהי' הבעש״ט שוקד ללמוד ספרי רס\"ג הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "His diligent study of Saadia's books is depicted.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "זע וחרד כמו בתוך התפילה"
+     ],
+     "confidence": 2,
+     "why": "He preaches with the fervor of prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "הרבה ידעתי והרבה יכולתי ואין איש כזה שאוכל לגלות לו"
+     ],
+     "confidence": 2,
+     "why": "Hidden knowledge he cannot reveal to anyone.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "רב\"שע גלוי וידוע לפניך שלא לכבודי"
+     ],
+     "confidence": 1,
+     "why": "He turns to God directly in the middle of the sermon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "רב\"שע גלוי וידוע לפניך שלא לכבודי"
+     ],
+     "confidence": 1,
+     "why": "He addresses God within the sermon; the prayer setting is only a backdrop.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the tsaddik's loneliness: no worthy recipient for his knowledge",
+    "chain-of-transmission framing (memorate from the narrator's father-in-law, confirmed by the local rabbi)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0049"
+}

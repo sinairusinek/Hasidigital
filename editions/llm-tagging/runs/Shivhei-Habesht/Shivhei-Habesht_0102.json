@@ -1,0 +1,140 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Nahman (of Horodenka) praying in a house full of gentiles while travelling with the Besht, and a fire that empties the house.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ומהרב דקהילתינו שמעתי שפ\"א נסע רבי נחמן",
+   "end_quote": "אז הלך הבעש״ט ג״כ להתפלל:",
+   "hasidic": true,
+   "summary_en": "Travelling with the Besht, R. Nahman goes to pray minhah in a village house full of gentiles; the Besht predicts his prayer will bring trouble on them, the fortress catches fire, the gentiles run off, and the Besht prays in the emptied house.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story happens on the Besht's journey, at a village stop",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ומצא אותו מעוטף בטו״ת ומתפלל",
+      "אז הלך הבעש״ט ג״כ להתפלל"
+     ],
+     "confidence": 3,
+     "why": "Minhah prayer is the core of the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "ור׳ נחמן לקח השק של טו״ת"
+     ],
+     "confidence": 2,
+     "why": "R. Nahman prays wrapped in tallit and tefillin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:devekut",
+     "scope": "span",
+     "quotes": [
+      "ואמר לו הגבאי שיצא והוא לא שמע"
+     ],
+     "confidence": 2,
+     "why": "R. Nahman is so absorbed in prayer that he does not hear the gabbai",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "ואמר לו הגבאי שיצא והוא לא שמע"
+     ],
+     "confidence": 2,
+     "why": "He is shown in rapt absorption during prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "בוודאי יגרום איזה צרה לנכרים",
+      "ובתוך כן הודלק המבצר"
+     ],
+     "confidence": 3,
+     "why": "The Besht foretells trouble for the gentiles and it comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story's arc is the Besht's prediction being fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ובתוך כן הודלק המבצר ובאו פוחזים וגרשו כל הערלים"
+     ],
+     "confidence": 2,
+     "why": "A fire breaks out and clears the house as a result of the prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "הבית מלא נכרים",
+      "וגרשו כל הערלים להציל המבצר"
+     ],
+     "confidence": 3,
+     "why": "Jews must pray in a house full of gentiles, who are then driven out",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "נסע רבי נחמן עם הבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "R. Nahman travels with the Besht as his companion and disciple",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ומהרב דקהילתינו שמעתי"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as heard from the local rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the gabbai (the tsaddik's attendant) as a character",
+    "the power of prayer to bring harm on gentiles",
+    "the urgency of praying minhah on time"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0102"
+}

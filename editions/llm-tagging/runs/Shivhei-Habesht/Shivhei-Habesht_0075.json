@@ -1,0 +1,113 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative about R. Nahman, passing through Zolkiew as a merchant, who leads the prayers in the beit midrash without permission and changes the nusah, angering the congregation.",
+  "boundary_note": "the closing words 'ואגב דאתן לידן נשמע מהא מילתא' suggest the story or a follow-up continues into the next division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי פ\"א הלך ר׳ נחמן ז\"ל",
+   "end_quote": "הניחו את האיש שהוא תמיד עם השם",
+   "hasidic": true,
+   "summary_en": "R. Nahman, passing through Zolkiew with merchandise, leads morning prayers in the beit midrash without permission and in the Lurianic order; the angry worshippers challenge him, he retorts that their ancestors may not be in Paradise, and R. Alexander defends him as a man always with God.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ועמד לפ\"הת להתפלל בלי רשות",
+      "התחיל הודו קודם ברוך שאמר"
+     ],
+     "confidence": 3,
+     "why": "He leads the liturgy and changes its order.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "ולקח הטו״ת ונכנס לבית המדרש"
+     ],
+     "confidence": 3,
+     "why": "The scene takes place in the beit midrash.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "פצו עליו כל אנשי בהמ\"ד",
+      "וקפץ עליו ר׳ זלמן יותר מכולם"
+     ],
+     "confidence": 3,
+     "why": "The congregation confronts him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ולשנות הנוסחה אשר לא התפללו אבותינו"
+     ],
+     "confidence": 2,
+     "why": "The dispute over the Hasidic (Lurianic) nusah sets him against traditional worshippers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "נתמלאו כול' כעס וחימה",
+      "נתמלאו יותר חמה עליו"
+     ],
+     "confidence": 3,
+     "why": "The worshippers are enraged.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הלך ר׳ נחמן ז\"ל דרך ק\"ק זאלראווע עם סחורה"
+     ],
+     "confidence": 2,
+     "why": "The episode happens while he stops on the road.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "הניחו את האיש שהוא תמיד עם השם"
+     ],
+     "confidence": 2,
+     "why": "He is described as constantly cleaving to God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "איך העיז האיש האורח לעמוד לפה\"ת בלי רשות"
+     ],
+     "confidence": 1,
+     "why": "Leading prayers without permission is treated as a transgression.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "change of prayer rite (nusah Ari vs. Ashkenaz)",
+    "sweetness of the tsaddik's prayer attracting listeners"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0075"
+}

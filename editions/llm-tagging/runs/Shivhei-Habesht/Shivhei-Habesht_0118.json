@@ -1,0 +1,142 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht's new servant steals a pair of stockings at a village lodging, and the Besht exposes and corrects him.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה שהי' איש א׳ אצל הבעש״ט",
+   "end_quote": "שמע מהמשרת בעצמו ואני שמעתי ממנו",
+   "hasidic": true,
+   "summary_en": "On a journey the Besht's new servant hides a pair of stockings left behind at the village lodging. The Besht stops the wagon, tells him that a dog is calling him a thief, and makes him return the stolen goods himself, after which the servant never stole again.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אמר הכלב קורא אותך גנב ואתה מכחש",
+      "אמר לו הפוזמקאות היכן הם"
+     ],
+     "confidence": 3,
+     "why": "Besht knows of the hidden theft supernaturally (via the dog's barking)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "אתה גנבת איזה דבר וכיחש",
+      "אעפ״כ כיחש"
+     ],
+     "confidence": 3,
+     "why": "servant denies the theft",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ומשם ואילך לא גנב מאומה"
+     ],
+     "confidence": 2,
+     "why": "servant reforms permanently",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "אתה בעצמך לך והחזר הגניבה"
+     ],
+     "confidence": 2,
+     "why": "Besht makes him restore the theft personally, correcting his trait",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע עם הבעש״ט לדרך ולן בכפר א׳"
+     ],
+     "confidence": 3,
+     "why": "the episode happens on the Besht's journey at a village lodging",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "ופינו לו בית קטן סמוך להארענדי"
+     ],
+     "confidence": 1,
+     "why": "the lodging is next to the arenda, but no innkeeper actually appears",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ואמר לעבד כנעני שלו שיוליך הפוזמקאות"
+     ],
+     "confidence": 1,
+     "why": "the servant tries to send a non-Jewish servant to return the stockings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the Besht disciplines his attendant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "אתה בעצמך לך והחזר הגניבה"
+     ],
+     "confidence": 1,
+     "why": "the act at issue is a violation of the ban on theft",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "הכלב קורא אותך גנב"
+     ],
+     "confidence": 1,
+     "why": "the servant is exposed and shamed as a thief",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "ונשא אשה ולא רצה להיות משרת"
+     ],
+     "confidence": 3,
+     "why": "R. Aaron's wife is mentioned only",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "theft / stealing",
+    "understanding the speech of animals (the dog's bark)",
+    "attendant (meshares) of the tsaddik",
+    "chain of oral transmission (eyewitness source)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0118"
+}

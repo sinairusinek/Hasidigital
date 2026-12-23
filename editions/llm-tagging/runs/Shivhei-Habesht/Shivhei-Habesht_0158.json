@@ -1,0 +1,174 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single tale about a man who defied the Besht's warning against leasing a widow's village, was struck down, and whose cure the Besht abandoned.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ומחמי מ׳ אלכסנדרר שמעתי מעשה כזה",
+   "end_quote": "ולא הי' יכול לדבר רק מעט דברים",
+   "hasidic": true,
+   "summary_en": "A man ignored the Besht's rebuke and went to outbid a widow for her village lease. He was struck by a sudden illness, was thrown among the pigs by the nobleman and left paralysed and mute. The Besht began to heal him but stopped when he sensed that the family was also using gentile witchcraft.",
+   "tags": [
+    {
+     "tag": "practice:business_advice",
+     "scope": "span",
+     "quotes": [
+      "שרצה ליקח כפר מיד אלמנה א'",
+      "והוכיח אותו אותי הבעש״ט והוא לא שמע אליו"
+     ],
+     "confidence": 3,
+     "why": "The Besht warns him against taking over the widow's lease.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "והוא לא שמע אליו",
+      "ראו שאני הולך לשכור את הכפר"
+     ],
+     "confidence": 3,
+     "why": "He defies the Besht's warning.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "והי׳ נטולים ידיו ורגליו וגם הלשון ניטל ממנו"
+     ],
+     "confidence": 3,
+     "why": "He is struck by illness for his defiance.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ואראה מה יעשה לי אלקים"
+     ],
+     "confidence": 2,
+     "why": "He openly challenges the Besht and God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "שרצה ליקח כפר מיד אלמנה א'"
+     ],
+     "confidence": 2,
+     "why": "Encroaching on a widow's lease is the forbidden act at issue.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "וקראו להבעש״ט לרפאות אותו והתחיל לדבר קצת"
+     ],
+     "confidence": 3,
+     "why": "The Besht's healing partly restores his speech.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "ומאז לא רצה לילך אליו",
+      "ולא הי' יכול לדבר רק מעט דברים"
+     ],
+     "confidence": 2,
+     "why": "The cure is broken off, and the witchcraft is given as the reason.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "שב\"ב עוסקים בנכריות כשפניות לרפאותו"
+     ],
+     "confidence": 3,
+     "why": "The household turns to gentile sorceresses.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:witch",
+     "scope": "span",
+     "quotes": [
+      "עוסקים בנכריות כשפניות לרפאותו"
+     ],
+     "confidence": 2,
+     "why": "Gentile witches are involved in the attempted cure.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הרגיש הבעש״ט שב\"ב עוסקים בנכריות כשפניות"
+     ],
+     "confidence": 2,
+     "why": "The Besht senses the hidden witchcraft.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "וציוה האדון לעבדו שישליכו אותו בין החזירים"
+     ],
+     "confidence": 3,
+     "why": "His dealings with the nobleman over the lease.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "שכר את הארענדי' בהוספה גדולה"
+     ],
+     "confidence": 2,
+     "why": "He becomes an arendar of the village.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והכה בחלון ואמר ראו שאני הולך"
+     ],
+     "confidence": 2,
+     "why": "He confronts the Besht defiantly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "מיד אלמנה א'"
+     ],
+     "confidence": 2,
+     "why": "The widow is only mentioned; the witches do not act on stage.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "hasagat gevul (encroachment on another's lease)",
+    "the Besht's tears over a foreseen calamity",
+    "chain of oral transmission (heard from father-in-law)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0158"
+}

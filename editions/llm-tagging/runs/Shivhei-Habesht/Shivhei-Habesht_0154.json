@@ -1,0 +1,125 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short narrative: a youth is martyred after a false libel in Polonne, and the Besht later comes to console his mother and explains the heavenly meaning of the death.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו שפ\"א נהרג",
+   "end_quote": "ע\"י אותו הבית נהרג הבחור הנ\"ל",
+   "hasidic": true,
+   "summary_en": "A youth in Polonne was falsely accused and killed for the sanctification of God's name; the Besht later came to Polonne, called his mother out of her house to comfort her, told her that all the worlds opened at his death as they did for Isaac at the Binding, and would not enter the house, saying it had been a gentile dwelling and that the youth was killed because of it.",
+   "tags": [
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "נהרג על קה\"ש בחור א׳ בק\"ק פולנאי"
+     ],
+     "confidence": 3,
+     "why": "The youth's martyr death is the core event.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "שעללו עליו עלילות שקר",
+      "שהבית הי' דירת נכרי'"
+     ],
+     "confidence": 2,
+     "why": "A false libel leads to his killing, and the house was a gentile dwelling. The accusers are implicitly non-Jews.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "תדע שבשעת הריגתו פתחו כל העולמות",
+      "שע\"י אותו הבית נהרג הבחור"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows what happened in the upper worlds and the hidden cause of the death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "פתחו כל העולמות שפתחו ליצחק בעת עקדתו"
+     ],
+     "confidence": 1,
+     "why": "The Besht discloses a supernatural truth about the martyr's death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ושלח לקרוא אותה ויצא׳ וניחם אותה"
+     ],
+     "confidence": 3,
+     "why": "The mother acts in the story: she comes out and is consoled.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א בא הבעש\"ט לק\"ק פולנאי"
+     ],
+     "confidence": 2,
+     "why": "The Besht comes to Polonne, and the scene happens during his visit.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ולבית הי' ירא לכנוס"
+     ],
+     "confidence": 1,
+     "why": "The Besht is afraid to enter the house.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "ולבית הי' ירא לכנוס שהבית הי' דירת נכרי'"
+     ],
+     "confidence": 1,
+     "why": "He avoids entering a house that had been a gentile dwelling.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "שעללו עליו עלילות שקר וקידש השם מאוד"
+     ],
+     "confidence": 1,
+     "why": "A libel and martyrdom in Polonne is a local historical event.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "martyrdom / kiddush ha-shem",
+    "blood libel / false accusation",
+    "consoling a mourner",
+    "Akedah typology (Isaac's binding)",
+    "impurity of a former gentile dwelling"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0154"
+}

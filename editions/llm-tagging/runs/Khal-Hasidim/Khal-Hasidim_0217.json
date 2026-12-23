@@ -1,0 +1,221 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single long narrative about R. Elimelekh of Lizhensk, a Jewish leaseholder expelled by a young nobleman, and the nobleman's punishment by a double who takes his place.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה נפלאה הנודעת בפי כל החסידים",
+   "end_quote": "לא יאמר נדיב דק רק נבל לכל אשר נבלה ידבר",
+   "hasidic": true,
+   "summary_en": "Urged by his Jew-hating wife, a young Polish nobleman expels the rich Jewish leaseholder, who is a follower of R. Elimelekh of Lizhensk. The nobleman falls ill and is sent by the tsaddik to bathe in the sea at Odessa. There a double takes his place and he wanders as a beggar for a year. He repents and confesses to the leaseholder, gives back the property under a binding deed, and by the tsaddik's instruction is restored to his carriage on the gentiles' feast day. Afterwards he treats Jews kindly and rebukes his wife, who had lived a year with an evil spirit.",
+   "tags": [
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "nobleman and Jewish leaseholder",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "ושכר לו האראנדא בכפר אחד והיה לו פרנסה"
+     ],
+     "confidence": 3,
+     "why": "the leaseholder becomes an arendar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "כאשר עשיתי כן שילם לי האלקים כי כל דרכיו משפט",
+      "ובתפלתי פעל לך כל זאת"
+     ],
+     "confidence": 3,
+     "why": "nobleman punished for the expulsion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ואת חטאי אני מזכיר כי אשמתי את נפשי"
+     ],
+     "confidence": 3,
+     "why": "nobleman confesses and repents",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "אם לא תגרש את העברי הזה מגבולך אין את אישי"
+     ],
+     "confidence": 3,
+     "why": "the wife instigates the expulsion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "ויתן עליה בעלה בקולו ויאמר דעי וראי"
+     ],
+     "confidence": 3,
+     "why": "the couple's conflict",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "אם לא עם רוח חיצוני חומר בלי צורה"
+     ],
+     "confidence": 2,
+     "why": "the double was an evil spirit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "אין לך מאומה זולתי לנסוע מרחוק לרחוץ נפשך במי הים"
+     ],
+     "confidence": 2,
+     "why": "the tsaddik prescribes sea bathing for the illness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ויצא בצלמו וכתבניתו וכתבונתו ולא היה ניכר"
+     ],
+     "confidence": 3,
+     "why": "a double replaces the nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:business_advice",
+     "scope": "span",
+     "quotes": [
+      "את כל אשר תוכל להניס תבריח ולך לך"
+     ],
+     "confidence": 2,
+     "why": "the tsaddik advises the leaseholder on his property and livelihood",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וירץ הפיסעסיר במרי שיחו אל הצדיק הקדוש",
+      "ויסע המוכסן הזה אל הצדיק"
+     ],
+     "confidence": 3,
+     "why": "the leaseholder goes to the tsaddik several times",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the tsaddik defends his follower against the nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "nobleman against the Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ואם שגעונך היא חרב גאוותך לך מאתנו"
+     ],
+     "confidence": 1,
+     "why": "beggars rebuke his pride",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "הלא טוב לי מותי מחיי"
+     ],
+     "confidence": 2,
+     "why": "the nobleman's despair",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "דופי תמור יופי קלון תמור כבוד"
+     ],
+     "confidence": 2,
+     "why": "his humiliation as a beggar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "הנה ביום פלוני תהיה יום אידם"
+     ],
+     "confidence": 1,
+     "why": "a gentile feast day, not a Jewish holiday",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הרעשתי על הצדיק ובתפלתי פעל לך כל זאת"
+     ],
+     "confidence": 2,
+     "why": "the tsaddik's power to act for his followers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אולי חטאת את נפשך בהיהודי הזה אשר גרשתו"
+     ],
+     "confidence": 2,
+     "why": "the nobleman realizes the cause of his suffering",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "doppelganger / impersonating double",
+    "expulsion of a Jewish leaseholder",
+    "noble turned beggar",
+    "restitution of property"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [
+   "demons",
+   "practice:charity"
+  ],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0217"
+}

@@ -1,0 +1,221 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about a wonder of the Shpoler Zeide (הסבא מספאלע) in which he frees an agunah by bringing her husband home from Danzig.",
+  "boundary_note": "opens with a framing sentence referring back to an earlier introduction ('כאשר יעדנו בהתחלת דיבורנו זה'), so it may belong with the previous division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הנה בעיר אחת מעיירות הסמוכות לספאלע",
+   "end_quote": "על הטוב אשר הפליא עמנו לעשות",
+   "hasidic": true,
+   "summary_en": "An agunah abandoned for fifteen years is persuaded by her old maidservant to visit the Shpoler Zeide; he curses her, then foretells the night her husband will return; meanwhile he appears to the husband in Danzig, warns him and drives him home on that very night, and the couple resolve to go and thank the Zeide.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:agunah",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the protagonist is an agunah whose case drives the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:releasing_agunot",
+     "scope": "span",
+     "quotes": [
+      "יגיד לה דבר ברור אם חי הוא או מת",
+      "בעוד שלשה חדשים יבא בעלך לביתך"
+     ],
+     "confidence": 3,
+     "why": "the tzaddik ends her agunah status by bringing her husband back",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "הנני מבטיחך כי בעוד שלשה חדשים בליל ד׳ כחצות יבא בעלך לביתך"
+     ],
+     "confidence": 3,
+     "why": "his exact prediction comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the plot is a prediction that is fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ראיתי את הזקן גם בבית המלון ההוא",
+      "בא אליו איש זקן לדאנציג"
+     ],
+     "confidence": 3,
+     "why": "the Zeide appears miraculously in Danzig and at the inn",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי עזבת את אשתך עגונה זה ט\"ו שנה"
+     ],
+     "confidence": 2,
+     "why": "he knows the far-off husband's situation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ויהי כאשר באתה לספאלע התאכסנה אצל הגבאי שלו"
+     ],
+     "confidence": 3,
+     "why": "the woman travels to Shpola with her request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "זעק להגבאים כי ידחפו אותה לחוץ",
+      "הוא זעק עליה וקלל אותה"
+     ],
+     "confidence": 3,
+     "why": "a harsh audience arranged through the gabbai",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "הוא זעק עליה וקלל אותה"
+     ],
+     "confidence": 2,
+     "why": "the tzaddik shouts at and curses her",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "בעת אשר בשלו דגים לכבוד שבת",
+      "בשעומד אצל בישול הדגים של שבת"
+     ],
+     "confidence": 2,
+     "why": "the audience takes place while Sabbath fish are being cooked on Friday",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "אשר אהוב לה והיא אהובה לו",
+      "והכירו זה את זה ונעשה שמחה גדולה"
+     ],
+     "confidence": 3,
+     "why": "the couple's separation and reunion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the agunah acts throughout the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "קבלה משרתת אשה זקנה מספאלע",
+      "ותשמור הזקנה את הלילה ההוא"
+     ],
+     "confidence": 3,
+     "why": "the old maidservant urges the visit and believes the promise",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "ונעשה שמחה גדולה"
+     ],
+     "confidence": 2,
+     "why": "joy at the reunion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ונפלתי במחלה עזה"
+     ],
+     "confidence": 1,
+     "why": "the husband's illness is linked to the warning; healing is only implied",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ועתה מבין אני כי הוא האיש אשר הבטיח לך"
+     ],
+     "confidence": 3,
+     "why": "the husband realises the old man was the Zeide",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "כי אם לא תסע מוכרח אתה למות"
+     ],
+     "confidence": 2,
+     "why": "illness follows his refusal to obey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "אנכי לא שמתי לבבי גם לזאת"
+     ],
+     "confidence": 3,
+     "why": "the husband ignores the old man's warning, with consequences",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ניסע נוסע שנינו יחד להסבא קדישא להודות לה׳"
+     ],
+     "confidence": 1,
+     "why": "trust in the tzaddik's power to act on others' behalf",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the tzaddik appearing in another place (bilocation) to someone far away",
+    "abandoned wife / husband absent on business",
+    "a harsh or cursing tzaddik whose curse is the right moment for a request"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 22,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0210"
+}

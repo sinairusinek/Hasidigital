@@ -1,0 +1,212 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the young Besht, as a tavern-keeper, defeating a witch and her demon during a drought, with a frame of later disclosure.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי וגם מהרב דקהלתינו",
+   "end_quote": "וסיפר להם המעשה הנ\"ל",
+   "hasidic": true,
+   "summary_en": "While the Besht still kept a village tavern, he prayed for rain and undid a witch's spell to prevent it. She warned his mother and then sent her demon against him, but the demon could not approach. The Besht sent it to harm the witch and imprisoned it in the forest, and years later he laughed on seeing it there and told the tale to his companions.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:witch",
+     "scope": "span",
+     "quotes": [
+      "והיה שם מכשפה אחת שהיה לה שד אחד"
+     ],
+     "confidence": 3,
+     "why": "non-Jewish witch is antagonist",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "ואח״כ שלחה עליו השד שלה",
+      "תפס אותו בבית הכלא ביער"
+     ],
+     "confidence": 3,
+     "why": "the witch's demon acts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "כשהיה יושב הבעש״ט עדיין על המזיגה בכפר"
+     ],
+     "confidence": 3,
+     "why": "Besht as village tavern-keeper",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ואמרה לו אמו בני עזוב מן הגוי' הלז"
+     ],
+     "confidence": 3,
+     "why": "Besht's mother speaks",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "ועשתה כשפים שלא ירד גשם",
+      "והבעש\"ט בתפלתו קילקל הכשפים"
+     ],
+     "confidence": 3,
+     "why": "sorcery to withhold rain",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפלל על הגשמים",
+      "והתפלל על גשמים ובאה הכשפנית"
+     ],
+     "confidence": 3,
+     "why": "prayer for rain",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Besht against witch and demon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "בני עזוב מן הגוי' הלז כי היא מכשפה"
+     ],
+     "confidence": 3,
+     "why": "the witch is a gentile woman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "לא היה יכול לכנוס לד׳ אמותיו"
+     ],
+     "confidence": 2,
+     "why": "the demon cannot reach him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "תלך ותזיק את הגוי׳ דרך חלון קטן"
+     ],
+     "confidence": 2,
+     "why": "the witch is harmed by her own demon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ואח״כ תפס אותו בבית הכלא ביער"
+     ],
+     "confidence": 2,
+     "why": "the demon is imprisoned forever",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והציץ בו שהוא יושב בתפיסה ושחק מאוד"
+     ],
+     "confidence": 2,
+     "why": "he sees the invisible imprisoned demon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "אתה העזת לבוא אלי תיכף תיקף"
+     ],
+     "confidence": 2,
+     "why": "Besht addresses the demon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "באה המכשפה לאמו ואמר לה"
+     ],
+     "confidence": 3,
+     "why": "the witch drives the plot with her own agency",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ואמרה לו אמו בני עזוב"
+     ],
+     "confidence": 3,
+     "why": "the mother warns her son",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ושאלו לו וסיפר להם המעשה הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "Besht narrates the tale to his companions",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "נסע עם אנשים דרך יער"
+     ],
+     "confidence": 1,
+     "why": "the frame scene happens on a journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "והציץ בו שהוא יושב בתפיסה ושחק מאוד"
+     ],
+     "confidence": 1,
+     "why": "Besht's laughter, borderline",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "drought / prayer for rain",
+    "the Besht before his revelation (early life)",
+    "imprisoning or binding a demon"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 20,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0052"
+}

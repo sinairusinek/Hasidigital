@@ -1,0 +1,128 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: a false claimant at R. Yitzhak's court loses a child, as the rabbi had warned, and then confesses.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב שפ\"א באו לדין",
+   "end_quote": "ונתחרט והודה לו האמת",
+   "hasidic": true,
+   "summary_en": "Two litigants come before R. Yitzhak, who imposes an oath on one. When the other party presses for the oath, the rabbi says that anyone who lies before him loses a child. This happens, and the liar repents and confesses the truth.",
+   "tags": [
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "a lawsuit judged before the rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ופסק שבועה לאחד וקיבל עליו לשבע"
+     ],
+     "confidence": 3,
+     "why": "legal ruling imposing an oath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "שב\"ד שכנגדו טוען שקר",
+      "כל מי שטוען לפני שקר"
+     ],
+     "confidence": 3,
+     "why": "false claim in court",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "כי חרה לו מאוד"
+     ],
+     "confidence": 2,
+     "why": "the opposing litigant is angered",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ימות אחד מזרעו",
+      "וכן היה שמת אחד מזרעו"
+     ],
+     "confidence": 3,
+     "why": "death of a child as punishment for lying",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וכן היה שמת אחד מזרעו"
+     ],
+     "confidence": 3,
+     "why": "a child dies",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ונתחרט והודה לו האמת"
+     ],
+     "confidence": 3,
+     "why": "the liar regrets and confesses",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "כך הוא דרכי כל מי שטוען לפני שקר",
+      "וכן היה שמת אחד מזרעו"
+     ],
+     "confidence": 2,
+     "why": "the rabbi's warning comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the story is built on a prediction that is fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "a supernatural sanction against perjury",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "oaths / false oaths (shevu'ah)",
+    "litigation and arbitration before a rabbi",
+    "the tzaddik's supernatural sanction against perjury"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0151"
+}

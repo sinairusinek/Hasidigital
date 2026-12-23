@@ -1,0 +1,132 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht hears a heavenly proclamation that R. Yosef the teacher will die, refuses to heal him, a doctor cures him, then the man dies from an ointment the doctor gives him.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שוב שמעתי ממנו פ\"א בדרך נסיעתו",
+   "end_quote": "מחמת קול הכרוז ששמע",
+   "hasidic": true,
+   "summary_en": "On the way to Chmielnik the Besht hears a heavenly proclamation that R. Yosef the melamed will die and refuses to heal him; a doctor cures him, but when the Besht returns the doctor's ointment against lice kills him, and the Besht then explains his refusal.",
+   "tags": [
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שמע כרוז על ר׳ יוסף מלמד"
+     ],
+     "confidence": 3,
+     "why": "Besht hears a heavenly proclamation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "שמע כרוז על ר׳ יוסף מלמד מק\"ק הנ\"ל ימות"
+     ],
+     "confidence": 3,
+     "why": "the foretold death comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "arc is the fulfilment of a foreknown decree",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ולא רצה לרפאו ולא גילה טעמו"
+     ],
+     "confidence": 2,
+     "why": "Besht knows the hidden decree",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ורצו לשלם לו שירפא אותו",
+      "בא דאקטער א׳ וריפא אותו והבריא"
+     ],
+     "confidence": 3,
+     "why": "request for healing; doctor's cure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ומשח את ראשו בזה המשיחה ומת"
+     ],
+     "confidence": 3,
+     "why": "R. Yosef dies",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בדרך נסיעתו של הבעש״ט לחמעלניק",
+      "חזר הבעש״ט לעיר הנ\"ל"
+     ],
+     "confidence": 3,
+     "why": "story turns on the Besht's journey and return",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אז גילה הבעש״ט טעמו שלא רצה לרפאותו"
+     ],
+     "confidence": 3,
+     "why": "the meaning of his refusal becomes clear afterwards",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שוב שמעתי ממנו פ\"א"
+     ],
+     "confidence": 1,
+     "why": "framed as an oral report from a transmitter",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "ע״י רפואות של הדאקטער שריפא אותו"
+     ],
+     "confidence": 1,
+     "why": "the doctor's cure fails against the decree",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly decree (gezera) that cannot be averted",
+    "tsaddik refusing to heal",
+    "physician / medical doctor as a character",
+    "melamed (teacher) as a character"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0083"
+}

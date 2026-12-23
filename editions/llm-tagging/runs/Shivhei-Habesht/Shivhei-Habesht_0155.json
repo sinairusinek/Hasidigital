@@ -1,0 +1,124 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht could not find R. Gershon in the Land of Israel during Friday-night prayer but found him on Sabbath morning, and years later Gershon explains why.",
+  "boundary_note": "Text ends with page numbers and the running head 'שבחי הבעש״ט', plus a repeated catchword 'שבא\"י'."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב הנ\"ל שפ\"א אמר הבעש״ט",
+   "end_quote": "ולמחר הלכתי והתפללתי בב\"הכ",
+   "hasidic": true,
+   "summary_en": "The Besht wonders why he could not find R. Gershon in the Land of Israel during Friday-night prayer but saw him there on Sabbath morning. Years later R. Gershon remembers that he had been at a circumcision in Acre, where he prayed Friday night in the synagogue that lies outside the Land of Israel and on Sabbath morning in the one inside it.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "חפשתי את ר' גרשון ולא מצאתי אותו בא\"י",
+      "ובשבת בבקר בשעת התפילה ראיתי אותו בא״י"
+     ],
+     "confidence": 3,
+     "why": "The Besht perceives Gershon's spiritual location from afar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "span",
+     "quotes": [
+      "ובעכו יש שני בתי כנסיות א' בחוץ לארץ",
+      "ואחד בארץ ישראל"
+     ],
+     "confidence": 3,
+     "why": "The setting is Acre and the borders of the Land of Israel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "בליל שבת בשעת התפילה",
+      "ושבת שם"
+     ],
+     "confidence": 3,
+     "why": "The events take place on the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והלכתי והתפללתי בליל שבת בב\"ה שבח\"ל"
+     ],
+     "confidence": 3,
+     "why": "Prayer in the synagogues drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "נתנו לו מצות מילה בעכו"
+     ],
+     "confidence": 3,
+     "why": "A circumcision is why Gershon was in Acre.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ואח״כ נזכר כי נתנו לו מצות מילה"
+     ],
+     "confidence": 2,
+     "why": "Gershon's later memory explains the Besht's puzzle.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "אם לא שהלך חוץ לתחום"
+     ],
+     "confidence": 2,
+     "why": "The Besht frames the puzzle as a Sabbath boundary (תחום) problem.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב הנ\"ל שפ\"א אמר הבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as an oral report passed on.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ובכמה שנים בא ר׳ גרשון אליו ושאל אותו"
+     ],
+     "confidence": 1,
+     "why": "An interaction between the Besht and R. Gershon.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the halakhic border of the Land of Israel running through Acre",
+    "spiritual presence in the Land of Israel during prayer",
+    "R. Gershon of Kuty as the Besht's brother-in-law (in-law kinship)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0155"
+}

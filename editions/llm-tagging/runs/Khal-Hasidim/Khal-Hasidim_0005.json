@@ -1,0 +1,80 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short legend-like account of the Besht's habit, before his revelation, of hiding in caves and forests between Kuty and Kosów for solitude and immersion. It is borderline: habitual action rather than a single event.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הבעש״ט ז\"ל טרם התגלותו וטרם נסע",
+   "end_quote": "לעין כל עוברי דרך שמה",
+   "hasidic": true,
+   "summary_en": "Before his revelation and his move to Medzhybizh, the Besht hid in forests and caves, mostly in a great cave between Kuty and Kosów, for solitude and cleaving to God, and he had a mikveh there that can still be seen.",
+   "tags": [
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "התחבא במחבואות וביערות ומערות",
+      "כדי שתהיה לו התבודדות בינו ובין השם"
+     ],
+     "confidence": 3,
+     "why": "withdrawal to caves and forests to worship alone",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "והשתוקקתו בדביקות הבורא ית\"ש"
+     ],
+     "confidence": 2,
+     "why": "the purpose of the seclusion is cleaving to God",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "היה לו שמה מקוה מים לטבול א\"ע בכל פעם"
+     ],
+     "confidence": 3,
+     "why": "habitual immersion in the cave's mikveh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "מקוה מים לטבול א\"ע בכל פעם"
+     ],
+     "confidence": 1,
+     "why": "the mikveh is part of the setting, though no scene takes place there",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "הבעש״ט ז\"ל טרם התגלותו"
+     ],
+     "confidence": 2,
+     "why": "the Besht in his concealed period before revelation",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sacred landscape / site still visible today (cave as memorial place)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0005"
+}

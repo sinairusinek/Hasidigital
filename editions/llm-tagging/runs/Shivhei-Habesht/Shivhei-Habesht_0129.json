@@ -1,0 +1,69 @@
+{
+ "unit": {
+  "kind": "continuation_or_fragment",
+  "why": "A short dialogue fragment (the Besht confronting someone who again tried to kill him near Nemirov) that begins mid-narrative with 'שוב' and is followed only by page numbers and a running head 'שבחי הבעש\"ט', so it continues a story from earlier text.",
+  "boundary_note": "Fragment of a story begun earlier (the opening is missing). The trailing numbers 127–133 and the running head are page or print residue."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שוב פ\"א סמוך לק\"ק נעמרוב",
+   "end_quote": "כדרך הערלים שד נושך אותי",
+   "hasidic": true,
+   "summary_en": "The Besht confronts a man who again tried to kill him near Nemirov, telling him he cannot be deceived; the man excuses himself, in the manner of the gentiles, by saying a demon bites him.",
+   "tags": [
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ג״כ רצה להרוג אותי"
+     ],
+     "confidence": 3,
+     "why": "an attempt on the Besht's life",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הלא אתה יודע שאי אפשר להערים אותי"
+     ],
+     "confidence": 2,
+     "why": "the Besht knows the man's hidden intent and cannot be tricked",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "שד נושך אותי"
+     ],
+     "confidence": 2,
+     "why": "a demon is invoked as the cause of the man's urge to kill",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "כדרך הערלים שד נושך אותי"
+     ],
+     "confidence": 1,
+     "why": "the excuse is framed as a gentile way of speaking; the man may be a gentile",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "attempted murder of the tsaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 4,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0129"
+}

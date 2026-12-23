@@ -1,0 +1,151 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht draws close a man known for adultery, and when the rabbi objects, the Besht shows the rabbi his own hidden transgression.",
+  "boundary_note": "Contains inline page/print noise ('80 81 המפורסם שבחי הבעש״ט 82 83 84'); ends with a cross-reference to a parallel story ('ועיין לקמן נ\"א')."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ראה הרב הנ\"ל שבא להבעש״ט איש",
+   "end_quote": "ומעשה כזו הי׳ להבעש״ט פעם שלישית",
+   "hasidic": true,
+   "summary_en": "The rabbi objects that the Besht befriends a known adulterer; the Besht asks whether he is better and next day reveals that the rabbi broke a vow of abstinence, which Maimonides rules is like forbidding his wife to himself; the rabbi checks the ruling and admits it.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "והאיש הלז הי' מפורסם בניאוף",
+      "אני רואה עליך ניאוף"
+     ],
+     "confidence": 3,
+     "why": "Adultery of the visitor and the 'adultery' found in the rabbi are central.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sexual_abstinence",
+     "scope": "span",
+     "quotes": [
+      "אתה קבלת עליך פרישות ועברת על הקבלה הלז"
+     ],
+     "confidence": 3,
+     "why": "The rabbi took on a vow of abstinence and violated it.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "כאילו אסר את אשתו עליו"
+     ],
+     "confidence": 2,
+     "why": "The violated vow is treated as a prohibition.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "שהרמב\"ם פסק שזה כאילו אסר את אשתו עליו",
+      "וברמב\"ם מצא שפסק כן"
+     ],
+     "confidence": 3,
+     "why": "Maimonides' legal ruling decides the case.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אני רואה עליך ניאוף ולמחר אודיע לך בפרטיות"
+     ],
+     "confidence": 3,
+     "why": "The Besht sees a hidden sin supernaturally.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ושמעתי בלילה זו שהרמב\"ם פסק"
+     ],
+     "confidence": 1,
+     "why": "The Besht heard the ruling at night, apparently from a heavenly source.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "span",
+     "quotes": [
+      "וקירב הבעש״ט אותו ודיבר אליו"
+     ],
+     "confidence": 3,
+     "why": "The Besht draws a known sinner close.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אז הודה לדבריו"
+     ],
+     "confidence": 2,
+     "why": "The rabbi belatedly recognizes his own fault.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "האתה טוב ממנו"
+     ],
+     "confidence": 2,
+     "why": "The Besht rebukes the rabbi's self-righteousness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The Besht corrects and instructs the rabbi in his circle.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "נשבע אני ששקר אתם דוברים"
+     ],
+     "confidence": 1,
+     "why": "The rabbi is exposed after protesting his innocence.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "כאילו אסר את אשתו עליו"
+     ],
+     "confidence": 2,
+     "why": "The rabbi's wife is referred to only.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "self-examination / introspection (פישפש במעשיו)",
+    "vows (נדר / קבלה)",
+    "Maimonides as authority"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0081"
+}

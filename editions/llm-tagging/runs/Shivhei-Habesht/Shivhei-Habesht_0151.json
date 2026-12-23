@@ -1,0 +1,71 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A brief anecdote: the Besht refuses a turnip served at his table, revealing he knows it grew in a gentile cemetery, and the others then refuse it too.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי פ\"א נתנו הלפת אצל הבעש״ט",
+   "end_quote": "ונתן אותו בשיפולי השולחן",
+   "hasidic": true,
+   "summary_en": "When a turnip was served at the Besht's table he refused to eat it, saying it had grown in a gentile cemetery; the others also refused, and it was put at the foot of the table.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הלפת הלז גדול בבה\"ק של נכרים"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows supernaturally where the turnip grew.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "ולא רצה הבעש״ט לאכול",
+      "ולא רצו גם הם לאכול"
+     ],
+     "confidence": 1,
+     "why": "Abstaining from food that grew in a gentile cemetery, a quasi-prohibition.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "הלפת הלז גדול בבה\"ק של נכרים"
+     ],
+     "confidence": 1,
+     "why": "Food grown in a cemetery may carry a ritual or legal concern.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ושאלו אותו מפני מה ואמר"
+     ],
+     "confidence": 1,
+     "why": "The others learn the hidden origin of the food only afterwards.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "food purity / spiritual impurity of food (food from a cemetery)",
+    "tsaddik's table / meal"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 5,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0151"
+}

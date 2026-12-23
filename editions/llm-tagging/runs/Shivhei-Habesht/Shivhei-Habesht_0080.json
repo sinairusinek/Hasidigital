@@ -1,0 +1,168 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about the Besht in Chmielnik refusing to heal a proofreader's wife and explaining his refusal and anger to the local rabbi.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחבירי ששמעו מר׳ נחום מטשארנאביל",
+   "end_quote": "ובזה הרוגז בטלתי הדינים ממנו:",
+   "hasidic": true,
+   "summary_en": "In Chmielnik the Besht refuses to heal a proofreader's sick wife and angrily rebukes him; he later tells the local rabbi that the righteous woman's illness protects the town from forest bandits and she will recover once they are gone, and that his anger annulled the harsh judgments resting on the husband.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א הי' הבע״שט בק\"ק חמעלניק",
+      "ואכסני׳ של הבעש״ט הי' סמוך אצל הרב"
+     ],
+     "confidence": 3,
+     "why": "The Besht is staying in Chmielnik, lodging near the rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "לבקש ממנו שיתן רפואה לאשתו ולא רצה",
+      "ממילא יוחזרה לבריאותה"
+     ],
+     "confidence": 2,
+     "why": "A request for healing is the axis of the story; it is refused, and recovery is foretold.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ולא עוד אף שרגז עליו ודיבר אליו",
+      "מפני מה רגז על בה\"מג"
+     ],
+     "confidence": 3,
+     "why": "The Besht's anger is central, and is explained as purposeful.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי היא צדקניות ומחמת חולשתה מגינה על העיר",
+      "שראיתי ששורה עליו דינים"
+     ],
+     "confidence": 3,
+     "why": "The Besht perceives hidden spiritual realities.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "וכשיכלו הלסטים מיער ממילא יוחזרה לבריאותה"
+     ],
+     "confidence": 2,
+     "why": "He predicts her recovery; the text does not narrate the fulfilment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "מגינה על העיר מן הלסטים שביער",
+      "ובזה הרוגז בטלתי הדינים ממנו"
+     ],
+     "confidence": 2,
+     "why": "The Besht annuls harsh judgments over the man; the woman's illness shields the town.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_nefesh",
+     "scope": "span",
+     "quotes": [
+      "ובזה הרוגז בטלתי הדינים ממנו"
+     ],
+     "confidence": 1,
+     "why": "He averts a heavenly decree hanging over a person, though not by a formal pidyon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "ואשתו הי׳ חולה",
+      "כי היא צדקניות ומחמת חולשתה"
+     ],
+     "confidence": 3,
+     "why": "The sick righteous wife triggers the plot but does not act herself.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "כי היא צדקניות ומחמת חולשתה מגינה על העיר"
+     ],
+     "confidence": 2,
+     "why": "The woman is revealed to be a hidden righteous person who protects the town.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "שאל הרב את הבעש״ט מפני מה לא רצה"
+     ],
+     "confidence": 2,
+     "why": "The rabbi learns the hidden meaning of the Besht's puzzling refusal and anger.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ובא הבע״מ לבעש״ט לבקש ממנו"
+     ],
+     "confidence": 2,
+     "why": "A petitioner comes to the Besht with a request and is refused.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מחבירי ששמעו מר׳ נחום מטשארנאביל"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as transmitted by R. Nahum of Chernobyl.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "והוקשה הדבר להרב אב\"ד הנ\"ל"
+     ],
+     "confidence": 1,
+     "why": "The Besht interacts with the town rabbi, son-in-law of the author of Peri Hadash.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "vicarious suffering of a righteous person protecting the community",
+    "the tzaddik's anger as a deliberate means of annulling harsh judgments (המתקת דינים)",
+    "proofreader (מגיה) as a profession",
+    "bandits / robbers in the forest"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0080"
+}

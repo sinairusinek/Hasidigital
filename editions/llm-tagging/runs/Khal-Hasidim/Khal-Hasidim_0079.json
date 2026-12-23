@@ -1,0 +1,89 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: at the Besht's funeral R. Nahman of Horodenka sees nothing, then sees great wonders on his return from the cemetery and speaks of it to R. Zev Kutses.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו בעת הלווית הבעש״ט",
+   "end_quote": "קוצעס שבוודאי צריך להיות כך",
+   "hasidic": true,
+   "summary_en": "At the Besht's funeral R. Nahman of Horodenka wondered that he saw nothing, but on returning from the cemetery he saw great wonders and told R. Zev Kutses that it surely had to be so.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The tale is set at the Besht's funeral and is about the wonders that followed it.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "בעת הלווית הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The Besht's funeral, an aftermath of his death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "וכשבא מן בית עלמין ראה נוראות גדולות"
+     ],
+     "confidence": 2,
+     "why": "He sees awesome supernatural sights while awake.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "מה זה שאין רואה מאומה",
+      "ראה נוראות גדולות"
+     ],
+     "confidence": 2,
+     "why": "The story turns on his supernatural sight: first absent, then present.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ואמר לרבי זאב קוצעס"
+     ],
+     "confidence": 2,
+     "why": "Two disciples of the Besht speak about what happened.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "Framed as a tale heard from the local rabbi.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "funeral / burial rites of a tsaddik",
+    "the tsaddik's power manifest after burial"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0079"
+}

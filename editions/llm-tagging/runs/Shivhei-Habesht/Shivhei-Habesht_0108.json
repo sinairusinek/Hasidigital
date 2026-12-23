@@ -1,0 +1,89 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: a Torah scroll keeps showing errors, and the Besht reveals that it was written with money from card-game fees, so it can never be made fit.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב שהיו מוצאים בס\"ת אחת",
+   "end_quote": "אף אם יתקנו אותה כמה וכמה פעמים",
+   "hasidic": true,
+   "summary_en": "A Torah scroll kept being found to contain errors despite repeated corrections; the Besht perceived that it had been written with money a householder collected from card players, and declared that it would always remain unfit.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ואמר כי ניתנה לכתוב ממעות שקורין שאלדער געלט"
+     ],
+     "confidence": 3,
+     "why": "Besht knows the hidden origin of the money behind the scroll",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וכתב באלו המעות ס\"ת הלז וכן הי׳"
+     ],
+     "confidence": 2,
+     "why": "the hidden cause of the persistent errors is confirmed afterwards",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "שמשחקים בקארטין ונותנים לבעה״ב שכר דיר'"
+     ],
+     "confidence": 2,
+     "why": "money from gambling makes a sacred object unfit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "שאין לה תקנה ולעול' תהי' פסולה"
+     ],
+     "confidence": 2,
+     "why": "a ruling on the fitness (pesul) of a Torah scroll",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ולעול' תהי' פסולה אף אם יתקנו אותה"
+     ],
+     "confidence": 1,
+     "why": "the scroll stays permanently unfit as a consequence of the tainted money",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "only the tzaddik can diagnose a problem that ordinary correction cannot fix",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Torah scroll (sefer Torah) and its fitness",
+    "gambling / card playing",
+    "tainted money used for a sacred object"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 5,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0108"
+}

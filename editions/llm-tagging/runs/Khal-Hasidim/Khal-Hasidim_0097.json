@@ -1,0 +1,123 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about a man travelling to the Besht for Yom Kippur who oversleeps and spends the holiday in the field, which the Besht then explains.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א נסע א׳ על יוה״כ להבעש״ט",
+   "end_quote": "ומן השמים הכריחו אותו לכך",
+   "hasidic": true,
+   "summary_en": "A man rushing to spend Yom Kippur with the Besht stops near Medzhybizh to pray, sleeps through the day and is forced to spend Yom Kippur weeping in the field; when he arrives afterwards the Besht laughs at him and explains that Heaven compelled this so his prayer would raise up the prayers of the people in the fields.",
+   "tags": [
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע א׳ על יוה״כ להבעש״ט",
+      "ובמוצאי י\"כ נסע במהירות להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "journey to the Besht for the holiday",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "set on Yom Kippur",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "אעמוד בכאן להתפלל ובין כך ירעה הסוס",
+      "שהוא היה צריך להעלות בתפילתו תפילת עם שבשדות"
+     ],
+     "confidence": 3,
+     "why": "prayer and its uplifting role central",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "ונצטער הרבה מאד כי אחרי כל היגיעות",
+      "צעק ובכה במר לבו כל הלילה וכל היום"
+     ],
+     "confidence": 2,
+     "why": "grief at missing Yom Kippur with the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וכשבא להבעש״ט עשה צחוק ממנו"
+     ],
+     "confidence": 2,
+     "why": "Besht knows what happened and its hidden reason",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "וכשבא להבעש״ט עשה צחוק ממנו"
+     ],
+     "confidence": 2,
+     "why": "the Besht laughs at him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והענין היה שהוא היה צריך להעלות בתפילתו",
+      "ומן השמים הכריחו אותו לכך"
+     ],
+     "confidence": 3,
+     "why": "mishap revealed as heavenly design",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "להעלות בתפילתו תפילת עם שבשדות"
+     ],
+     "confidence": 1,
+     "why": "elevation of others' prayers, a tsaddik-like function",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "מוכרח הוא להיות י״כ ע״פ השדה בעצמו"
+     ],
+     "confidence": 1,
+     "why": "forced to spend the holiday alone in the field",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "elevation of prayers of simple folk / ascent of stray prayers (העלאת תפילות)",
+    "divine providence behind an apparent mishap",
+    "oversleeping"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0097"
+}

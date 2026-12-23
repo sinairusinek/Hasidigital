@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: on Yom Kippur eve the Besht delays Kol Nidrei until he has led an old priest into a seminal emission, so that the accusation in Heaven is silenced.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א בע\"כ קודם כל נדרי נתאספו",
+   "end_quote": "ובעז\"ה נסתמו פי המקטריגים",
+   "hasidic": true,
+   "summary_en": "On Yom Kippur eve the Besht holds back the prayers. He then talks an old priest who has never had a seminal emission into desiring a nobleman's daughter until the priest has one. This removes the heavenly accusation, so the congregation's prayers can rise.",
+   "tags": [
+    {
+     "tag": "times:holidays",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Set on Yom Kippur eve, at Kol Nidrei",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ועמד הבעש״ט ולא התחיל להתפלל",
+      "שלא היה באפשרי שיעלו התפילות למעלה"
+     ],
+     "confidence": 3,
+     "why": "The plot turns on the Kol Nidrei prayer being delayed and then rising",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "נתאספו כל הקהל לבה\"מד",
+      "ומיד הלך הרב לבהמ\"ד"
+     ],
+     "confidence": 3,
+     "why": "The beit midrash is the setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "איך שכומר א' זקן הולך",
+      "והתחיל הרב לדבר עמו ולשאול בשלומו"
+     ],
+     "confidence": 3,
+     "why": "The Besht talks at length with a Christian priest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lust",
+     "scope": "span",
+     "quotes": [
+      "ונכנס יפיה בלבו עד שמרוב תאותו ראה קרי"
+     ],
+     "confidence": 3,
+     "why": "The Besht deliberately arouses the priest's desire",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הי׳ קטרוג גדול עד שלא היה באפשרי",
+      "ושאלו ממנו מהיכן ידע שנקרי"
+     ],
+     "confidence": 3,
+     "why": "He perceives the heavenly accusation and knows when the emission occurs",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ובעז\"ה נסתמו פי המקטריגים"
+     ],
+     "confidence": 2,
+     "why": "He shields the community from the heavenly accusation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The tsaddik acts on the community's behalf against the accusers in Heaven",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "וגעו כל העם בבכיה"
+     ],
+     "confidence": 1,
+     "why": "The congregation weeps in distress at the delay",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "מדוע אינו נושא אשה הלא לא תהו בראה"
+     ],
+     "confidence": 2,
+     "why": "The Besht's argument with the priest is about marriage and the duty to have children",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "יש לו בת יפת תואר"
+     ],
+     "confidence": 3,
+     "why": "The nobleman's daughter is only referred to",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "באו אנשי סגולתו אליו וסיפר להם המאורע"
+     ],
+     "confidence": 1,
+     "why": "The Besht recounts the event to his close circle",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "כי הנה אצל שר פלוני יש לו בת"
+     ],
+     "confidence": 1,
+     "why": "He may be inventing the offer of the nobleman's daughter as a ruse",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly accusation (kitrug) blocking prayers",
+    "seminal emission (keri) as a theurgic or ritual-purity issue",
+    "non-Jew's merit as a cosmic factor",
+    "tsaddik using a ruse or manipulation"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0120"
+}

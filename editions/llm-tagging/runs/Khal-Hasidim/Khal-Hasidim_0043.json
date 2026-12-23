@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht notices a simple sock-maker going faithfully to synagogue, summons him, questions him about his conduct and declares him the foundation of the synagogue.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "גם שמעתי מר' מאיר הנ\"ל שהיה",
+   "end_quote": "ומזה נראה הנהנה מיגיע כפו בכשרות",
+   "hasidic": true,
+   "summary_en": "While smoking his pipe before prayer, the Besht sees a simple sock-maker walking to synagogue and trembles. His host calls the man mad, but the Besht summons him, buys socks from him and questions him about his honest trade, his secluded life and his prayer. He then declares that the man is the foundation of the synagogue until the Redeemer comes.",
+   "tags": [
+    {
+     "tag": "practice:smoking",
+     "scope": "span",
+     "quotes": [
+      "בעת שעשן הלולקע קודם התפלה"
+     ],
+     "confidence": 3,
+     "why": "The Besht is smoking his pipe before prayer when he sees the man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "את האומן הולך לבה\"כ ונזדעזע מאד"
+     ],
+     "confidence": 3,
+     "why": "The Besht shakes at the sight of the artisan",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי הוא יסוד בה\"כ עד ביאת הגואל"
+     ],
+     "confidence": 2,
+     "why": "The Besht perceives the hidden spiritual stature of a simple man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "ידעתי שהוא שגעון ובוודאי לא ירצה לילך",
+      "כי הוא יסוד בה\"כ עד ביאת הגואל"
+     ],
+     "confidence": 2,
+     "why": "A simple artisan, thought mad by others, is revealed as a pillar of the synagogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story's arc reveals the hidden worth of a simple man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ידעתי שהוא שגעון",
+      "אמר עליו הבעש״ט כי הוא יסוד בה\"כ"
+     ],
+     "confidence": 2,
+     "why": "The man regarded as a madman turns out to be righteous",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "עם יש מנין אני מתפלל בציבור",
+      "היה מתפלל ביחידות"
+     ],
+     "confidence": 3,
+     "why": "His steady synagogue prayer is central to the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:recitation_of_psalms",
+     "scope": "span",
+     "quotes": [
+      "ותהלים איך אתה אומר",
+      "מה שאני יכול לומר בע״פ אני אומר"
+     ],
+     "confidence": 2,
+     "why": "His Psalm recitation is discussed as part of his devotion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "שהלך וטלית ותפילין בידו"
+     ],
+     "confidence": 2,
+     "why": "He is seen carrying his tallit and tefillin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ״א ראה הבעש\"ט בעיר הזאת",
+      "ואמר הבעש״ט לבה״ב צא וראה"
+     ],
+     "confidence": 2,
+     "why": "The Besht is staying with a householder in that town",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story illustrates the virtues of honest work and steady devotion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:virtues",
+     "scope": "span",
+     "quotes": [
+      "ומזה נראה הנהנה מיגיע כפו בכשרות"
+     ],
+     "confidence": 2,
+     "why": "It is framed as a lesson on living honestly from one's own labor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "גם שמעתי מר' מאיר הנ\"ל"
+     ],
+     "confidence": 1,
+     "why": "Told as an oral transmission from a named informant",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "honest manual labor / living from one's own toil (יגיע כפו)",
+    "the simple artisan as a religious exemplar",
+    "honesty in commerce (fixed fair price)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0043"
+}

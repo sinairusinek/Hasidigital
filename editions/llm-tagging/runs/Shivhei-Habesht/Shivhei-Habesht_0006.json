@@ -1,0 +1,183 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht frees a bewitched toll-collector's house from a spirit and is acknowledged by the witch.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א בא מוכסין אחד מעיר קטנה",
+   "end_quote": "ואני לא הייתי בביתו והרג שני שרצים",
+   "hasidic": true,
+   "summary_en": "A toll-collector whose possessions were halved each night by witchcraft comes to the Besht. The Besht has a scribe write protective inscriptions and travels to the man's house. He lays out the amulets and the spirit is expelled; outside, a husk-power shaped like a huge Cossack shrinks and vanishes as he approaches. A gentile witch then concedes to the toll-collector that the Besht is cleverer than she.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:witch",
+     "scope": "span",
+     "quotes": [
+      "ותיכף באתה נכריות ואמרה"
+     ],
+     "confidence": 3,
+     "why": "Gentile woman behind the bewitchment admits defeat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "מוכסין אחד מעיר קטנה שעשו לו כישף"
+     ],
+     "confidence": 3,
+     "why": "Sorcery causes the losses",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:writing_amulets",
+     "scope": "span",
+     "quotes": [
+      "וצווה לסופר לכתוב שמירות בכל חדריו",
+      "וקבע שם הבעש״ט שמירות"
+     ],
+     "confidence": 3,
+     "why": "Protective inscriptions are written and placed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "וצווה לסופר לכתוב שמירות"
+     ],
+     "confidence": 2,
+     "why": "A scribe writes the shemirot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "התחיל הרוח להתגלגל כמו",
+      "נדמה לו כמו קאזאק גדול מאוד",
+      "נתקטן הקליפה עד שבא סמוך"
+     ],
+     "confidence": 3,
+     "why": "Evil spirit / klipah appears and is driven out",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "לגרש הקליפה כי כן היה דרכו"
+     ],
+     "confidence": 3,
+     "why": "The Besht shields the household from witchcraft and spirits",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Central arc is protection from witchcraft and a spirit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "נדמה לו כמו קאזאק גדול מאוד אצל הפישפוש"
+     ],
+     "confidence": 2,
+     "why": "The Besht sees the klipah in its form",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "The toll-collector travels to the Besht for help",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע עם המוכסין וכשבאו לביתו"
+     ],
+     "confidence": 2,
+     "why": "The Besht travels to the victim's home",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "יא מודרע אלע טע מודריישע"
+     ],
+     "confidence": 2,
+     "why": "The Besht is pitted against the witch",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "יא מודרע אלע טע מודריישע"
+     ],
+     "confidence": 2,
+     "why": "The witch concedes he outwitted her",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ותיכף באתה נכריות ואמרה",
+      "בלשון רוסי'"
+     ],
+     "confidence": 3,
+     "why": "Gentile witch addresses the Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ותיכף באתה נכריות ואמרה"
+     ],
+     "confidence": 3,
+     "why": "The witch acts in a short closing scene",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "עד שהפריש ויצא מן הבית"
+     ],
+     "confidence": 2,
+     "why": "The spirit is visibly expelled from the house",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "toll-collector (mokhsin) profession",
+    "klipah taking a Cossack's form",
+    "witch's acknowledgment of the tzaddik's superior power"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0006"
+}

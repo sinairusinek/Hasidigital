@@ -1,0 +1,256 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht in Zaslav averting a blood libel over a dead gentile found in a field, with an appended episode about the local rabbi.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד מעשה שהבעש״ט ישב בק\"ק זאסלב",
+   "end_quote": "ועל כולם הודה לו :",
+   "hasidic": true,
+   "summary_en": "While the Besht spends several Sabbaths in Zaslav, gentiles find a dead non-Jew and plan a blood libel. The Besht, absorbed in ecstatic Zohar study, waves off the messengers. Later he hears supernaturally of the libel, immerses in the mikveh, prays and reassures the community, and the duchess's doctor clears the Jews. He explains that the matter was hidden from him as a punishment for neglecting the eulogy of R. Hayyim of Brody, and he reveals to the Zaslav rabbi the places where he once hid.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The central arc is the Besht protecting the community from a blood libel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ורצו לעשות עלילה על היהודים",
+      "אל תפחדו כי אין חשש כלל"
+     ],
+     "confidence": 3,
+     "why": "The Besht averts the libel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "מצאו עכו״ם מת על השדה",
+      "שהעכו\"ם קיבלו לפני הדוכסה"
+     ],
+     "confidence": 3,
+     "why": "Gentiles accuse the Jews.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "והלכו להדוכסה ואמרו לה שהיהודים הרגוהו",
+      "וצותה את הדאקטר שלה לראות את ההרוג"
+     ],
+     "confidence": 3,
+     "why": "The duchess and her doctor decide the case.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והפחד היה הולך וגדול",
+      "והדוכסה ירא' לנפשה"
+     ],
+     "confidence": 3,
+     "why": "Both the community and the duchess are afraid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "רעדה אחזתם"
+     ],
+     "confidence": 2,
+     "why": "The Jews of the town tremble.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "ונתלהב בהתלהבות גדול ופניו בוערות"
+     ],
+     "confidence": 3,
+     "why": "The Besht is in a state of hitlahavut.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:light_or_fire_as_a_sign_of_righteousness",
+     "scope": "span",
+     "quotes": [
+      "ופניו בוערות"
+     ],
+     "confidence": 2,
+     "why": "His face burns during Zohar study.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "והר' צבי סופר אמר זוהר לפניו"
+     ],
+     "confidence": 3,
+     "why": "The Zohar is being studied.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "והר' צבי סופר אמר זוהר לפניו"
+     ],
+     "confidence": 2,
+     "why": "R. Zvi the scribe is a character.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והרכין את אזנו כמו שרוצה לשמוע",
+      "סבור אתה אני איני יודע שנחבאת"
+     ],
+     "confidence": 3,
+     "why": "He hears distant talk and knows hidden facts.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "חמו לי המקוה במהרה והלך למקוה"
+     ],
+     "confidence": 3,
+     "why": "He immerses in the mikveh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "אני התפללתי במקוה על דבר זה"
+     ],
+     "confidence": 3,
+     "why": "He prays in the mikveh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "אני התפללתי במקוה על דבר זה"
+     ],
+     "confidence": 3,
+     "why": "He prays to annul the libel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אל תפחדו כי אין חשש כלל"
+     ],
+     "confidence": 2,
+     "why": "His assurance comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "כי זה היה לי עונש על שהתעצלתי בהספד"
+     ],
+     "confidence": 3,
+     "why": "The concealment was Heaven's punishment of the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "למה העלימו ממנו דבר זה מקודם והשיבו לי"
+     ],
+     "confidence": 2,
+     "why": "He asks Heaven and receives an answer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ופ\"א אחר שבת באמצע היום אחר אכילה"
+     ],
+     "confidence": 2,
+     "why": "A key scene takes place on the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ושבת שם כמה שבתים",
+      "להבעש\"ט לאכסניא שלו"
+     ],
+     "confidence": 2,
+     "why": "The story turns on the Besht's stay at an inn in Zaslav.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "מצאו עכו״ם מת על השדה",
+      "כי בעלה הדוכס מת מיתה מנוולת"
+     ],
+     "confidence": 2,
+     "why": "Deaths frame the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ע\"כ אמרה אי אפשי לדון דיני נפשות"
+     ],
+     "confidence": 3,
+     "why": "The duchess acts and decides.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "על אשר הרג הקדושים בעלילות שקר"
+     ],
+     "confidence": 1,
+     "why": "Refers to the duke's past libel executions.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "blood libel",
+    "bribery of an official (the doctor)",
+    "neglecting a eulogy for a Torah scholar"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 28,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0034"
+}

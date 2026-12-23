@@ -1,0 +1,152 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: R. Nahman, passing through Zolkiew with merchandise, leads the prayer in the beit midrash without permission and in a new rite. This provokes the anger of the local worshippers.",
+  "boundary_note": "Text appears garbled (a misplaced gloss 'בעל המחבר ספר תולדות יעקב יוסף' is fused into R. Zalman's name). The ending is abrupt but the story seems self-contained."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי פ״א הלך ר׳ נחמן ז\"ל",
+   "end_quote": "הניחו את האיש שהוא תמיד עם השם",
+   "hasidic": true,
+   "summary_en": "R. Nahman, travelling through Zolkiew with goods, goes up to lead the morning prayer in the beit midrash uninvited, using the Hasidic rite. The congregants are enchanted by his sweet prayer but furious at his audacity and his retort about their forefathers, until R. Zalman's disciple R. Alexander tells them to leave him alone, for he is always with God.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ועמד לפ\"הת להתפלל בלי רשות",
+      "התחיל הודו ברוך שאמר"
+     ],
+     "confidence": 3,
+     "why": "He leads the morning service as cantor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "ונכנס לבית המדרש ועטף ט\"ות"
+     ],
+     "confidence": 3,
+     "why": "The scene takes place in the study hall.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "נתמלאו כולם כעס וחימה",
+      "נתמלאו יותר חמה עליו"
+     ],
+     "confidence": 3,
+     "why": "The congregants are enraged.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "פצו פיהם עליו כל אנשי בהמ\"ד",
+      "והיה בדעתם למשכו מן התיבה"
+     ],
+     "confidence": 3,
+     "why": "There is a confrontation between the community and the guest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "הנוסחה אשר לא התפללו אבותינו ואבות אבותינו"
+     ],
+     "confidence": 2,
+     "why": "Local traditionalists object to the new Hasidic prayer rite.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "הניחו את האיש שהוא תמיד עם השם"
+     ],
+     "confidence": 2,
+     "why": "He is characterized as constantly cleaving to God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "ולקח הטו\"ת ונכנס לבית המדרש"
+     ],
+     "confidence": 1,
+     "why": "Tallit and tefillin are mentioned but have no special significance.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "ולקח הטו\"ת ונכנס לבית המדרש"
+     ],
+     "confidence": 1,
+     "why": "Tefillin are only mentioned in passing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הלך ר׳ נחמן ז\"ל דרך ק\"ק זאלראויע עם סחורה"
+     ],
+     "confidence": 2,
+     "why": "The story turns on his stop en route while travelling with goods.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "span",
+     "quotes": [
+      "ומי יאמר שהם בג\"ע"
+     ],
+     "confidence": 1,
+     "why": "His retort casts doubt on the forefathers' standing; this is a borderline fit.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The story praises his sweet prayer and his constant attachment to God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "היו מתוקים מדבש ונופת צופים היו נהנים ושותקים"
+     ],
+     "confidence": 1,
+     "why": "The listeners are captivated despite their anger.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "prayer rite (nusach) controversy / adoption of Sephardi-Lurianic nusach",
+    "leading prayer without permission (communal precedence)",
+    "tsaddik disguised as a merchant"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0066"
+}

@@ -1,0 +1,346 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about R. David of Mikolayev, who misses a minyan on the way to the Besht, is sent into exile by him and is falsely accused in a Lithuanian town until he is vindicated.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה שנסע הרב הקדוש ר' דוד ממיקליעב",
+   "end_quote": "וה׳ הטוב ינהלני באורח מישור אמן",
+   "hasidic": true,
+   "summary_en": "R. David of Mikolayev refuses to complete a village minyan on Yom Kippur eve so that he can reach the Besht, who tells him he failed to repair a waiting soul and sends him into anonymous exile; years later a famous preacher frames him for an attempted adultery, and heavenly knocking leads to his vindication.",
+   "tags": [
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והי' דרכו בקודש תמיד להיות אצל הבעש״ט כל ימים הנוראים"
+     ],
+     "confidence": 3,
+     "why": "He travels to the Besht for the High Holidays.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "שהוכרח ליסע ערב יוה\"כ כל היום עד לפנות ערב",
+      "כל ימי חג הסוכות אשר חג שם"
+     ],
+     "confidence": 3,
+     "why": "The story opens on Yom Kippur and Sukkot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ולא נתן לו הבעש\"ט שלום ולא דבר אליו מאומה",
+      "הנני מוכן לכל אשר יצווני אדוני"
+     ],
+     "confidence": 3,
+     "why": "The Besht's coldness toward him and the penance he imposes.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ואחר יוה\"כ נתן לו שלום בשפה רפה ולא קירבו כלל"
+     ],
+     "confidence": 3,
+     "why": "The Besht refuses to receive him warmly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "המתינ׳ עליך נשמה משבעי' שנה אשר היא שייכה לשורש נשמתך"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows what happened in the village and about the waiting soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "שתתפלל שם ותתקנה",
+      "לכפר על עונך ולתקן הנשמה"
+     ],
+     "confidence": 3,
+     "why": "Repair of a soul and atonement are at stake.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "קבל על עצמך גלות למקום שאין מכירין אותך"
+     ],
+     "confidence": 3,
+     "why": "Exile is imposed as penance for his sin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:asceticism",
+     "scope": "span",
+     "quotes": [
+      "לא שכב על מטה באומרו כי אוהב אנכי לישן על הארץ"
+     ],
+     "confidence": 2,
+     "why": "The self-denial of his exile.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "בהתחפשו במלבושים פשוטים שלא יכירהו"
+     ],
+     "confidence": 3,
+     "why": "He disguises himself in simple clothes; the skullcap is the key evidence.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "ותרא' עצמך בכל מקום לדרש קטן",
+      "ולא נהגו בו כבוד כי לא רדף אח\"ז"
+     ],
+     "confidence": 3,
+     "why": "He hides his greatness and does not seek honour.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "הרב הדרשן הגדול אשר כבר הכירו אותו כל העיר"
+     ],
+     "confidence": 3,
+     "why": "The wicked famous maggid is the antagonist.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lust",
+     "scope": "span",
+     "quotes": [
+      "והתאוה תאוה ר\"ל",
+      "והיצה״ר פיתה אותו ויפת וינסה לילך אליה"
+     ],
+     "confidence": 3,
+     "why": "The preacher's lust for the host's wife.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "וינסה לילך אליה"
+     ],
+     "confidence": 3,
+     "why": "An attempted adultery is the central crime.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "ויקח את המצנפת מעל ראש הרר\"ד",
+      "ויעשה א״ע כאלו הקיץ לקול ההמולה"
+     ],
+     "confidence": 3,
+     "why": "The preacher frames R. David.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "וילעג בו הדרשן מה זאת דרשה",
+      "הלא הוא ע\"ה גמור אינו יכול לדרוש מאומה"
+     ],
+     "confidence": 2,
+     "why": "The preacher's arrogant mockery.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "שתו לכבודו משקה לרוב",
+      "שתה משקה הרבה עד כי חטפתו שינה"
+     ],
+     "confidence": 3,
+     "why": "The host's drunkenness enables the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ובליל ש\"ק כאשר ישבו אצל השלחן",
+      "שיבואו כל העם תיכף אחר הבדל'"
+     ],
+     "confidence": 3,
+     "why": "The main events take place on Shabbat and at its end.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ויאמר הרר\"ד איזה ד\"ת בלעגי שפה",
+      "והרשע הדרשן דרש ביום בבית הכנסת הגדולה"
+     ],
+     "confidence": 2,
+     "why": "Sermons are delivered within the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ויבעט בו הדרשן ברגלו ויאמר אתה העוכר עכרתני"
+     ],
+     "confidence": 3,
+     "why": "The preacher persecutes R. David.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:excommunication",
+     "scope": "span",
+     "quotes": [
+      "להטיל חרם על כל אשר ראה או שמע"
+     ],
+     "confidence": 2,
+     "why": "A ban is declared to find out who knocked.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "והנה קול רעש מכה בכל החלונות היש פה",
+      "עד אשר אמרו לי מן השמים למה אתם מחשים"
+     ],
+     "confidence": 3,
+     "why": "An invisible heavenly voice knocks and calls.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וירוצו כולם לחוץ לראות מי הוא הדופק בחלונות והנה אין שום איש"
+     ],
+     "confidence": 3,
+     "why": "The miraculous knocking stops the flogging.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "אין זאת כי אם מכשף הוא ובכישוף עושה"
+     ],
+     "confidence": 1,
+     "why": "Only an accusation of sorcery is made.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ויצוה הדרשן ליסרו בשוטים עד יתן הודאה",
+      "וכל הכבוד אשר רצו לעשות להר\"ר דוד עשו להרשע"
+     ],
+     "confidence": 3,
+     "why": "R. David is wrongly punished, then the preacher is exposed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ויעמידוהו לפני כל הקהל ידיו אסורות"
+     ],
+     "confidence": 2,
+     "why": "He is publicly humiliated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויבואו ויכירוהו ונפלו על פניהם בוכים",
+      "ויקרעו את האונ\"ש ויראו כי כנים דבריו"
+     ],
+     "confidence": 3,
+     "why": "The townspeople recognise the tsaddik and the truth.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:writing_amulets",
+     "scope": "span",
+     "quotes": [
+      "תחת האונטער שלאק תפור קמיע אחת"
+     ],
+     "confidence": 2,
+     "why": "The sewn-in amulet serves as proof.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ויחרד לב הרר\"ד ויקם ממקומו כי הוא ירא"
+     ],
+     "confidence": 2,
+     "why": "He is anxious about his hidden sin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "הקיצה אשת הפ\"ח ותאמר בצעקה מי אתה",
+      "ותחטוף מצנפת (יארמעלקע) מעל ראשו"
+     ],
+     "confidence": 3,
+     "why": "The host's wife resists and snatches the skullcap, which drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:virtues",
+     "scope": "span",
+     "quotes": [
+      "ומזה ילמד כל אדם מוסר לחשוב שכר מצוה נגד הפסדה"
+     ],
+     "confidence": 1,
+     "why": "The tale closes with an explicit moral lesson.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "penitential self-exile (galut)",
+    "minyan / completing a quorum as a duty",
+    "false accusation and judicial ordeal",
+    "communal host (parnas hodesh) hospitality custom"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 44,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0045"
+}

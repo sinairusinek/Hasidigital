@@ -1,0 +1,213 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht arranging a wedding in the forest for a pure couple, whose promised blessing of a village is later fulfilled.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה נפלאה מרבינו הקדוש הבעש\"ט זי\"ע",
+   "end_quote": "ונתקיי' בהם ברכת רבינו הבעש\"ט",
+   "hasidic": true,
+   "summary_en": "The Besht travels miraculously with disciples into a forest and marries a pure servant couple, promising them a village. After ten years of wandering they raise a lost nobleman's son, and the grateful duke gives them that very village.",
+   "tags": [
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "בואו בניי ואכניס אתכם לחופה",
+      "לשכור עגלה מיוחדת לנסוע על איזה ימים על החתונה"
+     ],
+     "confidence": 3,
+     "why": "the wedding is the central event",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:dance",
+     "scope": "span",
+     "quotes": [
+      "וישירו שירי נועם ורקדו לפניהם בשמחה רבה"
+     ],
+     "confidence": 3,
+     "why": "the disciples dance at the wedding",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:music",
+     "scope": "span",
+     "quotes": [
+      "ויצו לעמוד החופה ולזמר לפני החתן"
+     ],
+     "confidence": 3,
+     "why": "singing at the wedding",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "לפזז ולכרכר לפניהם לשמחם"
+     ],
+     "confidence": 3,
+     "why": "rejoicing with the bride and groom",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והבעש״ט היכר בהם כי לא טעמו טעם חטא"
+     ],
+     "confidence": 3,
+     "why": "the Besht knows of the couple without being told, and sees their purity",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "והבעש\"ט הבטיח להם ד\"ג כפר אחד",
+      "ונתקיי' בהם ברכת רבינו הבעש\"ט"
+     ],
+     "confidence": 3,
+     "why": "the promise of a village comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the arc runs from the promise to its fulfilment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:contraction_of_the_road",
+     "scope": "span",
+     "quotes": [
+      "והסוסים הלכו מעצמם ונשאו את העגלה מהרה"
+     ],
+     "confidence": 2,
+     "why": "a miraculous swift journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וישב הבעש״ט על העגלה ולקח עשרה אנשים מתלמידיו"
+     ],
+     "confidence": 3,
+     "why": "the Besht's journey frames the tale",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "שילמדו עם החתן כל דיני הנשואין"
+     ],
+     "confidence": 2,
+     "why": "teaching the groom the marriage laws",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "בשר ודגים ולחם יי\"ש ומיני מתוקה"
+     ],
+     "confidence": 1,
+     "why": "brandy among the wedding provisions",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ראו ילד נכרי קטן כי הוא תועה ביער",
+      "ויסע מהרה עם הבעה״ב ועם הדוכסה"
+     ],
+     "confidence": 3,
+     "why": "the couple and the non-Jewish duke's son",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "הלכו כל ימי העשר שנים מעיר לעיר"
+     ],
+     "confidence": 1,
+     "why": "the couple's poverty, though not embraced as a virtue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויראה את הנער ויכירהו ויפול על פניו"
+     ],
+     "confidence": 2,
+     "why": "the lost boy is recognised, and the blessing's meaning becomes clear",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "משרת אצל איש כפרי (הראנדאר)"
+     ],
+     "confidence": 1,
+     "why": "the couple served an arendar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "על פתחי נדיבים לתת להם מחי'",
+      "ויתנו לו לאכול ואמנו וגדלו אותו"
+     ],
+     "confidence": 2,
+     "why": "they live on alms and kindly raise the child",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "וגם היא היתה משרתת שם מימי נעוריה"
+     ],
+     "confidence": 2,
+     "why": "the bride acts within the couple; the duchess also appears",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "ולא עלה על לבם ח\"ו לעשות איזה רעה"
+     ],
+     "confidence": 2,
+     "why": "the couple's purity is what earns the reward",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sexual purity / chastity of an unmarried couple rewarded",
+    "foundling child / lost nobleman's son",
+    "blessing of wealth (land grant)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 21,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0085"
+}

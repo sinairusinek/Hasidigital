@@ -1,0 +1,132 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht heals a mute patient whom a great Jewish doctor had given up, then explains the cure to the doctor.",
+  "boundary_note": "Text contains page-number/running-header noise ('115 116 117 עליה שבחי הבעש״ט כג 118...') mid-sentence; the word עליה is duplicated across the page break."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה בחולי אחד שיאש אותו דאקטער",
+   "end_quote": "והגידין ויכולתי לרפאות אותו",
+   "hasidic": true,
+   "summary_en": "A Jewish doctor gives up on a sick man who can no longer speak; the Besht has him fed meat broth and heals him, then explains that sins damage the corresponding limbs and sinews and that he cured the man by persuading his soul to repent.",
+   "tags": [
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ואמר לבשל לו מרק של בשר ותיכף יתחיל לדבר",
+      "וריפא אותו עד שהבריא"
+     ],
+     "confidence": 3,
+     "why": "The Besht cures the patient where the doctor had failed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "ודברתי עם הנשמה שתקבל עליה תשובה",
+      "ובזה נתקנו כל האיברים והגידין"
+     ],
+     "confidence": 3,
+     "why": "The cure works through repairing the soul's sins.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ודברתי עם הנשמה שתקבל עליה תשובה"
+     ],
+     "confidence": 3,
+     "why": "The patient's soul accepts teshuvah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ודברתי עם הנשמה שתקבל עליה תשובה"
+     ],
+     "confidence": 2,
+     "why": "The Besht converses with the patient's soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ותיכף יתחיל לדבר",
+      "וריפא אותו עד שהבריא"
+     ],
+     "confidence": 2,
+     "why": "A man given up for dead recovers miraculously.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "ואין הדם נובע בהם ואדם בסכנה"
+     ],
+     "confidence": 2,
+     "why": "The patient was in mortal danger and beyond medical help.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "כי יש באדם רמ\"ח אברים ושס\"ה גידים",
+      "כנגדן יש רמ\"ח מצות עשה ושס\"ה מצות לא תעשה"
+     ],
+     "confidence": 2,
+     "why": "The Besht's explanation is a homiletic teaching on limbs and commandments.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "וכשיעבור הרבה ל\"ת נתקלקלו הרבה גידים"
+     ],
+     "confidence": 2,
+     "why": "Violating negative commandments damages the sinews.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Shows the Besht's spiritual healing power, which is greater than medicine.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "אתה השגת את החולה בגשמיות ואני השגתי את החולה ברוחניות"
+     ],
+     "confidence": 1,
+     "why": "Contrasts the doctor's physical healing with the Besht's spiritual healing.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "physician vs. tzaddik (medicine vs. spiritual healing)",
+    "correspondence of limbs/sinews to commandments (248/365)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0117"
+}

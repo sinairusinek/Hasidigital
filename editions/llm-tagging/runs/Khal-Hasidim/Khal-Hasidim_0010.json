@@ -1,0 +1,160 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a toll-collector bewitched by sorcery travels to the Besht, who has amulets written and expels the spirit from the house, after which the miller's wife reveals the source of the sorcery.",
+  "boundary_note": "ending is abrupt (the miller's wife's report); the story may continue or be truncated"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א בא מוכסין אחד מעיר קטנה",
+   "end_quote": "ואני לא הייתי בביתי והרג ב׳ שרצים",
+   "hasidic": true,
+   "summary_en": "A toll-collector whose possessions were halved each night by sorcery travels to the Besht. The Besht has a scribe write protective amulets, goes to the house, drives out the spirit and a demonic Cossack-like husk, and the non-Jewish miller's wife then comes weeping to report that her husband came home angry and killed two reptiles.",
+   "tags": [
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "שעשו לו כישוף כל מה שהיה עומד בביתו"
+     ],
+     "confidence": 3,
+     "why": "sorcery against the toll-collector",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:writing_amulets",
+     "scope": "span",
+     "quotes": [
+      "וצוה לסופר לכתוב שמירות בכל חדריו",
+      "וקבע שםהבעש״ט שמירות"
+     ],
+     "confidence": 3,
+     "why": "protective inscriptions written and placed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "וצוה לסופר לכתוב שמירות בכל חדריו"
+     ],
+     "confidence": 2,
+     "why": "scribe writes the amulets",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "שהתחיל הרוח להתגלגל כמו זאוורועחע",
+      "נדמה לו כמו קאזק גדול מאד"
+     ],
+     "confidence": 3,
+     "why": "evil spirit / klipah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "לגרש הקליפה כי כן היה דרכו"
+     ],
+     "confidence": 3,
+     "why": "Besht expels the spirit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "central arc: tzaddik protects from sorcery and demons",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "the toll-collector travels to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע עם המוכסין וכשבאו לביתו"
+     ],
+     "confidence": 2,
+     "why": "Besht travels to the man's house and lodges there",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "נדמה לו כמו קאזק גדול מאד אצל הפישפוש"
+     ],
+     "confidence": 2,
+     "why": "Besht sees the husk others do not",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "באתה נכריות אשת בעל הרחים בבכיה",
+      "בלשון רוסיא"
+     ],
+     "confidence": 3,
+     "why": "non-Jewish miller and his wife",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "באתה נכריות אשת בעל הרחים בבכיה"
+     ],
+     "confidence": 3,
+     "why": "miller's wife comes and speaks",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "כי הלך לביתו סר וזעף"
+     ],
+     "confidence": 2,
+     "why": "the miller came home angry",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the spirit visibly departs the house",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "toll-collecting (mokhes) as a Jewish profession",
+    "sorcery manifest as reptiles killed (magical familiars)",
+    "wind/whirlwind spirit"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0010"
+}

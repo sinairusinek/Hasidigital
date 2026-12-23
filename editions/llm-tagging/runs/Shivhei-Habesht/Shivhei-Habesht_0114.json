@@ -1,0 +1,111 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht warns a boy never to go to the town of Vinnitsa, and decades later the warning comes true.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר' משה בן ר׳ יעקיל ממעזיבוז",
+   "end_quote": "אחר הנשואין שלו ארבעים שנה או יותר",
+   "hasidic": true,
+   "summary_en": "When R. Moshe's father brings him to the Besht for a blessing, the Besht warns him never to go to Vinnitsa; though he avoids the town all his life, near his death he is falsely accused over his travel pass, taken there against his pleas, and dies in prison more than forty years after his marriage.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole arc is the Besht's warning coming true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "השמר לך לא תסע לעיר וויינעציא",
+      "ותפסו אותו שם ומת בתפיסה"
+     ],
+     "confidence": 3,
+     "why": "The Besht's warning about the town is fulfilled.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכשב' אביו עמו להבעש״ט לברכו"
+     ],
+     "confidence": 2,
+     "why": "The father brings his son to the Besht for a blessing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "ועשו לו עלילה מחמת הבילעט",
+      "ותפסו אותו שם ומת בתפיסה"
+     ],
+     "confidence": 3,
+     "why": "He is arrested over his travel pass and imprisoned.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ועשו לו עלילה מחמת הבילעט"
+     ],
+     "confidence": 1,
+     "why": "He is the target of a false accusation.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ומת בתפיסה"
+     ],
+     "confidence": 3,
+     "why": "He dies in prison.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכשב' אביו עמו להבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "Family of the protagonist rather than of the tsaddik; borderline at best.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "וכשסיפר לי זה לא היו שני' רבים"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as first-hand oral testimony.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "inescapable fate / a foretold doom that cannot be avoided",
+    "a tsaddik's warning given as a blessing",
+    "travel papers (bilet) as the cause of arrest"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0114"
+}

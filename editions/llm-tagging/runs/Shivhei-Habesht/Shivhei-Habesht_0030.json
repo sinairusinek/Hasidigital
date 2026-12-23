@@ -1,0 +1,149 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Gershon (the Besht's brother-in-law) in the Land of Israel: his wife is mocked and he strikes the mocking woman dumb.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד שמעתי מר' פנחס בהיות רבי גרשון",
+   "end_quote": "יכול' לדב׳ ונתאלמ' האשה הזאת:",
+   "hasidic": true,
+   "summary_en": "In the Land of Israel the women mock R. Gershon's wife with a song because she does not strain the water; he asks to be shown the author of the song, spits, and she is struck dumb.",
+   "tags": [
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story is set in the Holy Land.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ואשת ר' גרשון לא ידעה מזה"
+     ],
+     "confidence": 3,
+     "why": "R. Gershon's wife is a character.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "ובאה לביתה בבכיה גדול למה הביאתני למרחקים"
+     ],
+     "confidence": 2,
+     "why": "The wife complains and drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "וחברו הנשים זמר של לצנות"
+     ],
+     "confidence": 3,
+     "why": "The mocking women, and the one woman who is punished, act in the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ולצצו ממנה בבה״כ",
+      "שמתלוצצים ממני"
+     ],
+     "confidence": 3,
+     "why": "The wife is publicly mocked.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "ובאה לביתה בבכיה גדול"
+     ],
+     "confidence": 2,
+     "why": "She weeps.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ונתאלמ' האשה הזאת"
+     ],
+     "confidence": 3,
+     "why": "The mocker is struck dumb.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ורקק ואמר בלשון תימה",
+      "ונתאלמ' האשה הזאת"
+     ],
+     "confidence": 3,
+     "why": "His words and spitting cause her to become mute.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "הראני את האשה שחברה זה השיר"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon confronts the woman who mocked his wife.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "ופייס ר׳ גרשון אותה"
+     ],
+     "confidence": 2,
+     "why": "He comforts his wife.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Straining water because of worms is a custom tied to halakhah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "ולצצו ממנה בבה״כ"
+     ],
+     "confidence": 1,
+     "why": "The mockery happens in the synagogue.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "local custom (straining water) and immigrant unfamiliarity with it",
+    "mockery / slander through song",
+    "curse causing muteness"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 1
+ },
+ "id": "Shivhei-Habesht_0030"
+}

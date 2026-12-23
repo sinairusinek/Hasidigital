@@ -1,0 +1,131 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht spends a Sabbath in Balta and foretells its destruction and rebuilding, and the local rabbi explains the curse as the Besht's anger at merchants who disturbed his teaching.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה מפי חמיו של ר' פאלק הכהן",
+   "end_quote": "מה לך באלטי עדיין תצמח עליך צרה",
+   "hasidic": true,
+   "summary_en": "The Besht spends a Sabbath in Balta and foretells that the town will be destroyed and rebuilt; the local rabbi explains that the curse came after gentile merchants at a fair drove their wagons noisily during the third Sabbath meal and disturbed the Besht's Torah teaching, angering him.",
+   "tags": [
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ואמר שהעיר הזאת תחרב פ\"א ואח\"כ תבנה",
+      "עדיין תצמח עליך צרה"
+     ],
+     "confidence": 3,
+     "why": "Prediction of the town's destruction and rebuilding",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The whole tale turns on the prophecy about Balta",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "שבת בק\"ק באלטע",
+      "בעת סעודה שלישית בעת שאמר הבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "The Sabbath stay and the third meal are the setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והיו מבלבלים אותו ורגז ואמר"
+     ],
+     "confidence": 3,
+     "why": "The Besht is angered by the disturbance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "והיה שם רוב סוחרים נכרים וישמעאלי' וקדר"
+     ],
+     "confidence": 3,
+     "why": "Gentile merchants disturb the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "בעת שאמר הבעש״ט ז\"ל תורה"
+     ],
+     "confidence": 2,
+     "why": "The Besht delivers Torah at the third meal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שבת בק\"ק באלטע"
+     ],
+     "confidence": 2,
+     "why": "The Besht stays in Balta en route, and the story turns on that stay",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "מה לך באלטי עדיין תצמח עליך צרה"
+     ],
+     "confidence": 2,
+     "why": "The town is cursed for the disturbance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והיו רצים בעגלות בעת סעודה שלישית"
+     ],
+     "confidence": 1,
+     "why": "Disturbance by the merchants and the tzaddik's reaction",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "מעשה מפי חמיו של ר' פאלק הכהן"
+     ],
+     "confidence": 1,
+     "why": "Framed as an oral transmission from a named source",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "curse of a town by a tzaddik",
+    "fairs and markets as setting",
+    "local rabbi explaining a tzaddik's saying"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0029"
+}

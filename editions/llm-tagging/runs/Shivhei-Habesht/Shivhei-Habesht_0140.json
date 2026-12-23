@@ -1,0 +1,144 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht and R. David Purkes in Konstantin, a shochet who slaughters without showing his knife, and the Besht's ruling that the fowl may be eaten.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה שבא ר' דוד פורקעס עם הבעש״ט",
+   "end_quote": "והבעש״ט לא הקפיד ע\"ז",
+   "hasidic": true,
+   "summary_en": "In Konstantin the Besht orders the shochet to show him his knife. The shochet does not wait and slaughters the fowl through the householder's wife while the Besht prays. The Besht looks at the salted birds and permits eating them. R. David Purkes refuses to eat, and the Besht does not mind.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "וצוה הבעש״ט שיבא השוחט להראות לו הסכין",
+      "ובא השוחט ולא רצה להמתין"
+     ],
+     "confidence": 3,
+     "why": "the shochet is a central character",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:ritual_slaughtering",
+     "scope": "span",
+     "quotes": [
+      "שיבא השוחט להראות לו הסכין",
+      "כבר בא ושחט העופות"
+     ],
+     "confidence": 3,
+     "why": "knife inspection and slaughter are the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "והביט בהם הבעש״ט ואמר שיאכל",
+      "ורבי דוד הנ\"ל לא רצה לאכול"
+     ],
+     "confidence": 3,
+     "why": "whether the meat is kosher is the question at issue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "ורבי דוד הנ\"ל לא רצה לאכול"
+     ],
+     "confidence": 2,
+     "why": "R. David refrains, fearing the meat is forbidden",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שבא ר' דוד פורקעס עם הבעש״ט לק\"ק קאשטאנטין"
+     ],
+     "confidence": 3,
+     "why": "the Besht is staying in a town while travelling",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ועמד הבעש״ט להתפלל",
+      "ואחר התפילה אמ׳ הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "the slaughter happens while the Besht is praying",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "ולא בא תיכף",
+      "ולא רצה להמתין"
+     ],
+     "confidence": 2,
+     "why": "the shochet ignores the Besht's order to show the knife",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והביט בהם הבעש״ט ואמר שיאכל"
+     ],
+     "confidence": 1,
+     "why": "the Besht judges the slaughter fit just by looking",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "וגער באשת בעה״ב שתתן לו לשחוט ונתנה"
+     ],
+     "confidence": 3,
+     "why": "the householder's wife hands over the fowl",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "והבעש״ט לא הקפיד ע\"ז"
+     ],
+     "confidence": 1,
+     "why": "the Besht is not offended that his companion refuses his ruling",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ורבי דוד הנ\"ל לא רצה לאכול והבעש״ט לא הקפיד"
+     ],
+     "confidence": 2,
+     "why": "the Besht and his companion differ on a stringency",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "kashrut stringency, i.e. a disciple being stricter than the master's ruling"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0140"
+}

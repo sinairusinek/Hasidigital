@@ -1,0 +1,177 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a man in Mezritch gives hidden charity, is taught by R. Yitzhak, dies, and keeps visiting him from Gan Eden.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו איש א׳ היה",
+   "end_quote": "שימחול לי הת\"כ ומחל לו הת״כ",
+   "hasidic": true,
+   "summary_en": "In Mezritch, a wealthy, unlearned man nearing old age starts slipping charity in secret into R. Yitzhak's tefillin bag. Once discovered, he is drawn close by R. Yitzhak and taught Mishnah, Ein Yaakov and Zohar. Before dying he pledges by handshake to appear to R. Yitzhak, and after death he visits from Gan Eden to reveal how Zohar passages are studied there, until he asks to be released from the pledge because descending from the upper worlds is bitter to him.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "ועלה בדעתו ליתן צדקה בסתר"
+     ],
+     "confidence": 3,
+     "why": "secret charity triggers the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "חשב בלבו מה זה עשיתי כל ימי חיי",
+      "שכליתי כל ימי בהבל וריק בלא תורה"
+     ],
+     "confidence": 3,
+     "why": "an aging man turns from a wasted life",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "והניח בכל יום בכיס של תפילין"
+     ],
+     "confidence": 3,
+     "why": "the money is hidden in the tefillin bag",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "וללמוד עמו ששה סדרי משנה",
+      "ולמד ספרי יראים וספרי מוסר וספר זוהר"
+     ],
+     "confidence": 3,
+     "why": "his course of study is central",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "וביקש מהשמש דבהמ״ד שיתן עינו"
+     ],
+     "confidence": 2,
+     "why": "the discovery happens in the study hall",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ממשמש בכיס של תפילין שלי בעת התפלה"
+     ],
+     "confidence": 1,
+     "why": "prayer time is the setting of the discovery",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ואחר התפילה גילה להר' יצחק אותו האיש"
+     ],
+     "confidence": 2,
+     "why": "the anonymous donor is identified",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וכשנפל למשכב קודם מותו",
+      "בעת פרידת הנשמה וילמדו משניות"
+     ],
+     "confidence": 3,
+     "why": "his death is depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "והחברה בלימודם בעדי תקנו הדבר",
+      "וגמרו כל המשניות בעד נשמתו"
+     ],
+     "confidence": 2,
+     "why": "posthumous study repairs his soul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ולאחר שלשים נראה להר' יצחק הנ\"ל",
+      "והי׳ הולך ובא אליו בכל עת"
+     ],
+     "confidence": 3,
+     "why": "the dead man's soul visits and talks with R. Yitzhak",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "מנוחתי בין הצדיקים בג״ע",
+      "כי העלו אותי לעולמות עליונים"
+     ],
+     "confidence": 2,
+     "why": "Gan Eden and the upper worlds are described",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "וגילה לו האיך שלומדים המאמ׳ בג\"ע"
+     ],
+     "confidence": 2,
+     "why": "heavenly interpretation of Zohar passages is revealed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "מנוחתי בין הצדיקים בג״ע"
+     ],
+     "confidence": 1,
+     "why": "the soul's rest after death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "framed as heard from the local rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "handshake pledge (תקיעת כף) of the dead to appear to the living",
+    "Mishnah study for the soul of the dead (chevra mishnayot)",
+    "a simple man becoming learned in old age"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 20,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0047"
+}

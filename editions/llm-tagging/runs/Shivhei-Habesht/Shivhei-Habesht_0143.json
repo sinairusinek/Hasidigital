@@ -1,0 +1,71 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A brief anecdote: the Besht's tzitzit become soiled with mud, and he reads this as a sign that R. Moshe of Shatnow has died.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו שפ\"א נתטנף ציצתו",
+   "end_quote": "שירשימו אותו בציציותי",
+   "hasidic": true,
+   "summary_en": "When the Besht's tzitzit were soiled with mud, he said that R. Moshe of Shatnow had died, and added that he had not thought him worthy of being inscribed in his tzitzit.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אמר שמת ר' משה משאטנאווע"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows of a distant death from a sign on his garment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "שמת ר' משה משאטנאווע"
+     ],
+     "confidence": 2,
+     "why": "The death of R. Moshe is the event that is reported and perceived.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "נתטנף ציצתו של הבעש״ט של טליתו בטיט"
+     ],
+     "confidence": 2,
+     "why": "The tzitzit of the tallit carry spiritual significance as a register of souls.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אני לא החזקתי אותו בזה שירשימו אותו בציציותי"
+     ],
+     "confidence": 1,
+     "why": "The Besht realizes only afterwards that R. Moshe had a bond to him that he had not recognized.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "omen or sign read from a ritual object",
+    "tzitzit as a spiritual bond between the tzaddik and the souls attached to him",
+    "chain of oral transmission (heard from the local rabbi)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 4,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0143"
+}

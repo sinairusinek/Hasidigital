@@ -1,0 +1,129 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative about R. Shmelke's arrival as rabbi of Nikolsburg: before receiving the townspeople he speaks greetings to himself, is overheard, and explains why.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויהי שמות האחים הצדיקים הלוך וגדול",
+   "end_quote": "כדברים אשר דברתי אל לבי",
+   "hasidic": true,
+   "summary_en": "On arriving as rabbi of Nikolsburg, R. Shmelke asks for two hours alone and greets himself as 'rabbi of Nikolsburg'. Hidden men overhear this. He then explains, through Avot's 'let your fellow's honor be dear to you as your own', that he did it to guard himself against the pride that public honor could bring.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the whole act guards against being affected by honor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "שלא יתגאה האדם חלילה חלילה",
+      "ותזוח חלילה דעתי"
+     ],
+     "confidence": 3,
+     "why": "pride is the danger he guards against",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the story illustrates the tzaddik's humility",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:inauguration",
+     "scope": "span",
+     "quotes": [
+      "נתקבל לאבד״ק ניקלשפורג",
+      "כי כל בני העיר באו להקביל פניו"
+     ],
+     "confidence": 3,
+     "why": "he takes up his post as rabbi of the town",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ובזה אני מפרש יהי כבוד חבירך חביב עליך כשלך"
+     ],
+     "confidence": 3,
+     "why": "his explanation is an interpretation of a Mishnah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "מה הית' כוונתו בדבר הזה"
+     ],
+     "confidence": 2,
+     "why": "his puzzling act is later understood",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "ברוב אנחות"
+     ],
+     "confidence": 1,
+     "why": "he sighs over the honor given to him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "ויבקש מאוד כי יניחו לו כשתי שעות"
+     ],
+     "confidence": 1,
+     "why": "brief seclusion before receiving people",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ויהי כאשר בא הרב מוהר\"ש לניקלשפורג"
+     ],
+     "confidence": 1,
+     "why": "arrival in a new town, though the journey itself is not the subject",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והרב הק׳ מוהר\"פ נתקבל לאבד״ק פראנקפורט דמיין"
+     ],
+     "confidence": 1,
+     "why": "his brother, R. Pinhas, is mentioned only in passing",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "appointment as communal rabbi (not Hasidic rebbe)",
+    "eavesdropping on a tzaddik",
+    "honor (kavod) and how to receive it"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0198"
+}

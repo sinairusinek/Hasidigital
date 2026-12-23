@@ -1,0 +1,152 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht cannot find R. Gershon in the Land of Israel during Friday-night prayer but sees him there on Sabbath morning, and R. Gershon later explains why.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב הנ\"ל שפ\"א אמר הבעש״ט",
+   "end_quote": "והתפללתי בבה\"כ שבא\"י :",
+   "hasidic": true,
+   "summary_en": "During Sabbath prayer the Besht spiritually searches for his brother-in-law R. Gershon in the Land of Israel; he misses him on Friday night but finds him in the morning. Years later R. Gershon explains that he spent that Sabbath in Acre for a circumcision. He first prayed in the synagogue that lies outside the halakhic Land of Israel, regretted it, and next day prayed in the one inside the Land.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "חפשתי את ר' גרשון ולא מצאתי אותו בא\"י",
+      "ובשבת בבקר בשעת התפלה ראיתי אותו בא\"י"
+     ],
+     "confidence": 3,
+     "why": "The Besht perceives from afar where R. Gershon prays.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story is set in the Land of Israel and Acre and turns on its border.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "בליל שבת בשעת התפלה",
+      "ושבת שם"
+     ],
+     "confidence": 3,
+     "why": "The events take place on Sabbath eve and Sabbath morning.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והלכתי והתפללתי בליל שבת בבה\"כ שבח\"ל",
+      "ולמחר הלכתי והתפללתי בבה\"כ שבא\"י"
+     ],
+     "confidence": 3,
+     "why": "Prayer in each of the two synagogues drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "נתנו לו מצות מילה בעכו"
+     ],
+     "confidence": 3,
+     "why": "A circumcision honour is the reason R. Gershon was in Acre.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "אם לא שהלך חוץ לתחום",
+      "א' בחוץ לארץ ואחד בא\"י"
+     ],
+     "confidence": 2,
+     "why": "The Sabbath boundary and the legal border of the Land of Israel are at issue.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ואח\"כ נזכר כי נתנו לו מצות מילה בעכו"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon's later recollection explains the Besht's puzzling observation.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב הנ\"ל שפ\"א אמר הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The tale is framed as heard from a rabbi and as told by the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "ראיתי אותו בא\"י"
+     ],
+     "confidence": 1,
+     "why": "The Besht's seeing during prayer may be a vision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:journey_to_heaven",
+     "scope": "span",
+     "quotes": [
+      "חפשתי את ר' גרשון ולא מצאתי אותו בא\"י"
+     ],
+     "confidence": 1,
+     "why": "The search during prayer may imply an ascent of the soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "כאב לי לבי עד״ז מפני מה לא התפללתי בא\"י"
+     ],
+     "confidence": 1,
+     "why": "R. Gershon's regret over where he prayed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובכמה שנים בא ר' גרשון אליו"
+     ],
+     "confidence": 1,
+     "why": "R. Gershon is the Besht's brother-in-law; extended family only.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the holiness of praying inside the Land of Israel versus outside it",
+    "the halakhic border of the Land of Israel at Acre"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0091"
+}

@@ -1,0 +1,152 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht interrupts his prayer to buy wood from a gentile and overpay him, then explains to his disciples that this silenced a heavenly accusation.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א התפלל הבעש״ט לפני התיבה",
+   "end_quote": "בזה נסתמו טענת המקטרג",
+   "hasidic": true,
+   "summary_en": "The Besht stops in mid-prayer to buy a cart of wood from a gentile and pays him generously, including brandy, so that the gentile's praise of the Jews would silence a heavenly accusation against village Jews who cheated gentiles in their accounts.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "התפלל הבעש״ט לפני התיבה ובאמצע התפלה הפסיק תפלתו"
+     ],
+     "confidence": 3,
+     "why": "Leading prayer at the lectern is the setting of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "וראה גוי א׳ מוכר עצים וקנה ממנו עגלה עצים",
+      "ואמר הגוי בריך אלהון דיהודאי"
+     ],
+     "confidence": 3,
+     "why": "The plot turns on the Besht's dealing with a gentile wood-seller",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שבעת תפלתו ראה קיטרוג למעלה על עם ב\"י"
+     ],
+     "confidence": 3,
+     "why": "During prayer he perceives an accusation in heaven",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "והוצרך לסתום פי המקטרג בזה",
+      "בזה נסתמו טענת המקטרג"
+     ],
+     "confidence": 3,
+     "why": "He shields the Jews from a heavenly accusation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The central arc is averting danger to the Jewish community",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והוצרך לסתום פי המקטרג בזה"
+     ],
+     "confidence": 2,
+     "why": "The tsaddik's power to intercede on behalf of the people",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "מה שהם מטעים בחשבון את הגוים"
+     ],
+     "confidence": 2,
+     "why": "Village Jews deceive gentiles in their accounts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ושאלו התלמידים את הבעש״ט מה שהפסיק"
+     ],
+     "confidence": 2,
+     "why": "The disciples question the master and he explains his act",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "צוה ליתן לו י\"ש"
+     ],
+     "confidence": 1,
+     "why": "Brandy is given to the gentile, though no one is shown drinking it",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והשיב שבעת תפלתו ראה קיטרוג למעלה"
+     ],
+     "confidence": 2,
+     "why": "The hidden meaning of the strange act is revealed afterwards",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "והוליך הגוי העצים אחריו לבהמ״ד"
+     ],
+     "confidence": 2,
+     "why": "The synagogue or study hall is the setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "אשר יש לו עם קדוש כזה"
+     ],
+     "confidence": 1,
+     "why": "The gentile praises the honesty and generosity of Jewish dealing",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly accusation (kitrug) / the accuser",
+    "kiddush ha-Shem: sanctifying God's name before gentiles",
+    "interrupting prayer for an urgent cause",
+    "honest commerce with gentiles"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0114"
+}

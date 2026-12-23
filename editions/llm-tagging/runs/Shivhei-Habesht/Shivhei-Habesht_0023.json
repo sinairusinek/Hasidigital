@@ -1,0 +1,205 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "After a closing acknowledgment line, the division narrates how the Besht advised the rabbi of Rashkov about his longing for the Land of Israel, and how rains forced the rabbi to spend a Sabbath in Sharigrad praying for the city, which the Besht perceived from afar.",
+  "boundary_note": "Opens with the tail of a preceding acknowledgment ('ואפריון נמטי...'). The Besht's explanation refers back to an earlier tale of the preacher (המוכיח) who heard the heavenly proclamation against Sharigrad."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ושמעתי מהרב דקהלתינו מ' גדליה ז\"ל",
+   "end_quote": "שהיה כמה שנים קודם מעשה זו",
+   "hasidic": true,
+   "summary_en": "The Besht tells the rabbi of Rashkov that his urges to go to the Holy Land are Satan's way of stopping him from praying for his city. Later, travelling to the Besht, the rabbi is held by rain in Sharigrad, a city he was angry at, and spends the Sabbath praying for it. The Besht sees this from afar, laughs, and explains that the rabbi's prayer only softened the decree, so the city burned piecemeal and its people died in the Uman massacre and a later plague.",
+   "tags": [
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "span",
+     "quotes": [
+      "שכמה פעמים חשק הרב לנסוע לאה״ק"
+     ],
+     "confidence": 2,
+     "why": "longing to travel to the Holy Land, discouraged by the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הרב לבעש״ט על שבת"
+     ],
+     "confidence": 3,
+     "why": "rabbi travels to the Besht for Shabbat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "והי׳ מתפלל כל השבת עבור העיר"
+     ],
+     "confidence": 3,
+     "why": "the Sabbath in Sharigrad is the core scene",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והיה כעס על העיר מאוד",
+      "ומה שרגזתי עליו על שהוציא מפיו"
+     ],
+     "confidence": 3,
+     "why": "the rabbi is angry at the city; the Besht was angry at the preacher",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וכן הי׳ שפסקו תיכף הגשמי'"
+     ],
+     "confidence": 2,
+     "why": "the rain stops at once when he agrees to stay",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "התפלל בעד העיר",
+      "והי׳ מתפלל כל השבת עבור העיר"
+     ],
+     "confidence": 3,
+     "why": "intercessory prayer for the city",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והבעש״ט ראה ששבת בק' ק\"ק שארי גראד"
+     ],
+     "confidence": 3,
+     "why": "the Besht sees from afar where the rabbi spent the Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "עד שתשרוף כל העיר וכן הי׳ שנשרף בכמה פעמים"
+     ],
+     "confidence": 3,
+     "why": "the Besht's foretelling of the fires comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כדי שלא להתפלל עבור העיר",
+      "הייתי מבטל הגזירה מן העיר"
+     ],
+     "confidence": 2,
+     "why": "the tsaddik's intercession can annul or soften decrees on a city",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "אלא שנתנו להם הרחבה שלא תשרוף בפעם אחת"
+     ],
+     "confidence": 2,
+     "why": "prayer partly mitigates the decree on the community",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "סבור אתה שהמוכיח הי' משקר ח\"ו"
+     ],
+     "confidence": 2,
+     "why": "the preacher who heard the proclamation (from the previous tale)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "כי אמת ששמע הכרוז"
+     ],
+     "confidence": 2,
+     "why": "the heavenly proclamation heard by the preacher",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "נהרגו בק' אומיןבעת הבריחה"
+     ],
+     "confidence": 3,
+     "why": "the Uman massacre (Haidamak revolt)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ואותן שנגזרה עליהם למות בדבר ר\"ל מתו בדבר"
+     ],
+     "confidence": 2,
+     "why": "deaths by massacre and plague",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ואותן שגזרו עליהם הרציחה נהרגו"
+     ],
+     "confidence": 2,
+     "why": "a heavenly decree on the city is carried out",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ומגעגע לפניו כבן יחיד"
+     ],
+     "confidence": 2,
+     "why": "the intimate relationship between the Besht and the rabbi of Rashkov",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "ושחק ואמ' לאנשי סגולתו",
+      "רבינו מה השחוק"
+     ],
+     "confidence": 1,
+     "why": "the Besht laughs knowingly about the incident",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Satan hindering a tsaddik's intercession by sending a false urge",
+    "heavenly decree on a whole city and its postponement",
+    "harmful effect of speaking a decree aloud"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 21,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0023"
+}

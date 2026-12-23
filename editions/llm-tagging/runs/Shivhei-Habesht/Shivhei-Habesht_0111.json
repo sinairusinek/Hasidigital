@@ -1,0 +1,132 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative in which the Besht, hearing R. Gershon study a mishnah, foretells the fate of Gershon's two enemies, and the prediction comes true.",
+  "boundary_note": "Opens with a Zohar Hadash teaching that frames the tale."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מפי הרב דק\"ק נעמרוב ודק\"ק פולונאי",
+   "end_quote": "שיכנוס שכנוס לביתו ופייס אותו",
+   "hasidic": true,
+   "summary_en": "Hearing his brother-in-law R. Gershon study a mishnah, the Besht foretold from it that of Gershon's two enemies one would make peace with him and the other would suffer a great downfall; the factor was later taken in iron chains, and the other enemy reconciled with Gershon on a holiday.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story's arc is the Besht's prediction coming true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אחד ישלים עמך והשני יהי׳ לו מפלה גדולה",
+      "ישראל גיסי אמר בשנ' העבר׳ שכן יהי׳"
+     ],
+     "confidence": 3,
+     "why": "The Besht foretells the fate of the two enemies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כשהי׳ שומע אחד שונה הי' יודע מה שיהיה",
+      "שני שונאים יש לך בכאן"
+     ],
+     "confidence": 3,
+     "why": "The Besht reads the future from hearing someone study.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "שהייתי שונה משניות אחר התפילה וגרסתי משנה אחת"
+     ],
+     "confidence": 3,
+     "why": "R. Gershon studies mishnayot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ישראל גיסי אמר",
+      "אמר בנו של ר' גרשון לאמו"
+     ],
+     "confidence": 3,
+     "why": "R. Gershon is the Besht's brother-in-law, and Gershon's son and wife appear.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "שני שונאים יש לך בכאן",
+      "והלך לפני בית השונא האחד"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon has two enemies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "הולך לקבל פני הנגידים בי״ט"
+     ],
+     "confidence": 2,
+     "why": "The reconciliation happens on a holiday visit.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "אמר בנו של ר' גרשון לאמו"
+     ],
+     "confidence": 2,
+     "why": "Gershon's wife is addressed by her son but does not act.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "שלקחו את הפאקטער בשלשלאות של ברזל"
+     ],
+     "confidence": 1,
+     "why": "The factor's arrest implies the authorities, though they are not shown.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:sermon",
+     "scope": "span",
+     "quotes": [
+      "כתוב בזהר חדש וז\"ל כל אינון תנאים ואמוראים"
+     ],
+     "confidence": 1,
+     "why": "A Zohar Hadash teaching frames the narrative.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "divination from mishnah study (reading the future from Torah learning)",
+    "reconciliation of enemies"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0111"
+}

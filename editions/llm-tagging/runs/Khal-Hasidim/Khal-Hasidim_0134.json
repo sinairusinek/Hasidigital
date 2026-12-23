@@ -1,0 +1,143 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single first-person tale, passed down through a chain of tellers, about R. Gershon immersing in the sea from a ship, nearly drowning and being rescued by a man who then vanishes.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל שהרב הקדוש מ' גרשון",
+   "end_quote": "משמע מני׳ האי טעיי' הוי",
+   "hasidic": true,
+   "summary_en": "R. Gershon explains, in a tale passed from teller to teller, that he saw harsh judgments on the ship and immersed in the sea to annul them; the ship sailed off, he nearly drowned, and a man rescued him who could not be found on the ship afterwards, a sign that the rescue was miraculous.",
+   "tags": [
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "ורציתי לטבול לבטל הדינים",
+      "שטבלת בים בשעה שהספינה מהלכת"
+     ],
+     "confidence": 3,
+     "why": "His immersion in the sea is the central act.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "האיך הותר לעמוד עצמו בסכנה כזו",
+      "שהוא כמעט מאבד עצמו לדעת"
+     ],
+     "confidence": 2,
+     "why": "The tale asks whether it is permitted to put oneself in danger and raises the sin of suicide.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מחמי ז\"ל שהרב הקדוש",
+      "פ\"א ישבתי עם הרב החסיד מ' צבי מקאמעניץ"
+     ],
+     "confidence": 3,
+     "why": "The tale is framed by a chain of people telling it to one another.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "והשיב בשחוק ואמר מה בכך"
+     ],
+     "confidence": 2,
+     "why": "He first answers the question jokingly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שראיתי דינים על הספינה"
+     ],
+     "confidence": 3,
+     "why": "He perceives heavenly judgments hanging over the ship.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ותיכף יצא אחד מהספינה וראה אותי",
+      "ולא היה שם ישמעאל"
+     ],
+     "confidence": 2,
+     "why": "He is rescued by a man who then vanishes.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וחפשתי אותו בכל הספינה ולא היה שם ישמעאל"
+     ],
+     "confidence": 2,
+     "why": "Afterwards he realizes the rescuer was no ordinary man.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והרהרתי בלבי אף לטבוע וגם לאבד עה״ב"
+     ],
+     "confidence": 2,
+     "why": "While drowning he fears losing the world to come.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The whole tale is set during his sea voyage.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "ולא ירש ע״י עוה\"ב"
+     ],
+     "confidence": 1,
+     "why": "Concern for the world to come recurs.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ולקחתי כיס מעות וחפשתי אותו בכל הספינה"
+     ],
+     "confidence": 1,
+     "why": "The rescuer is apparently a Muslim boatman whom he wants to repay.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "annulling heavenly judgments (המתקת דינים) through ritual",
+    "deliberate self-endangerment for a religious act",
+    "a mysterious rescuer who vanishes"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0134"
+}

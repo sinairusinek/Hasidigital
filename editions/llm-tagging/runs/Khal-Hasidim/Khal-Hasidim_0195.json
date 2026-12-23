@@ -1,0 +1,99 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A single miracle tale about the pre-Hasidic sage R. Meir Halevi Horowitz of Tiktin, explicitly copied from an earlier book.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "נעתיק כאן סיפור נורא מס׳ הנחמד",
+   "end_quote": "וברך ברכות הלבנה בשמחה רבה זי\"ע",
+   "hasidic": false,
+   "summary_en": "On the night after Yom Kippur, clouds hid the moon as R. Meir Horowitz of Tiktin and his court stood to bless it. He rebuked the sky, a great wind scattered the clouds, and he recited the blessing over the moon with joy.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Praise of a pre-Hasidic sage's wonder, copied from an earlier book.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והנה רוח גדולה באה והעננים נתפזרו",
+      "והלבנה יצאה בגבורתה להאיר על הארץ"
+     ],
+     "confidence": 3,
+     "why": "The clouds part at his words.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "לקדש הלבנה במוצאי יוה\"כ"
+     ],
+     "confidence": 3,
+     "why": "The story is set on the night after Yom Kippur.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "וברך ברכות הלבנה בשמחה רבה"
+     ],
+     "confidence": 3,
+     "why": "He recites the blessing over the new moon (kiddush levana).",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "וברך ברכות הלבנה בשמחה רבה"
+     ],
+     "confidence": 2,
+     "why": "He blesses the moon with religious joy.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:music",
+     "scope": "span",
+     "quotes": [
+      "פיו בתודה וקול זמרה"
+     ],
+     "confidence": 1,
+     "why": "He sings his thanks, but only briefly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "כמה עזין פני רקיע"
+     ],
+     "confidence": 1,
+     "why": "He addresses and rebukes the heavens.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "kiddush levana (blessing of the new moon)",
+    "command over nature / weather miracle"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0195"
+}

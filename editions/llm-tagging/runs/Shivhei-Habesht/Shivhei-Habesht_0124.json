@@ -1,0 +1,102 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about a guest snoring at the Besht's house, his son Tsvi's fear, and a segulah that worked one night and failed the next, with the Besht's explanation.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי פ\"א לן אורח א׳ אצל הבעש״ט",
+   "end_quote": "והיום נתמנה ולא הועילה הסגולה",
+   "hasidic": true,
+   "summary_en": "A guest snores in the Besht's house and frightens his young son R. Tsvi. The Besht gives a segulah of moving the door, and it works. The next night the son does it himself and it fails. The Besht explains that the angel appointed over sleep had been removed the night before and a new one was appointed today.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ור׳ צבי בנו הי׳ נער קטן"
+     ],
+     "confidence": 3,
+     "why": "The Besht's son Tsvi is a main character.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והי׳ מתפחד מזה הקול"
+     ],
+     "confidence": 3,
+     "why": "The child is afraid of the snoring.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "ועשה זה הסגולה ולא הועיל",
+      "והיום נתמנה ולא הועילה הסגולה"
+     ],
+     "confidence": 3,
+     "why": "The segulah fails on the second night and the Besht explains why.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "הורידו באותו הרגע הממונה שעל השינה"
+     ],
+     "confidence": 2,
+     "why": "The heavenly appointee over sleep is an angelic functionary.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אתמול הורידו באותו הרגע הממונה שעל השינה"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows about changes among the heavenly appointees.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "והיו ממנים ממונה אחר"
+     ],
+     "confidence": 1,
+     "why": "The explanation refers to appointments made in heaven, though no action takes place there.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ובין כך ובין כך הועילה הסגולה"
+     ],
+     "confidence": 1,
+     "why": "The success of the first night turns out to have a hidden cause.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "segulah (folk remedy) and the conditions under which it works",
+    "snoring / sleep",
+    "heavenly appointees (memunim) over natural functions"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0124"
+}

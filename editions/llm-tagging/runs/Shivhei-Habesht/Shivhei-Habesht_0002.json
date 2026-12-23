@@ -1,0 +1,797 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "The division strings together several separate episodes: R. Adam's magical feast for the emperor, R. Adam's wife and the garment, the passing of R. Adam's writings to the Besht through his son and the son's death, the Besht's betrothal and marriage into R. Gershon's family, and the Besht's seclusion in the mountains with the robbers.",
+  "boundary_note": "Opening section of Shivhei ha-Besht; the episodes run on without breaks. Text contains an OCR/editing artifact ('שלcheck if sicא')."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב ר׳ שמשון הרב דק\"ק ראשקוב",
+   "end_quote": "ולסימן אני שולח לך שני כוסות שלך",
+   "hasidic": false,
+   "summary_en": "R. Adam, who found secret writings in a cave, invites the emperor to a feast in his tiny house. He magically brings over a foreign king's palace and banquet, and he punishes a Jew-hating minister with a befouled hand until the minister swears to stop hating Jews.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:baal_shem",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "R. Adam is the pre-Hasidic baal shem",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "praises the wonders of R. Adam, a pre-Hasidic figure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:secret_texts",
+     "scope": "span",
+     "quotes": [
+      "ומצא שם כתבים שהם רזין וסתרין דאורייתא"
+     ],
+     "confidence": 3,
+     "why": "hidden writings found in a cave",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:practical_kabbalah",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "R. Adam uses mystical power to produce a palace and a feast",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ראה פלטרין גדולים וחצר גדול",
+      "נעלמו הפלטרין ולא נחסרו בו כי אם שני כוסות"
+     ],
+     "confidence": 3,
+     "why": "the palace appears and then vanishes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "ביקש ר' אדם הנ\"ל את הקיסר על סעודה אחת"
+     ],
+     "confidence": 3,
+     "why": "the emperor and his ministers are the guests",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the emperor and his court",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "שר אחד שונא לישראל מאד ורצה לפתות את הקיסר"
+     ],
+     "confidence": 3,
+     "why": "an antisemitic minister plots against R. Adam",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "והוציא את ידו מטונף בצואת אדם"
+     ],
+     "confidence": 3,
+     "why": "the minister is punished",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "וציוה הקיסר לדחות אותו לחוץ"
+     ],
+     "confidence": 2,
+     "why": "the minister is humiliated before the court",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "אם תקבל עליך שלא תהי' יותר שונא ישראל"
+     ],
+     "confidence": 2,
+     "why": "R. Adam forces the minister to stop his hostility to Jews",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב ר׳ שמשון הרב דק\"ק ראשקוב"
+     ],
+     "confidence": 1,
+     "why": "the tale is framed as heard from a named informant",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "chain of oral transmission / informant",
+    "magical transport of a palace",
+    "newspapers spreading news of the wonder"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "פ\"א אמרה לו אשתו לרבי אדם",
+   "end_quote": "ועשתה כן והחזירה את היופע",
+   "hasidic": false,
+   "summary_en": "R. Adam's wife complains of poverty. He lets her take a fine garment miraculously from a pole, then urges her to return it, saying it is better to bear poverty in this world.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "about R. Adam",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:baal_shem",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "R. Adam",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "מוטב לנו לסבול את הדוחק בהאי עלמ'"
+     ],
+     "confidence": 3,
+     "why": "poverty is chosen as a virtue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:resisting_temptation",
+     "scope": "span",
+     "quotes": [
+      "ועשתה כן והחזירה את היופע"
+     ],
+     "confidence": 2,
+     "why": "the wealth is given back",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולקחה מן המוט היופע כפי רצונה"
+     ],
+     "confidence": 2,
+     "why": "the garment appears miraculously",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "an exchange between husband and wife",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "פ\"א אמרה לו אשתו לרבי אדם"
+     ],
+     "confidence": 3,
+     "why": "the wife drives the episode",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 3,
+   "start_quote": "והוא עשה שאלת חלום למי למסור",
+   "end_quote": "והעירו אותו ולא הועילו : וקברוהו בכבוד גדול",
+   "hasidic": true,
+   "summary_en": "Told in a dream to give his writings to Israel ben Eliezer, R. Adam sends his son to Okopy. The son marries there, discovers that the beit-midrash servant is the hidden Besht and studies with him in seclusion. The son twice presses the Besht to bring down the Prince of Torah: the first attempt calls down a fire that burns the town, and the second brings a death decree under which the son dies.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "והוא עשה שאלת חלום למי למסור הכתבי שלו"
+     ],
+     "confidence": 3,
+     "why": "a dream question decides who receives the writings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:secret_texts",
+     "scope": "span",
+     "quotes": [
+      "הנה יש ת\"י כתבי׳ שהם רזין דאורייתא",
+      "ולקח קונטרס א׳ מהכתבים וינח לפניו"
+     ],
+     "confidence": 3,
+     "why": "the plot turns on handing over the writings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "ולא מצא כ״א את ישראל שהוא משרת בבה\"מד"
+     ],
+     "confidence": 3,
+     "why": "the Besht is hidden as a servant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "span",
+     "quotes": [
+      "עד שראה בבירור, שזה הוא האיש"
+     ],
+     "confidence": 3,
+     "why": "the hidden Besht is revealed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "נראה לו שאין תוכו כברו"
+     ],
+     "confidence": 2,
+     "why": "the son sees the servant's true nature",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "מחיצה קטנה בבה\"מד שאוכל שם ללמוד"
+     ],
+     "confidence": 3,
+     "why": "the beit midrash is a setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "שם למדו כל הצורך בגפ״ת ופוסקים"
+     ],
+     "confidence": 3,
+     "why": "joint study",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "וכאשר נכנסו לבית התבודדותם"
+     ],
+     "confidence": 3,
+     "why": "they study in a secluded house",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:practical_kabbalah",
+     "scope": "span",
+     "quotes": [
+      "הי׳ קבלה אלקית וגם קבלה מעשיות"
+     ],
+     "confidence": 3,
+     "why": "practical kabbalah is attempted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:use_of_holy_names",
+     "scope": "span",
+     "quotes": [
+      "שיוריד את שר התורה בכדי שיבינם"
+     ],
+     "confidence": 2,
+     "why": "an adjuration to bring down the Prince of Torah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "וירד שר האש ובוודאי ישרוף כל העיר"
+     ],
+     "confidence": 2,
+     "why": "angelic princes of Torah and of fire",
+     "quotes_failed": false
+    },
+    {
+     "tag": "kabbalah:kabbalistic_terms_kavvanot",
+     "scope": "span",
+     "quotes": [
+      "ובמוצאי ש\"ק כיוונו כוונות ידועות"
+     ],
+     "confidence": 3,
+     "why": "explicit kavvanot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "לכוון כוונות כל הלילה שלא לטעום טעם שינה"
+     ],
+     "confidence": 3,
+     "why": "a night vigil of kavvanot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "ויתענו הפסקה משבת לשבת"
+     ],
+     "confidence": 3,
+     "why": "a fast from Sabbath to Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "ועשו טבילות כראוי"
+     ],
+     "confidence": 3,
+     "why": "ritual immersion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ובמוצאי ש\"ק כיוונו כוונות ידועות"
+     ],
+     "confidence": 2,
+     "why": "the rites are held at the close of the Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "כי מהרה ישרוף העיר, וכן הוה"
+     ],
+     "confidence": 3,
+     "why": "the Besht foretells the fire",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "ווי ווי כי טעינו"
+     ],
+     "confidence": 3,
+     "why": "the theurgic attempt goes wrong",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "ויפצר שנית בהבע״שט שיוריד את שר התורה ויסרב הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "the son ignores the Besht's refusal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "נגזר על שנינו מיתה בלילה זו"
+     ],
+     "confidence": 2,
+     "why": "a death decree for the forbidden act",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וקוד' מותו צוה לבנו יחידו",
+      "והעירו אותו ולא הועילו"
+     ],
+     "confidence": 3,
+     "why": "the deaths of R. Adam and of his son",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "ונשתדך עם נגיד א׳",
+      "ויתנו לו אשה"
+     ],
+     "confidence": 3,
+     "why": "the son's marriage and the Besht's first marriage",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "וראה את הקונטרס נזדעזע מאד"
+     ],
+     "confidence": 2,
+     "why": "the Besht is shaken on seeing the writings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "ומתה אשתו הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "the Besht's first wife is only mentioned",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "אז יוכל להיות סכנה ח\"ו, מפני העדר אפר פרה"
+     ],
+     "confidence": 1,
+     "why": "the act is dangerous for lack of ritual purity",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Sar ha-Torah / heavenly princes",
+    "transmission of esoteric knowledge to the Besht",
+    "sleep as the side of death"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 4,
+   "start_quote": "אח\"ז לקח לו דרך אחרת וילך",
+   "end_quote": "והיא הוליכה לעיר ומזה היה לה פרנסתה",
+   "hasidic": true,
+   "summary_en": "As a teacher and arbiter near Brody, the Besht impresses R. Abraham, who sees by the holy spirit that his divorced daughter is the Besht's destined match and betroths them in secret, then dies. The Besht comes to Brody disguised as a boor and claims his bride from R. Gershon. He reveals the truth only to her, and R. Gershon, ashamed of him, sends the couple away.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "כ\"א שתכתבו סתם מ׳ ישראל בת' אליעזר",
+      "ויתחפש וישנה את לבושו כאחד הריקים"
+     ],
+     "confidence": 3,
+     "why": "the Besht hides his greatness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ראה ברה״ק שבתו היא בת זוגו"
+     ],
+     "confidence": 3,
+     "why": "R. Abraham sees by the holy spirit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "לגמור ביניהם ע״פ ד״ת",
+      "הוציא לאור משפטם משפט אמת לאמתו"
+     ],
+     "confidence": 3,
+     "why": "the Besht judges a lawsuit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "והנה שני ב\"ד יושבין לפניו"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon's court is a setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ויאמר הבעש״ט לפניו על איזה רמב\"ם פשט בחריפות גדול"
+     ],
+     "confidence": 2,
+     "why": "learned discourse on the Rambam",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "וכתבו במז״ט קשורי התנאים בסתם",
+      "ויגבילו זמן החתונה"
+     ],
+     "confidence": 3,
+     "why": "betrothal and wedding",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "שתעשו שידוך עמי לא עם תורתי וחכמתי"
+     ],
+     "confidence": 3,
+     "why": "the Besht refuses any praise",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "וישנה את לבושו כאחד הריקים בפעלציל קצר"
+     ],
+     "confidence": 3,
+     "why": "a disguise in boorish dress",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "חלה בדרך את חוליו אשר ימות בו"
+     ],
+     "confidence": 3,
+     "why": "R. Abraham dies",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the Besht's wife and brother-in-law",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "ותשיב אמרי' לו אחרי שאבינו עשה זאת",
+      "ותסכים לדבר זה"
+     ],
+     "confidence": 3,
+     "why": "the bride accepts the match and keeps the secret",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "וידבר עם אשת בסתר. ויגלה לה האמת"
+     ],
+     "confidence": 3,
+     "why": "husband and wife share a secret",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:divorce",
+     "scope": "span",
+     "quotes": [
+      "ואם תרצי להתגרש ממנו הרי טוב"
+     ],
+     "confidence": 2,
+     "why": "a divorce is proposed; the bride is a divorcée",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "הנה באמת הוא לי חרפה גדולה מאישך"
+     ],
+     "confidence": 3,
+     "why": "R. Gershon is ashamed of the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "אשר תהי' בדחקות גדול"
+     ],
+     "confidence": 2,
+     "why": "a life of poverty is accepted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "the irony depends on the reader knowing who the Besht is",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "destined spouse (bat zug)",
+    "the tsaddik as arbiter and teacher (melamed)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 5,
+   "start_quote": "והבעש״ט הי' מתענה תמיד בהפסקות גדולות",
+   "end_quote": "אז סיפר לו הגזלן כל המאורע",
+   "hasidic": true,
+   "summary_en": "Secluded in the mountains, the Besht fasts and walks in deep contemplation as the mountains join beneath his feet. Robbers who see this make him swear them not to harm Jews and bring their disputes to him. One robber who tries to kill him in his sleep is beaten by invisible hands.",
+   "tags": [
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "והבעש״ט הי' מתענה תמיד בהפסקות גדולות"
+     ],
+     "confidence": 3,
+     "why": "long fasts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:asceticism",
+     "scope": "span",
+     "quotes": [
+      "זה היה כל מאכלו אחר תעניתו"
+     ],
+     "confidence": 3,
+     "why": "austere diet",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "וכל ימיו היה בהתבודדות"
+     ],
+     "confidence": 3,
+     "why": "seclusion in the mountains",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "נכנס בעומק ההתבוננות והי׳ הולך על ההרים"
+     ],
+     "confidence": 2,
+     "why": "absorbed in contemplation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "שהוא הולך לסוף ההר בעומק המחשבה"
+     ],
+     "confidence": 2,
+     "why": "deep contemplation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "נתקרב ההר השני לפניו ונעשה מישור"
+     ],
+     "confidence": 3,
+     "why": "the mountains join",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "היו עומדים לסטים השוללים"
+     ],
+     "confidence": 2,
+     "why": "robbers, presumably gentiles",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the Besht secures Jews' safety",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והרים את הקרדום לחתוך את ראשו"
+     ],
+     "confidence": 3,
+     "why": "a murder attempt",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "והכו אותו מכות אכזריות חבורות ופצעים"
+     ],
+     "confidence": 3,
+     "why": "the would-be killer is beaten",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "span",
+     "quotes": [
+      "ומיד חטפו אותו ואינו יודע מי ומי"
+     ],
+     "confidence": 2,
+     "why": "heavenly protection of the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "והוא עשה פשרה ביניהם"
+     ],
+     "confidence": 1,
+     "why": "he arbitrates disputes",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "robbers as a frame for the Besht's legend",
+    "invisible protectors"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 71,
+  "quotes_not_found": 1
+ },
+ "id": "Shivhei-Habesht_0002"
+}

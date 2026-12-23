@@ -1,0 +1,192 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative in which the Besht confronts two demons haunting the women's section of the synagogue in Izbarazh and harming a rabbi's children.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו וגם מהרב",
+   "end_quote": "מקום שאין ב\"א מצויים שם",
+   "hasidic": true,
+   "summary_en": "Two demons haunt the women's synagogue in Izbarazh. When R. Haim drives them out, they harm his children. The Besht is summoned and defeats them, and they reveal that they were born of the lustful thoughts between a cantor's bass singer and the women. The Besht then banishes them to a well in an uninhabited place.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "נתראו בבה\"כ של נשים שני לצים",
+      "ונפלו השני מזיקים לארץ ולא יכלו לקום"
+     ],
+     "confidence": 3,
+     "why": "Two mazikim are the antagonists.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "עם הסופר הר' צבי"
+     ],
+     "confidence": 3,
+     "why": "R. Zvi the scribe witnesses the demons.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Besht protects the children and the community from demons.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "קפץ הבעש״ט מן המשכב וגער בהם",
+      "נתן להם הבעש״ט מקום אצל באר א׳"
+     ],
+     "confidence": 3,
+     "why": "He rebukes the demons and banishes them.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והם לא פחדו ואמרו מה איכפת לך"
+     ],
+     "confidence": 3,
+     "why": "Confrontation between the tsaddik and the demons.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונפלו השני מזיקים לארץ ולא יכלו לקום"
+     ],
+     "confidence": 2,
+     "why": "The demons are miraculously subdued.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "תיכף תראו שהילדים יבריאו"
+     ],
+     "confidence": 2,
+     "why": "The harmed children are to be healed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:music",
+     "scope": "span",
+     "quotes": [
+      "איך הוא מזמר לכה דודי",
+      "לזמר לכה דודי בניגון של הבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "The Besht's singing of Lekha Dodi, and the cantor's singing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "איך הוא מזמר לכה דודי"
+     ],
+     "confidence": 2,
+     "why": "Lekha Dodi implies Friday night.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lust",
+     "scope": "span",
+     "quotes": [
+      "והי׳ לו הרהור וגם הנשים הרהרועליו"
+     ],
+     "confidence": 3,
+     "why": "The demons were created from lustful thoughts.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "והיה נואף גדול בעת מזמרותו"
+     ],
+     "confidence": 2,
+     "why": "The singer is described as a great adulterer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והיו מפחדים הנשים עד שהוכרחו לעזוב"
+     ],
+     "confidence": 3,
+     "why": "The women fear the demons.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "וגם הנשים הרהרועליו",
+      "והיו מפחדים הנשים עד שהוכרחו לעזוב"
+     ],
+     "confidence": 2,
+     "why": "The women's thoughts helped create the demons, and their flight triggers the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "וישב בבה\"כ למד שם וגירש משם"
+     ],
+     "confidence": 2,
+     "why": "Torah study is used to expel the demons.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ושלח אחר הבעש״ט ולן בבית התבודדותו"
+     ],
+     "confidence": 1,
+     "why": "The Besht is summoned and lodges there.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:baal_shem",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Borderline: no separate baal shem appears; the Besht himself is excluded by the definition.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "demons generated from sinful thoughts",
+    "cantor/hazzan and choir singer (meshorer) in synagogue",
+    "women's section of the synagogue as haunted space",
+    "banishing demons to a desolate place"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0040"
+}

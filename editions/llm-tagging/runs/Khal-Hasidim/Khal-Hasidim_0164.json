@@ -1,0 +1,109 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "The division holds a complete anecdote: R. Leib, travelling with his gabbai R. Azriel, meets the young R. Mordechai of Chernobyl at a tailor's in Berdichev and recognizes that the tailor is the last of the hidden tzaddikim.",
+  "boundary_note": "opens mid-account ('ואחר כך לעת זקנתו') continuing an earlier biography of R. Leib; the previous division's text is empty, so the start may continue a preceding division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ואחר כך לעת זקנתו קבל את הרב",
+   "end_quote": "עלינו ועל זרעינו עד עולם אמן",
+   "hasidic": true,
+   "summary_en": "R. Leib, expert in the hidden tzaddikim, sees the wagon of the young R. Mordechai of Chernobyl at a Berdichev tailor's, recognizes that the tailor is the last of the hidden tzaddikim, visits him with R. Azriel, and after R. Leib's death R. Mordechai supports the hidden tzaddikim.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "בקי בכל הצדיקים הנסתרים",
+      "הוא אצל האחרון שבכולם"
+     ],
+     "confidence": 3,
+     "why": "the tailor is a hidden tzaddik and the nistarim are the theme",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כפי אשר אני יודע הסדר מהצדיקים הנסתרים"
+     ],
+     "confidence": 2,
+     "why": "R. Leib knows the identity of the hidden tzaddikim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the story discloses that a simple tailor is a hidden tzaddik",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסעו יחד בצוותא לכל המקומות"
+     ],
+     "confidence": 3,
+     "why": "R. Leib and R. Azriel travel together; the encounter happens on the road",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בן הרב ר׳ נחום מטשארנוביל"
+     ],
+     "confidence": 2,
+     "why": "R. Mordechai appears as the son of R. Nahum",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "היה ר' מרדכי הנ\"ל מפרנס את הנסתרים"
+     ],
+     "confidence": 2,
+     "why": "R. Mordechai provides for the hidden tzaddikim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "נקרע אצלו הט״ק ופה דר חייט"
+     ],
+     "confidence": 1,
+     "why": "a torn tallit katan is the pretext for the visit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ויפנה הרב לר׳ עזריאל ויאמר"
+     ],
+     "confidence": 2,
+     "why": "R. Leib talks with his gabbai R. Azriel",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the order or succession of the hidden tzaddikim",
+    "the gabbai as a role"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0164"
+}

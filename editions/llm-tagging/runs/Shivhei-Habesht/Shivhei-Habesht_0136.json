@@ -1,0 +1,129 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short narrative in which the Besht sees the heavenly princes of Greece and Ishmael fighting during a war and prays to reverse the outcome to protect the Jews.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דק\"ק פולונאי כשהיה מלחמה",
+   "end_quote": "שני יהודים לא יכולתי להציל מידם",
+   "hasidic": true,
+   "summary_en": "During a war between Greece (Russia) and the Ishmaelites (Turks), the Besht saw the two nations' heavenly princes fighting. He prayed that the prince of Greece would win, to spare Israel a great calamity, but he could not save two Jews.",
+   "tags": [
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "כשהיה מלחמה בימיו בין היוון ובין הישמעאל"
+     ],
+     "confidence": 3,
+     "why": "the war between Russia and Turkey frames the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "ראיתי שני שרי' לוחמי' וגבר השר של ישמעאל"
+     ],
+     "confidence": 3,
+     "why": "the Besht sees the heavenly princes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ראיתי השר של יוון הולך בחזירתו בחרון אף"
+     ],
+     "confidence": 2,
+     "why": "he perceives heavenly events and the coming calamity",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "ראיתי שני שרי' לוחמי'"
+     ],
+     "confidence": 2,
+     "why": "the princes of the nations are angelic beings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפללתי שיהי׳ להיפך שיגבור השר של יוון"
+     ],
+     "confidence": 3,
+     "why": "he prays to change the outcome",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ויהי׳ מזה צרה גדולה לישראל ח\"ו",
+      "והתפללתי שיהי׳ להיפך"
+     ],
+     "confidence": 3,
+     "why": "his prayer shields the Jews from disaster",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the central act is protecting Israel through prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והתפללתי שיהי׳ להיפך שיגבור השר של יוון"
+     ],
+     "confidence": 2,
+     "why": "the tzaddik's prayer decides a heavenly battle",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "רק שני יהודים לא יכולתי להציל מידם"
+     ],
+     "confidence": 2,
+     "why": "his intercession could not save everyone",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דק\"ק פולונאי"
+     ],
+     "confidence": 1,
+     "why": "the story is passed on from the rabbi of Polonne",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly princes of the nations (sarim) and their battles",
+    "tzaddik influencing international wars"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0136"
+}

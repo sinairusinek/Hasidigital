@@ -1,0 +1,120 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A brief anecdote, in which a man comes to the tsaddik of Premishlan and the tsaddik perceives his secret sin, frames a homily on Psalm 51 meant to bring him to repentance.",
+  "boundary_note": "Narrative frame is minimal; the bulk is homiletic."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "להרב הצדיק מפרעמישלאן בא פעם אדם אחד",
+   "end_quote": "ומן השמים יסייענו אמן סלה",
+   "hasidic": true,
+   "summary_en": "The tsaddik of Premishlan sees in a visitor's face the signs of a secret sin and, to draw him to repentance without shaming him, tactfully expounds why Psalm 51 is called a 'mizmor': Nathan rebuked David discreetly, so his words entered David's heart.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:sermon",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The text is mostly an exegesis of a verse wrapped in a thin narrative frame.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "לאמר לו כתיב מזמור לדוד בבוא אליו נתן הנביא",
+      "והפליאה גדולה מזמור לדוד קינה מיבעי לי"
+     ],
+     "confidence": 3,
+     "why": "The tsaddik delivers an exegesis of a verse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ויהי כאשר הבין בפניו וירא בו בי אותיות עבירה"
+     ],
+     "confidence": 3,
+     "why": "He reads the man's hidden sin from his face.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "והנה לקרב אותו לתשובה",
+      "ועשה תשובה שלמה וזהו לאות לכל בעלי תשובה"
+     ],
+     "confidence": 2,
+     "why": "The aim is to bring the man to teshuvah, and repentance is the theme; the man's actual repentance is not narrated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "והנה לקרב אותו לתשובה שיכל הרב הצדיק מאוד את פיהו"
+     ],
+     "confidence": 2,
+     "why": "The tsaddik works to repair the sinner's soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "span",
+     "quotes": [
+      "וירא בו בי אותיות עבירה שהיה משתדל עם שאר רעהו"
+     ],
+     "confidence": 3,
+     "why": "The tsaddik deals tactfully with a sinner.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "כאשר בא אל בת שבע",
+      "שהיה משתדל עם שאר רעהו"
+     ],
+     "confidence": 2,
+     "why": "The man's sin appears sexual, and the David and Bathsheba exemplum concerns adultery.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "לא בא אליו באתגלייא להוכיחו ולגלות חטאו"
+     ],
+     "confidence": 1,
+     "why": "The teaching is about rebuking without public shaming.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "כאשר בא אל בת שבע"
+     ],
+     "confidence": 2,
+     "why": "Bathsheba is referred to only in the exegesis.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "tactful or indirect rebuke (tokhehah)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0247"
+}

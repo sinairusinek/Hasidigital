@@ -1,0 +1,164 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: on Simhat Torah the Besht's disciple's shoe tears, the Besht's daughter Adel gives him shoes in exchange for a promise of a son, and R. Barukh of Tulchin is born.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א בשמחת תורה היו אנשי חבורתא",
+   "end_quote": "שנולד לה הרב מ׳ ברוך מק\"ק טולטשין",
+   "hasidic": true,
+   "summary_en": "While the Besht's disciples dance on Simhat Torah, a poor disciple's shoe tears; the Besht's daughter Adel offers him new shoes if he promises her a son that year, he promises, and R. Barukh of Tulchin is born.",
+   "tags": [
+    {
+     "tag": "times:holidays",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Set on Simhat Torah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:dance",
+     "scope": "span",
+     "quotes": [
+      "שמחים ומרקדים בעגולה והשכינה מלהטת סביבותם"
+     ],
+     "confidence": 3,
+     "why": "Disciples dance in a circle",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "לשמוח בשמחת מצוה עבור זה"
+     ],
+     "confidence": 3,
+     "why": "Joy of a mitzvah on the holiday",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:light_or_fire_as_a_sign_of_righteousness",
+     "scope": "span",
+     "quotes": [
+      "והשכינה מלהטת סביבותם"
+     ],
+     "confidence": 2,
+     "why": "The Shekhinah blazes around the dancing disciples",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והיטב חרה לו עד מאד"
+     ],
+     "confidence": 2,
+     "why": "The disciple is distressed and angry about his torn shoe",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "והוא הי' איש עני מאד"
+     ],
+     "confidence": 1,
+     "why": "The disciple is very poor, though the poverty is not shown as embraced",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובתו הצדקניות מ' אדל עמדה"
+     ],
+     "confidence": 3,
+     "why": "The Besht's daughter Adel",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "אם תבטיח לי שאלד בן זכר"
+     ],
+     "confidence": 3,
+     "why": "Adel drives the bargain",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "והבטיח לה שבוודאי יהי' לה ב\"ז"
+     ],
+     "confidence": 3,
+     "why": "A son is conceived through the disciple's promise",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "וכן היה הוה שנולד לה הרב"
+     ],
+     "confidence": 3,
+     "why": "The promise is fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_birth_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Tells how R. Barukh of Tulchin came to be born",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "שנולד לה הרב מ׳ ברוך מק\"ק טולטשין"
+     ],
+     "confidence": 3,
+     "why": "The birth is depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "An exchange between the disciple and the Besht's daughter within the circle",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "נקרע המנעל אצל זעירא דמן חברייא"
+     ],
+     "confidence": 1,
+     "why": "The torn shoe is the plot device",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "a blessing bought by barter (shoes for a promise of a son)",
+    "a disciple's blessing rather than the tzaddik's own"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0182"
+}

@@ -1,0 +1,153 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht spending a Sabbath with a host, growing angry at a visiting preacher who spoke ill of Israel, and rebuking him the next day.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו ששמע מהחסיד מ׳",
+   "end_quote": "ואפ\"ה נזדעזעו שרפים ואופנים מזה",
+   "hasidic": true,
+   "summary_en": "While the Besht spends a Sabbath with a host, a visiting preacher denounces Israel in a sermon. The Besht grows angry and the congregation drifts away. The next day the Besht rebukes the preacher with tears: even a simple Jew who prays the afternoon prayer hastily after market day makes seraphim and ofanim tremble.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "לשמוע הדרשה מדרשן אחד אורח",
+      "ואמר אני הדרשן מפני מה רגז עלי"
+     ],
+     "confidence": 3,
+     "why": "an itinerant darshan is the Besht's antagonist",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ורגז הבעש״ט ואמר לגבאי",
+      "שרגז הבעש״ט על הדרשן"
+     ],
+     "confidence": 3,
+     "why": "the Besht's anger at the preacher",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "שהדרשן מלשין על ישראל",
+      "ופסק מלדרוש"
+     ],
+     "confidence": 3,
+     "why": "the preacher's derashah is depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ובשבת במנחה הלך הבעה״ב לבה״כ",
+      "והמתין עליו הבעש״ט בסעודה שלישית"
+     ],
+     "confidence": 3,
+     "why": "the main scene takes place on Shabbat, at the third meal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א שבת הבעש״ט בק\"ק הנ\"ל אצל בעה״ב"
+     ],
+     "confidence": 2,
+     "why": "the Besht is staying as a guest in another community",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "אתה תדבר רע על בני ישראל"
+     ],
+     "confidence": 3,
+     "why": "the Besht confronts the preacher",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ואומר אוי לי שאעבור זמן מנחה",
+      "ומתפלל מנחה ואינו יודע מה שמדבר"
+     ],
+     "confidence": 3,
+     "why": "the simple Jew's minhah prayer is the point of the rebuke",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "נזדעזעו שרפים ואופנים מזה"
+     ],
+     "confidence": 2,
+     "why": "seraphim and ofanim are moved by the prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אתה תדבר רע על בני ישראל"
+     ],
+     "confidence": 1,
+     "why": "the tsaddik defends Israel",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "ונתזה דמעות מעיניו ואמר אתה תדבר רע"
+     ],
+     "confidence": 2,
+     "why": "the Besht's love of Israel and defence of the simple Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "illustrates the Besht's love of Israel",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "הלך הבעה״ב לבה״כ לשמוע הדרשה"
+     ],
+     "confidence": 1,
+     "why": "the synagogue is the setting of the sermon",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "love of Israel (ahavat Yisrael) / defending Jews against accusation",
+    "value of simple folk's prayer"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0126"
+}

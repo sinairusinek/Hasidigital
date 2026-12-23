@@ -1,0 +1,180 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: at the Council of Four Lands the parnas Avraham Abba summons the Besht to test him, and the Besht's clairvoyance makes him follow and observe the Besht.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בעת אסיפת ד׳ ארצות היה הפרנס",
+   "end_quote": "שמעתם מה שהוא אומר ומיד בא לפניו",
+   "hasidic": true,
+   "summary_en": "The head of the Council of Four Lands doubts that the Besht, reputed an ignoramus, has the holy spirit. He summons him and tests him on the law of forgetting Ya'aleh ve-Yavo. The Besht reveals that the examiner himself forgot it twice. The shaken parnas secretly follows him to an inn, where the Besht refuses a bed defiled by the host's son-in-law's sin with a gentile woman, and the parnas comes forward.",
+   "tags": [
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "בעת אסיפת ד׳ ארצות היה הפרנס הראשון"
+     ],
+     "confidence": 3,
+     "why": "setting at the Council of Four Lands",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ואיך יכול להיות שיהיה לו רוה\"ק כי אין ע\"ה חסיד"
+     ],
+     "confidence": 3,
+     "why": "a skeptical communal leader tests the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the skeptic is won over and comes before the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "שאל אותו אם שכח יעלה ויבא מה דינו"
+     ],
+     "confidence": 3,
+     "why": "a halakhic test question",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "נתבהל מאוד על ידיעתו מה שבסתר",
+      "צעק ווי על המטה הזאת בעלו ארמית"
+     ],
+     "confidence": 3,
+     "why": "the Besht knows hidden facts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אפילו אם יחזור ויתפלל ישכח עוד הפעם"
+     ],
+     "confidence": 2,
+     "why": "he predicts the parnas will forget again, and he does",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "אם שכח יעלה ויבא מה דינו"
+     ],
+     "confidence": 2,
+     "why": "the Rosh Hodesh prayer is at issue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "והמעשה היה בר\"ח"
+     ],
+     "confidence": 2,
+     "why": "set on Rosh Hodesh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נתבהל מאוד על ידיעתו מה שבסתר"
+     ],
+     "confidence": 2,
+     "why": "the examiner is alarmed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכשבא הבעש״ט למלון והציע לו מטה כבודה"
+     ],
+     "confidence": 3,
+     "why": "the Besht travels and lodges at an inn",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "ומיד בא הבעה״ב וסיפר לו בקובלנא רבא"
+     ],
+     "confidence": 2,
+     "why": "the innkeeper complains about his son-in-law",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "איך שהוא בעל ארמית על המטה זו"
+     ],
+     "confidence": 2,
+     "why": "illicit relations with a gentile woman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "בעלו ארמית והאיך אישן עליו"
+     ],
+     "confidence": 2,
+     "why": "a forbidden act defiles the bed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ר' אבא שמעתם מה שהוא אומר"
+     ],
+     "confidence": 2,
+     "why": "the hidden observer is confirmed in the Besht's powers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "בעלו ארמית"
+     ],
+     "confidence": 2,
+     "why": "the gentile woman is referred to only",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "testing the tzaddik's learning or credentials",
+    "the tzaddik reputed an ignoramus (am ha-arets)",
+    "the skeptic spying on the tzaddik in secret"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0099"
+}

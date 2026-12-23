@@ -1,0 +1,111 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote about a letter from the Besht that foretells a commotion in the rabbi of Brahin's courtyard and tells him what to do; the author withholds the underlying event.",
+  "boundary_note": "Opens with an authorial frame ('ואכתוב בשבילו') that likely ties back to the author's preface; the core story is deliberately concealed ('ושורש המעשה לא רציתי לגלות')."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ואכתוב בשבילו המעשה גם כן מעש",
+   "end_quote": "ושורש המעשה לא רציתי לגלות",
+   "hasidic": true,
+   "summary_en": "The rabbi of Brahin, visiting the rabbi of Shade Lavan in winter, shows him a letter from the Besht. The letter predicts that the rabbi will come home to a great commotion in his courtyard and faint from fear, and instructs him to be bled from two veins and to send a messenger to the Besht at once; the author knows the root of the affair but declines to reveal it.",
+   "tags": [
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "תבוא מן הדרך ותמצא בביתך על החצר שלך רעש גדול",
+      "ותתעלף מחמת הפחד"
+     ],
+     "confidence": 3,
+     "why": "The Besht foretells the commotion and the fainting in his letter.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The narrative is built around the Besht's written prediction.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "יש לי עינים לראות מרחוק"
+     ],
+     "confidence": 3,
+     "why": "The Besht claims he can see from afar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ותתעלף מחמת הפחד"
+     ],
+     "confidence": 3,
+     "why": "The letter says the rabbi will faint from fright.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "תצוה תיכף להקיז לך דם משני גידים"
+     ],
+     "confidence": 2,
+     "why": "The Besht prescribes bloodletting as a remedy for the fainting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "תצוה תיכף להקיז לך דם משני גידים"
+     ],
+     "confidence": 1,
+     "why": "The instructions seem meant to shield the rabbi from the coming harm.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "אשר שמעתי מאיש אחד מאנשי קהלתינו",
+      "אשר שמע מפי אביו"
+     ],
+     "confidence": 2,
+     "why": "The story is framed as passed on orally from father to son to the author.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "הרב דק\"ק ברייאהין בשדה לבן אצל הרב משדה לבן"
+     ],
+     "confidence": 1,
+     "why": "The Besht corresponds with communal rabbis; their alignment is unclear.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "letters / correspondence of the Besht",
+    "deliberately concealed story (author withholds the core event)",
+    "bloodletting as a folk-medical remedy"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0008"
+}

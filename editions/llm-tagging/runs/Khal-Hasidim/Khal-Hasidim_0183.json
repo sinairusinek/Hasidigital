@@ -1,0 +1,120 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: a great mitnagdic rabbi meets 'the Rav' outside town and challenges him to compose an original pilpul on the spot, which the Rav does, leaving the challenger astonished.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פעם אחת פגש גדול אחד מגדולי הרבנים",
+   "end_quote": "וכמה דברים כהנה אשר נלאתי לספרה",
+   "hasidic": true,
+   "summary_en": "A leading mitnagdic rabbi tests the Hasidic Rav by demanding a new pilpul on the spot; the Rav improvises an intricate discourse on the Talmudic saying 'ten hard things' and the laws of impurity, ending with death and the resurrection, and the opponent leaves stunned.",
+   "tags": [
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "גדול אחד מגדולי הרבנים מצד המנגדים"
+     ],
+     "confidence": 3,
+     "why": "Encounter with a mitnagdic rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "בזאת אידע כי ד׳ אתכם אם תוכלו ליסד חילוק"
+     ],
+     "confidence": 2,
+     "why": "Hostile challenge or test from an opponent",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ויפלפל הרב בדינים האלו הרבה עד שנשאר בקושיא",
+      "ויפלפל בזה בפלפולים עמוקים"
+     ],
+     "confidence": 3,
+     "why": "Talmudic pilpul as the depicted activity",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ויתחיל לדבר מעניני הטומאה אם תחת ההר חפר קבר",
+      "טומאת הברזל חרב הרי הוא כחלל"
+     ],
+     "confidence": 3,
+     "why": "Laws of ritual impurity are discussed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "פתח במאמר הגמרא ב״ב יוד עשרה קשים הן"
+     ],
+     "confidence": 2,
+     "why": "A Torah discourse delivered within the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "ליום שכולו טוב אשר יהיה בלע המות לנצח"
+     ],
+     "confidence": 2,
+     "why": "The discourse culminates in the resurrection and the end of death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Shows the Rav's learning and wisdom",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והאיש השומע נשתומם ונתבהל מרוב חכמתו"
+     ],
+     "confidence": 1,
+     "why": "The skeptic is forced to recognize the Rav's greatness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "הלא ידוע לכל כי אינני עוסק בחילוקים"
+     ],
+     "confidence": 1,
+     "why": "The Rav disclaims pilpul before displaying mastery of it",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "test of a tsaddik's Torah scholarship by an opponent",
+    "improvised pilpul as a demonstration of rabbinic legitimacy"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0183"
+}

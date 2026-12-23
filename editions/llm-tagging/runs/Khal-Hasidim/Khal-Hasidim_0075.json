@@ -1,0 +1,189 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht arranging a match with R. Zeev Kitses, and how R. Leib Kremener's trip to a nobleman over a ransom debt miraculously yields the promised dowry.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מאיש אחד ששמע מפי הסופר",
+   "end_quote": "כעת זמן החתונה (ועשה כא' הבדחנים)",
+   "hasidic": true,
+   "summary_en": "When R. Zeev Kitses insists the Besht pay the promised 200-gold dowry before the bedeken, R. Leib Kremener arrives summoned over a 1000-gold ransom debt to a nobleman. The Besht sends him at once to 'pay'. Through Leib's appeal to the noble's honesty, the accounts show the noble owes the Besht 200 gold, exactly the dowry. The Besht knew it all beforehand and scolds Leib for lingering on the road.",
+   "tags": [
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "שהבעש״ט נשתדך עם הרה\"ק ר' זאב קיצעס",
+      "כעת זמן החתונה"
+     ],
+     "confidence": 3,
+     "why": "wedding of orphans and the dowry",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "שהבעש״ט חייב לו אלף זהובים מהפדיון שבוים",
+      "הקוויטין של המוכסנים שנפדו"
+     ],
+     "confidence": 3,
+     "why": "the debt stems from ransoming captive leaseholders",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:redemption_of_captives",
+     "scope": "span",
+     "quotes": [
+      "שהבעש״ט חייב לו אלף זהובים מהפדיון שבוים"
+     ],
+     "confidence": 3,
+     "why": "duplicate of pidyon_shvuyim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ובא לאדון בצהרים בעת קביעת הסעודה",
+      "ידעתי שאתה איש צדיק ונאמן מאד"
+     ],
+     "confidence": 3,
+     "why": "dealings with the nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "שהקאמיסאר מן העיר שלח אחריו"
+     ],
+     "confidence": 2,
+     "why": "the commissar threatens him with chains",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והשיב ידעתי מהר תן לי המעות",
+      "שוטה הלז משתהא בדרך ומספר המעשה"
+     ],
+     "confidence": 3,
+     "why": "the Besht knows events at a distance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "כי אדרבה מגיע לבעש״ט שני מאות זהובים"
+     ],
+     "confidence": 2,
+     "why": "the debt turns into exactly the needed dowry",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וצוה ליתן לו צלוחית צלוחות יין לשתות ובירך עליו",
+      "ונתן לו מי דבש לשתות"
+     ],
+     "confidence": 3,
+     "why": "wine and mead drunk",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והבעש\"ט גוער בביתו",
+      "ורגז עליו למה עמד בדרך בחזירתו"
+     ],
+     "confidence": 2,
+     "why": "the Besht is irritated at Leib's delay",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "(ועשה כא' הבדחנים)"
+     ],
+     "confidence": 2,
+     "why": "the Besht acts as a jester at the wedding",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "ששמע מפי הסופר הר׳ צבי ז\"ל"
+     ],
+     "confidence": 1,
+     "why": "the transmitter is R. Zvi the scribe (outside the narrative frame)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "והיה פלא לבעל הקרעצמיר"
+     ],
+     "confidence": 2,
+     "why": "the tavern-keeper acquaintance on the road",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ובתוך כך בא לבית הבעש״ט ר' ליב קרעמינער"
+     ],
+     "confidence": 2,
+     "why": "interaction between the Besht and his associates",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "אני צריך להחזיק החתן אצלי ללמוד עמו"
+     ],
+     "confidence": 1,
+     "why": "the dowry is meant to support Torah study",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "ותכשל ח\"ו בגזל",
+      "אהבה גדולה אהבתיך ע\"י שאתה מציל אותי מגזל"
+     ],
+     "confidence": 2,
+     "why": "honesty and avoiding robbery are at issue",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "dowry (nadan) and its payment",
+    "the bedeken ceremony",
+    "debt / promissory note to a nobleman",
+    "orphans raised in the tzaddik's home"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 22,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0075"
+}

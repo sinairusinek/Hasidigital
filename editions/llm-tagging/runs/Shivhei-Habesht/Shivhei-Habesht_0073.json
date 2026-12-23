@@ -1,0 +1,161 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Yudil and R. Nahman of Horodenka in Ladmir: after the mikveh on Shabbat morning, Yudil hears Nahman singing and runs in fervor to the beit midrash to dance.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר' שניאור נכד ר' נחמן",
+   "end_quote": "ורקד שם ערך ב׳ שעות בבה\"מד.",
+   "hasidic": true,
+   "summary_en": "On a Shabbat morning in Ladmir, R. Yudil comes out of the mikveh, hears R. Nahman singing 'Ha-aderet ve-ha-emunah' at the lectern, is seized with fervor and runs to the study hall in only his shirt, where he dances for about two hours.",
+   "tags": [
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "והלכו בשבת בבקר למקוה"
+     ],
+     "confidence": 3,
+     "why": "The scene takes place on Shabbat morning.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "והלכו בשבת בבקר למקוה",
+      "וכשיצא ר׳ יודיל מן המקוה"
+     ],
+     "confidence": 3,
+     "why": "Immersion in the mikveh before prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "וכשיצא ר׳ יודיל מן המקוה"
+     ],
+     "confidence": 2,
+     "why": "Part of the scene is set at the mikveh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "ור' נחמן בנה שם בהמ\"ד על המי' ממש",
+      "ורץ לבה\"מד בכתונת לבד"
+     ],
+     "confidence": 3,
+     "why": "The beit midrash is the main setting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "עומד לפני התיבה ומתפלל"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman leads the prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:music",
+     "scope": "span",
+     "quotes": [
+      "שמע שר׳ נחמן מזמר האדרת והאמונה"
+     ],
+     "confidence": 3,
+     "why": "Singing of the hymn Ha-aderet ve-ha-emunah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "ונתלהב ורץ לבה\"מד בכתונת לבד"
+     ],
+     "confidence": 3,
+     "why": "Explicit hitlahavut (נתלהב).",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:dance",
+     "scope": "span",
+     "quotes": [
+      "ורקד שם ערך ב׳ שעות בבה\"מד"
+     ],
+     "confidence": 3,
+     "why": "He dances for two hours.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "ורקד שם ערך ב׳ שעות בבה\"מד"
+     ],
+     "confidence": 2,
+     "why": "Ecstatic religious joy expressed in dancing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "ונתלהב ורץ לבה\"מד בכתונת לבד בלי מלבושים"
+     ],
+     "confidence": 2,
+     "why": "Rapt ecstatic absorption that makes him forget his dress.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "בכתונת לבד בלי מלבושים"
+     ],
+     "confidence": 2,
+     "why": "Running in only his shirt marks how far his fervor went.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Interaction between two early Hasidim, R. Yudil and R. Nahman.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר' שניאור נכד ר' נחמן"
+     ],
+     "confidence": 1,
+     "why": "Framed as a tale passed down from R. Nahman's grandson.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "contrast of zeal (זריזות) and laziness among the Hasidim",
+    "liturgical hymn Ha-aderet ve-ha-emunah",
+    "mikveh built next to the study hall"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0073"
+}

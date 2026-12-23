@@ -1,0 +1,201 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht perceives a man's hidden sin of striking his father, prescribes penance, and the man dies within the year after his mother persuades him to abandon it.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א הי' הבעש״ט באיזה קהילה",
+   "end_quote": "כן ספר הרב מטוראווע שהי' המעשה לפניו",
+   "hasidic": true,
+   "summary_en": "While lodging in a town, the Besht summons a passer-by and reveals that he struck his drunken old father that day. The Besht prescribes a penance and warns that if he deviates he will not live out the year. His mother mocks the Besht and talks him out of the penance, and he dies within the year.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אתה עשית היום עבירה",
+      "הלא עשית עבירה גדולה כי הכית את אביך"
+     ],
+     "confidence": 3,
+     "why": "Besht knows the hidden sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "שבאם ישנה איזה דבר ח\"ו אזי לא ישלים שנתו",
+      "וכן עלתה לו שלא הוציא שנתו"
+     ],
+     "confidence": 3,
+     "why": "warning of death fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "arc ends with the fulfilled prediction",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "וביקש שיתן לו תשובה ע\"ז",
+      "וקיבל ע״ע לעשות סדר התשובה"
+     ],
+     "confidence": 3,
+     "why": "penance prescribed and undertaken",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו תשובה שיתענה ב׳ וה׳"
+     ],
+     "confidence": 3,
+     "why": "tikkun for the sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "שיתענה ב׳ וה׳"
+     ],
+     "confidence": 3,
+     "why": "Monday and Thursday fasts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ונתכעס האיש מאד והכה את אביו"
+     ],
+     "confidence": 3,
+     "why": "anger leads to the sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "וכן עלתה לו שלא הוציא שנתו ר\"ל"
+     ],
+     "confidence": 3,
+     "why": "early death for abandoning repentance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "ובטל סדר התשובה"
+     ],
+     "confidence": 3,
+     "why": "he breaks the tzaddik's instruction",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "שלא הוציא שנתו ר\"ל"
+     ],
+     "confidence": 2,
+     "why": "his death is reported",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וראה איך שהוא שותה י\"ש מכלי גדול"
+     ],
+     "confidence": 2,
+     "why": "the father's drinking triggers the event",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ומתחילה נתפעם לבו ולא רצה לילך"
+     ],
+     "confidence": 2,
+     "why": "the man is afraid to come to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "אמר האיש כמכחש מה איכפת למעלתו"
+     ],
+     "confidence": 1,
+     "why": "first he tries to deny it",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "התחילה אמו לדבר עם בנה ולפתותו",
+      "ולגלגה מאד מהרב"
+     ],
+     "confidence": 2,
+     "why": "the mother's persuasion causes the downfall",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the tzaddik confronts a sinner",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "כן ספר הרב מטוראווע שהי' המעשה לפניו"
+     ],
+     "confidence": 2,
+     "why": "named teller and eyewitness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הי' הבעש״ט באיזה קהילה והי׳ אכסניאותו על העלי'"
+     ],
+     "confidence": 1,
+     "why": "Besht lodging in a town while travelling",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "honoring parents / striking a parent",
+    "mocking the tzaddik (leitzanut)",
+    "mourners' place in synagogue as penance"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0193"
+}

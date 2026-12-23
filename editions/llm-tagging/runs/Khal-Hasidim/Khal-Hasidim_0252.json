@@ -1,0 +1,169 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A legend about R. Moses Isserles (the Rema), a pre-Hasidic rabbinic authority: his appointment as rabbi of Kraków and his victory in a forced disputation with the bishop's scholars.",
+  "boundary_note": "The introduction announces three stories about the Rema; this division contains only the first, so the others are presumably in the following divisions."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בשנת ה׳ אלפים שלש מאות וחמש עשרה",
+   "end_quote": "ונפטר בכבוד גדול ובשלום לביתו",
+   "hasidic": false,
+   "summary_en": "The young Rema is chosen as rabbi of Kraków. The bishop scorns his youthful looks and threatens to destroy the Jews unless he defeats all the scholars in a disputation. The Rema cancels the community's fast, insists on due honor, wins with a parable, and the bishop declares him his patron.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Praises the wisdom of the Rema, a pre-Hasidic rabbinic authority.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole plot turns on the bishop and the Christian scholars.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "שלא יוכלו לקבל רב העיר בלא רשיון מהבישוף"
+     ],
+     "confidence": 2,
+     "why": "The bishop acts as the authority licensing the rabbi and threatening the community.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "אעשה כלה מכל אנשי העיר היהודים"
+     ],
+     "confidence": 3,
+     "why": "The bishop threatens to annihilate the Jews.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "לעמוד בויכוח כללי עם כל החכמים",
+      "ואת כולם נצח הרב במלות קצרות"
+     ],
+     "confidence": 3,
+     "why": "A disputation contest between the rabbi and the bishop's scholars.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "ויגזרו צום חזק על כל אנשי העיר",
+      "הגזירת תענית בלי ידיעתי אינה גזרה"
+     ],
+     "confidence": 3,
+     "why": "The community decrees a fast, which the Rema annuls.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:inauguration",
+     "scope": "span",
+     "quotes": [
+      "כי רבינו משה רוצה לקבל עליו עול הרבנות"
+     ],
+     "confidence": 2,
+     "why": "His installation as rabbi of Kraków frames the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "By winning the debate he saves the community from the bishop's decree.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "בטחוני חזק בהשי״ת כי אעמוד נגדם בויכוח"
+     ],
+     "confidence": 2,
+     "why": "He shields the community from the threatened destruction.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ויבדלו ראשי הקהל מאת הבישוף אבלים ומרי נפש"
+     ],
+     "confidence": 2,
+     "why": "The community is in dread after the threat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "וישמחו כל העיר ויהללו את ה׳ ואת הרב"
+     ],
+     "confidence": 1,
+     "why": "Communal rejoicing at his arrival and at the fast's annulment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויבז לו בלבו לאמר תועים הם היהודים",
+      "עתה ראיתי כי יש אמונה בעם העברים"
+     ],
+     "confidence": 3,
+     "why": "The bishop, who despised the young rabbi, comes to recognize his wisdom.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:music",
+     "scope": "span",
+     "quotes": [
+      "לקראת הרב בתופים ובכל כלי שיר"
+     ],
+     "confidence": 1,
+     "why": "Music accompanies the reception procession.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "וגם כל החכמים נבהלו מפניו"
+     ],
+     "confidence": 1,
+     "why": "The scholars are awed by the rabbi's wisdom.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "religious disputation with Christian clergy",
+    "rabbinic honor / kavod ha-Torah",
+    "youth of a prodigy rabbi",
+    "bishop's license for rabbinic appointment"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0252"
+}

@@ -1,0 +1,114 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Shmelke's arrival as rabbi of Nikolsburg, his strange self-addressed honorifics, and his explanation of them.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד שמעתי בענין אחר המעשה מהרב",
+   "end_quote": "ונהרו אליו מכל אפסי ארץ",
+   "hasidic": true,
+   "summary_en": "When R. Shmelke arrived in Nikolsburg to take up the rabbinate, amid a grand welcome, he kept addressing honorifics to himself aloud. A learned wealthy man asked why, and he explained that he was fulfilling 'let your fellow's honor be as dear to you as your own': the honor he gives himself should be as worthless to him as illusory honor from others. Everyone then recognized him as a holy tzaddik.",
+   "tags": [
+    {
+     "tag": "times:inauguration",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Set at his installation as rabbi of Nikolsburg",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_inauguration",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Central event is his reception as av beit din",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "שנעבוד שנעבדו את ה׳ בלי שום גאות ופניות"
+     ],
+     "confidence": 3,
+     "why": "His explanation teaches contempt for honor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "כרודף אחר הכבוד"
+     ],
+     "confidence": 2,
+     "why": "He is suspected of pursuing honor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Illustrates the tzaddik's humility and his indifference to honor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "זה הפי' ממאמרם ז\"ל יהי כבוד חבירך חביב עליך כשלך"
+     ],
+     "confidence": 3,
+     "why": "He explains a rabbinic saying",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ותיכף ראו כולם לדעת כי צדיק קדוש עליון הוא"
+     ],
+     "confidence": 3,
+     "why": "The strange behavior is understood in hindsight",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "לקול תרועת ששון ועליצת לב כל אחד"
+     ],
+     "confidence": 1,
+     "why": "The town rejoices at his arrival",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "נסעו לעומתו לקבלוהו ולנהלוהו"
+     ],
+     "confidence": 1,
+     "why": "Describes his arrival journey and reception",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "pursuit of honor (kavod)",
+    "paradoxical behavior of a tzaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0201"
+}

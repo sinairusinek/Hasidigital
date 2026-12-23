@@ -1,0 +1,130 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht warns the rabbi of Bitschov that his shochet is a Sabbatean who deliberately nicks his knife, and the rabbi finds that this is true.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו ששלח הבעש״ט",
+   "end_quote": "ובדק אחריו הרב וכן הי'",
+   "hasidic": true,
+   "summary_en": "The Besht sends word to the rabbi of Bitschov that the town's shochet is a secret Sabbatean who nicks his knife on a hammer after it has been inspected, so feeding the town treif; the rabbi checks and finds it is so.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "שהשוחט שלו מן כת ש\"ץ ימ\"ש"
+     ],
+     "confidence": 3,
+     "why": "The shochet is the central figure.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:sabbatai_zevi",
+     "scope": "span",
+     "quotes": [
+      "מן כת ש\"ץ ימ\"ש"
+     ],
+     "confidence": 3,
+     "why": "The shochet belongs to the Sabbatean sect.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:ritual_slaughtering",
+     "scope": "span",
+     "quotes": [
+      "לאחר שמראה לו הסכין מכה בסכין על קורנס כדי לפגמו"
+     ],
+     "confidence": 3,
+     "why": "The story turns on checking the slaughter knife and its deliberate nicking.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "והוא מאכיל טריפות",
+      "כדי לפגמו"
+     ],
+     "confidence": 2,
+     "why": "A nicked knife makes the slaughter treif, a point of law.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "והוא מאכיל טריפות"
+     ],
+     "confidence": 2,
+     "why": "He causes the community to eat forbidden meat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "לאחר שמראה לו הסכין מכה בסכין על קורנס"
+     ],
+     "confidence": 3,
+     "why": "The shochet shows a valid knife and then secretly damages it.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ששלח הבעש״ט להרב דק\"ק ביטשוב"
+     ],
+     "confidence": 2,
+     "why": "The Besht knows the hidden deceit from afar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ובדק אחריו הרב וכן הי'"
+     ],
+     "confidence": 2,
+     "why": "The rabbi finds that his trusted shochet is in fact a sinner.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The Besht exposes a Jewish sinner.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "להרב דק\"ק ביטשוב"
+     ],
+     "confidence": 1,
+     "why": "The Besht deals with a town rabbi who is apparently not Hasidic.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "exposure of a hidden Sabbatean or heretic",
+    "kashrut and treif food supply of a community",
+    "chain of oral transmission (heard from the local rabbi)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0090"
+}

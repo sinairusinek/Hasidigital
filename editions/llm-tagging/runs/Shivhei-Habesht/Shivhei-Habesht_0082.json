@@ -1,0 +1,158 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht hears a heavenly call while on the road, returns home, and cures R. Yosef by ordering a bloodletting over the doctor's objection.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהילתינו פ\"א נסע הבעש״ט",
+   "end_quote": "שיתנו לו מים לשתות ות\"ל שהבריא",
+   "hasidic": true,
+   "summary_en": "While travelling, the Besht hears a voice telling him to return home because R. Yosef is very ill. He returns over his servants' objections, immerses in the mikveh, and orders a reluctant doctor to let the patient's blood, and the patient recovers.",
+   "tags": [
+    {
+     "tag": "practice:healing",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Besht heals the dangerously sick R. Yosef.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "וציוה הבעש״ט תיכף להקיז לו דם"
+     ],
+     "confidence": 2,
+     "why": "A dying man is saved by the Besht's instruction.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ושמע מהרה תחזור לביתך כי ר׳ יוסף חלש מאוד"
+     ],
+     "confidence": 3,
+     "why": "The Besht hears a disembodied voice announcing the illness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ושמע מהרה תחזור לביתך כי ר׳ יוסף חלש מאוד"
+     ],
+     "confidence": 2,
+     "why": "He learns at a distance of the illness and knows the correct cure.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט לדרך ולן במקום אחד"
+     ],
+     "confidence": 2,
+     "why": "The story begins during the Besht's journey and turns on his return home.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "והמשרתים לא רצו כי אמרו"
+     ],
+     "confidence": 2,
+     "why": "The servants refuse to follow his order to turn back.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "והלך למקוה קודם התפלה"
+     ],
+     "confidence": 3,
+     "why": "He immerses in the mikveh before prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ולאחר התפילה קרא לרופא אחד"
+     ],
+     "confidence": 2,
+     "why": "His prayer is depicted before he goes to the sick man.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ובא לביתו ביום הששי בבוקר"
+     ],
+     "confidence": 1,
+     "why": "The action happens on Friday (eve of Shabbat), only as a time marker.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ורופא לא רצה באמרו שמסוכן הוא",
+      "וכל העם ריננו על הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The Besht clashes with the doctor, and the people complain about him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ביקש החולה שיתנו לו מים לשתות ות\"ל שהבריא"
+     ],
+     "confidence": 2,
+     "why": "The dangerously ill man recovers suddenly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The core arc is the tzaddik saving a man from mortal illness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהילתינו"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as heard from the local rabbi.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "bloodletting / folk medicine",
+    "tzaddik versus physician authority",
+    "heavenly voice summoning the tzaddik home"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0082"
+}

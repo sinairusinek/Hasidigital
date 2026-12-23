@@ -1,0 +1,163 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about the Apter Rav, who publicly reveals a woman's sin and is rebuked by her, with a moral drawn at the end.",
+  "boundary_note": "Opens 'מעשה כיוצא בזו', so it refers to a preceding story, but it stands on its own."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ספרו חסידים רבים מעשה כיוצא בזו",
+   "end_quote": "במקום שבעלי תשובה עומדין וכו'",
+   "hasidic": true,
+   "summary_en": "The Apter Rav perceives that a visiting woman has sinned and drives her out as a harlot; she replies that God is patient with sinners and does not expose them, while the rabbi could not hold back from revealing what God concealed, and he admits that only a woman ever defeated him; a lesson on love of Israel and judging favourably follows.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "זה זמן לא כביר עשית עבירה גדולה"
+     ],
+     "confidence": 3,
+     "why": "the rabbi knows her hidden sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "ותען האשה ותאמר מקרב לבה",
+      "מעולם לא נצחני אלא אשה אחת"
+     ],
+     "confidence": 3,
+     "why": "the woman's retort is the heart of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "קרא הרב הקדוש זונה זונה"
+     ],
+     "confidence": 2,
+     "why": "the sin is implied to be sexual",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "שלא יתביישו מלשוב אליו",
+      "הרחק מחדרי מהרה"
+     ],
+     "confidence": 3,
+     "why": "public exposure and shaming of a sinner",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "how the tzaddik should treat a sinner",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "בא אצלו פעם אחת אשה חשובה שהיתה צריכה לייעץ",
+      "ועתה באת להיכלי הרחק מחדרי מהרה"
+     ],
+     "confidence": 3,
+     "why": "the tzaddik refuses a visitor an audience",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בא אצלו פעם אחת אשה חשובה"
+     ],
+     "confidence": 2,
+     "why": "she comes to the tzaddik for advice",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "יעשה תשובה שלמה",
+      "במקום שבעלי תשובה עומדין"
+     ],
+     "confidence": 2,
+     "why": "repentance is the moral of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "קרא הרב הקדוש זונה זונה"
+     ],
+     "confidence": 2,
+     "why": "the rabbi's heated outburst",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "מעולם לא נצחני אלא אשה אחת"
+     ],
+     "confidence": 2,
+     "why": "the rabbi realizes his error",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "עד היכן מגיע אהבת ישראל לדון לדין לכל אדם לכף זכות"
+     ],
+     "confidence": 3,
+     "why": "love of Israel and judging favourably",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:virtues",
+     "scope": "span",
+     "quotes": [
+      "יכול האדם ליקח מוסר עד היכן מגיע אהבת ישראל"
+     ],
+     "confidence": 2,
+     "why": "the text explicitly frames the tale as a moral lesson",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ספרו חסידים רבים מעשה כיוצא בזו"
+     ],
+     "confidence": 1,
+     "why": "framed as a tale told by hasidim",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "tzaddik rebuked or defeated by a simple person/woman",
+    "judging favourably (dan le-khaf zekhut) / love of Israel (ahavat Yisrael)",
+    "God's concealment of sins vs the tzaddik exposing them"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0246"
+}

@@ -1,0 +1,69 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A brief memorate, heard from the narrator's father-in-law, describing R. Nahman's heartbreaking groans in prayer and the Besht's praise of him.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל כשר' נחמן גנוחי",
+   "end_quote": "אין יודעים מה היא התפילה",
+   "hasidic": true,
+   "summary_en": "R. Nahman's groans in prayer broke the hearts of those who heard them, and the Besht said that wherever R. Nahman travelled people knew what prayer is.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "גנוחי גנח גנוחו גונח בתפילה",
+      "יודעים מה היא התפילה"
+     ],
+     "confidence": 3,
+     "why": "The whole anecdote is about R. Nahman's prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The anecdote praises R. Nahman's power in prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "משברת הלב השומע ודומה לו כאילו נחתך לשנים"
+     ],
+     "confidence": 1,
+     "why": "Fervent, heart-rending groaning in prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "עד מקום שנסע ר׳ נחמן"
+     ],
+     "confidence": 1,
+     "why": "R. Nahman's travels are mentioned in the Besht's remark.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "groaning / sighing (גניחה) in prayer",
+    "the tsaddik's prayer influencing others"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 4,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0074"
+}

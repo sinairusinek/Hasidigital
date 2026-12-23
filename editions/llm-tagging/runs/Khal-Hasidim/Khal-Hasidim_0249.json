@@ -1,0 +1,100 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: shortly before his death, the holy rabbi of Strelisk was called up to the Torah and saw the portion written as black fire on white fire.",
+  "boundary_note": "Opens with 'ויספר עוד', so it is probably one of a series of reports by the same teller from earlier divisions, but the anecdote is self-contained."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויספר עוד כי פעם אחת לפני",
+   "end_quote": "יעמוד לנו ולכל ישראל אמן",
+   "hasidic": true,
+   "summary_en": "Before his passing, the holy rabbi of Strelisk was called up to the Torah for parashat Ki Tetse, and while it was read before him he saw the portion as black fire on white fire.",
+   "tags": [
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "אז ראה סדר פרשת אש שחורה"
+     ],
+     "confidence": 3,
+     "why": "He sees the Torah portion as supernatural black fire on white fire while awake.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ראה סדר פרשת אש שחורה ע\"ג אם לבנה"
+     ],
+     "confidence": 2,
+     "why": "He perceives the supernatural form of the Torah, which others present cannot see.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "אז ראה סדר פרשת אש שחורה"
+     ],
+     "confidence": 2,
+     "why": "The primordial fiery form of the Torah is disclosed to him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:light_or_fire_as_a_sign_of_righteousness",
+     "scope": "span",
+     "quotes": [
+      "אש שחורה ע\"ג אם לבנה"
+     ],
+     "confidence": 1,
+     "why": "Fire appears around the Torah reading as a sign of his holiness, though the fire is on the Torah rather than around the man.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "פרשת כי תצא עלה לתורה"
+     ],
+     "confidence": 2,
+     "why": "Being called up for the weekly portion implies a Sabbath Torah reading.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "עלה לתורה והוא היה קורא לפניו הפרשה"
+     ],
+     "confidence": 1,
+     "why": "The scene is the liturgical Torah reading in the synagogue service.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ויספר עוד כי פעם אחת"
+     ],
+     "confidence": 2,
+     "why": "The anecdote is framed as told by a narrator.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Torah reading / being called up to the Torah (aliyah)",
+    "Torah as black fire on white fire"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0249"
+}

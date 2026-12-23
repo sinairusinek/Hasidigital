@@ -1,0 +1,211 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Mokhiah of Polonne eulogizes a dead informer with a shaming parable, the dead man then speaks to him on the road, and the Besht explains that the shame saved the informer's soul.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שוב שמעתי מהרב הנ\"ל שבימי המוכיח",
+   "end_quote": "המסירים הנשארים עדיין בחיים :",
+   "hasidic": true,
+   "summary_en": "The Mokhiah of Polonne attends the funeral of a cruel informer and delivers a eulogy shaming him with a parable of the lord's hunting dog Britan. He flees the informer's vengeful sons, and on the road the dead man holds back a wheel of the wagon to thank him. The Besht explains that the shame saved the informer's soul from being reincarnated as a dog.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Mokhiah (preacher) of Polonne is the protagonist.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "לאמר עליו הספד",
+      "זה כוונות הפסוק ושבח אני את המתים שכבר מתו"
+     ],
+     "confidence": 3,
+     "why": "He delivers a eulogy with an exegesis of a verse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_parable",
+     "scope": "span",
+     "quotes": [
+      "פתח המוכיח דבורו במשל ואמר בזה\"ל",
+      "ע״כ דברי המשל והנמשל הוא הכלב הבריטאן"
+     ],
+     "confidence": 2,
+     "why": "A parable told by the Mokhiah is central to the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "פ\"א חלה ומת",
+      "וכשבאו עם המת והשכיבוהו אצל האוהל"
+     ],
+     "confidence": 3,
+     "why": "The informer's death and funeral frame the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "תיכף כשיקבר יתגלגל נפשו בזה הכלב"
+     ],
+     "confidence": 3,
+     "why": "The informer's soul was destined to be reincarnated as a dog.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "ובהבזיון שעשה לו המוכיח בהספד הלז הוציא אותו מעונש זה"
+     ],
+     "confidence": 3,
+     "why": "The shaming eulogy serves as a tikkun that saves the soul from punishment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "מחזיק לו טובה שעשה לו הבזיון",
+      "לעשות להמוכיח בזיון או להכות אותו"
+     ],
+     "confidence": 3,
+     "why": "Public shaming is the redemptive mechanism of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "הוציא אותו מעונש זה"
+     ],
+     "confidence": 2,
+     "why": "A posthumous punishment for informing is averted.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שהמוכיח טוען ומשיב להמסור ולא ראה את המת"
+     ],
+     "confidence": 3,
+     "why": "The Mokhiah converses with the dead informer's soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "אופן אחד מאופני העגלה אינו מתגלגל"
+     ],
+     "confidence": 2,
+     "why": "The dead man holds back a wheel of the wagon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אמר שהי' עומד כלב מוכן הנקרא ברעטאן"
+     ],
+     "confidence": 2,
+     "why": "The Besht knows the informer's heavenly fate.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ובהבזיון שעשה לו המוכיח בהספד הלז הוציא אותו מעונש זה"
+     ],
+     "confidence": 2,
+     "why": "The Besht's explanation reveals the hidden purpose of the eulogy.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "A tzaddik deals with a Jewish informer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "הלכו למבצר להלשין עליו"
+     ],
+     "confidence": 2,
+     "why": "The informer's sons seek revenge on the Mokhiah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "שהי' חשוב בעיני האדון ע\"י מסירות על אנשי העיר"
+     ],
+     "confidence": 2,
+     "why": "Informing to the lord is the background of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וחרד ר' מאיר הנ\"ל עד מאוד"
+     ],
+     "confidence": 3,
+     "why": "R. Meir fears the sons' revenge.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "והיתה בכי' גדולה בין כל העם"
+     ],
+     "confidence": 1,
+     "why": "The crowd weeps after the eulogy.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "הלכו ממש כל העיר אנשים ונשים"
+     ],
+     "confidence": 2,
+     "why": "Women are mentioned only as part of the crowd.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "informers (mesirah / moser)",
+    "eulogy and funeral (hesped, levayah)",
+    "animal fable inside the story (dog, fox)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 20,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0084"
+}

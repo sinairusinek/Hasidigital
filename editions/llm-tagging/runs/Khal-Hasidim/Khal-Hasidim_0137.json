@@ -1,0 +1,306 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "The division holds two separate narratives. In the first, R. Gershon in Safed excommunicates the local chacham, is judged in a heavenly court and is defended by the Besht. In the second, a parallel tale: R. Lipa of Chmielnik quarrels with a rabbi and the Besht intercedes for him.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "גם שמעתי מר' פנחס מלמד שהיה",
+   "end_quote": "באגרת של בעש״ט באיזה יום נכתב",
+   "hasidic": true,
+   "summary_en": "In Safed R. Gershon (of Kutov) says he had to borrow money for Shabbat. The local chacham feels coins in a purse that fell from him and swears that R. Gershon is lying, and R. Gershon excommunicates him. The coins turn out to be worthless there, and the two are reconciled. A letter then arrives from the Besht: he saw R. Gershon tried in a heavenly court for defying the rabbi, could not enter to plead for him, and reports a sentence of a month's blindness. The letter was dated before the event.",
+   "tags": [
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "set in Safed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "והלך לבהמ״ד להתפלל ואחר התפלה היו שוהים בבהמ״ד"
+     ],
+     "confidence": 3,
+     "why": "the scene of the purse takes place in the study hall",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:excommunication",
+     "scope": "span",
+     "quotes": [
+      "וקפץ ר״ג והחרים אותו",
+      "והתיר לו את החרם"
+     ],
+     "confidence": 3,
+     "why": "R. Gershon excommunicates the chacham",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "וכפלו הויכוח זה אומר כה וזה אומר כה"
+     ],
+     "confidence": 3,
+     "why": "quarrel with the local rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "ותמה החכם על ר\"ג שהוציא מפיו דבר שקר",
+      "ונשבע ששקר מדבר"
+     ],
+     "confidence": 2,
+     "why": "a false accusation of lying, and a false oath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומטבע זו אינו הולך בכאן והוא כשאר כסף"
+     ],
+     "confidence": 2,
+     "why": "the coins turn out to be worthless locally",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "ראיתי שדנו אותך בהיכל אחד",
+      "וסגרו ההיכל בעדי ולא יכולתי לכנוס"
+     ],
+     "confidence": 3,
+     "why": "a heavenly court in the heikhalot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:journey_to_heaven",
+     "scope": "span",
+     "quotes": [
+      "ורציתי לילך להיכל לטעון עבורך"
+     ],
+     "confidence": 2,
+     "why": "the Besht ascends to plead",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ויצא קול הניחו לו כי קנא קנאת ה'"
+     ],
+     "confidence": 3,
+     "why": "a heavenly voice speaks",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "תמיה לי שראית שדנין אותי קודם המעשה"
+     ],
+     "confidence": 3,
+     "why": "the Besht saw the event before it happened",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "פסקו לו שיהיה סומא סימא חודש אחד"
+     ],
+     "confidence": 3,
+     "why": "a heavenly sentence for defying the rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_nefesh",
+     "scope": "span",
+     "quotes": [
+      "ורצו לדין אותך למיתה ח\"ו"
+     ],
+     "confidence": 2,
+     "why": "the Besht intercedes against a death decree",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ואמרתי רבש״ע הוא עשה לקנאתך"
+     ],
+     "confidence": 2,
+     "why": "the tzaddik intercedes in heaven",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "R. Gershon is the Besht's brother-in-law",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "גם שמעתי מר' פנחס מלמד"
+     ],
+     "confidence": 1,
+     "why": "framed as an oral transmission",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly court judgment",
+    "honour due to the local rabbi",
+    "false oath",
+    "letter from the tzaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "כדומה לזה שמעתי מהרב דקהלתינו",
+   "end_quote": "ופטרך ופטרוך מן הדין",
+   "hasidic": true,
+   "summary_en": "R. Lipa of Chmielnik disputes a halakhic question with the town rabbi. At Rosh Hashana with the Besht, he hears the Besht say at the meal that a scholar was judged for death for defying the rabbi. He weeps, and the Besht reassures him that his prayer had him acquitted.",
+   "tags": [
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "וכשהיה רבי ליפמאן על ר\"ה אצל בעש״ט"
+     ],
+     "confidence": 3,
+     "why": "set on Rosh Hashana",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכשהיה רבי ליפמאן על ר\"ה אצל בעש״ט"
+     ],
+     "confidence": 2,
+     "why": "he spends the holiday with the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "אודות שאלה אחת זה אוסר וזה מתיר"
+     ],
+     "confidence": 3,
+     "why": "the dispute is over a halakhic ruling",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "היה מריב עם הרב הנ\"ל"
+     ],
+     "confidence": 3,
+     "why": "quarrel with the town rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ראיתי היום דנין איזה למדן למיתה"
+     ],
+     "confidence": 3,
+     "why": "the Besht sees the heavenly judgment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והתחיל לבכות ואמר לו הבעש\"ט אל תפחד"
+     ],
+     "confidence": 3,
+     "why": "R. Lipa is afraid of the judgment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_nefesh",
+     "scope": "span",
+     "quotes": [
+      "כי אני התפללתי עבורך ופטרך ופטרוך מן הדין"
+     ],
+     "confidence": 3,
+     "why": "the Besht's prayer averts a death decree",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "כי אני התפללתי עבורך"
+     ],
+     "confidence": 2,
+     "why": "intercessory prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כי אני התפללתי עבורך ופטרך ופטרוך מן הדין"
+     ],
+     "confidence": 2,
+     "why": "the tzaddik's power of intercession",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "דנין איזה למדן למיתה על שהעיז"
+     ],
+     "confidence": 1,
+     "why": "a heavenly court is implied",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "כדומה לזה שמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "framed as an oral transmission",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly court judgment",
+    "honour due to the local rabbi"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 27,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0137"
+}

@@ -1,0 +1,100 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about the Besht's stolen horse, his sudden prediction that it would be returned, R. Gershon's mockery, and the gentile who returns it a year later.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל שהיה לבעש״ט סוס",
+   "end_quote": "ותיכף ירד מן הסוס והחזיר לו הסוס",
+   "hasidic": true,
+   "summary_en": "The Besht's horse is stolen and, while being rebuked by R. Gershon, he blurts out that it will be returned; R. Gershon mocks him for about a year until a gentile rides up on the horse, asks for a light for his pipe, recognizes it as the Besht's and gives it back.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The arc is the Besht's sudden prediction coming true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ונזרק דיבור בפיו פתאום הסוס יחזירו לי"
+     ],
+     "confidence": 3,
+     "why": "Prediction that the horse will be returned, fulfilled.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והיה ר\"ג מוכיח אותו",
+      "ובכל פעם שבא לעיר היה מתגרה בו"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon rebukes and taunts the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ושחק עליו ר׳ גרשון הנ\"ל"
+     ],
+     "confidence": 1,
+     "why": "R. Gershon, the Besht's brother-in-law, is a character, though not immediate family in the strict sense.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "לסוף בא עכו״ם אחד רוכב על סוס"
+     ],
+     "confidence": 3,
+     "why": "A gentile returns the stolen horse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ותיכף ירד מן הסוס והחזיר לו הסוס"
+     ],
+     "confidence": 2,
+     "why": "The unlikely return of the horse is presented as a wonder.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מחמי ז\"ל"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as oral transmission from the narrator's father-in-law.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "theft / stolen property",
+    "involuntary utterance (a word thrown into the mouth) as an unconscious prophecy",
+    "mockery of the tzaddik before his recognition"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0020"
+}

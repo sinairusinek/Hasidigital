@@ -1,0 +1,212 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "The division holds two separate anecdotes about the Besht and R. Avraham Podliskar: first the unfit slaughtering knives, then the rabbi's last illness and the Besht's meeting with the doctor.",
+  "boundary_note": "Grouped with the previous division (0008A) by Scholem's numbering; the final line about R. Abba's appointment links back to it."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ״א לא הוטב בעניהם שום סכין לשחיטה",
+   "end_quote": "ושלח להם את חמי ז\"ל ונתעשר שם",
+   "hasidic": true,
+   "summary_en": "When no slaughtering knife satisfied the scrupulous community, the visiting Besht prepared a fit knife and later sent them a shochet, the narrator's father-in-law, who grew rich there.",
+   "tags": [
+    {
+     "tag": "practice:ritual_slaughtering",
+     "scope": "span",
+     "quotes": [
+      "לא הוטב בעניהם שום סכין לשחיטה",
+      "והעמיד להם סכין והוטב בעיניהם ושחטו ואכלו"
+     ],
+     "confidence": 3,
+     "why": "Fitness of the slaughtering knife is the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "ושלחו אחר כמה שוחטים מכמה קהילות",
+      "והבטיח לשלוח להם שוחט"
+     ],
+     "confidence": 3,
+     "why": "Shochetim, including the narrator's father-in-law, have roles",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ולא יכלו להעמיד להם סכין שיוטב בעיניהם"
+     ],
+     "confidence": 2,
+     "why": "Halakhic fitness of the knife",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א בא הבעש״ט להם ואמר חביב עלינו האורח"
+     ],
+     "confidence": 2,
+     "why": "The Besht arrives as a guest",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "preparing / honing the slaughtering knife"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "וסיפר לו חמי ז\"ל שהי׳ חי",
+   "end_quote": "לאב\"ד הרב ר׳ אבא דק\"ק קריבוש הנ\"ל",
+   "hasidic": true,
+   "summary_en": "The Besht treats the dying R. Avraham without success; the rabbi's sons summon a hostile doctor from Ostroh, whom the Besht greets fearlessly; the rabbi rebukes his sons, saying the Shekhinah came with the Besht while the doctor seemed like a priest.",
+   "tags": [
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ונתעכב הבעש״ט אצלו זמן רב ועסק ברפואתו"
+     ],
+     "confidence": 3,
+     "why": "The Besht tries to heal the sick rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "וכשראו בניו של הרב שאין לו פעולה",
+      "אע\"פ שלא הי' לו רפואה מהבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "The Besht's cure does not work",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והדאקטער הרים מכבר ידו נגד הבעש\"ט",
+      "אהרוג אותו בקנה השריפה שבידו"
+     ],
+     "confidence": 3,
+     "why": "The doctor threatens the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "כל מה שאמר הדאקטער לעשות אמרו לו כבר עשה לו זאת הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The Besht's healing is set against the doctor's",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וראה הבעש״ט כי נסע הדאקטער",
+      "ואמר שהדאקטר לן שני פרסאות מעיר"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows from afar where the doctor is",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "הייתי יודע שהשכינה באה עמו"
+     ],
+     "confidence": 2,
+     "why": "The rabbi senses the Shekhinah with the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "והלך הדאקטער בפחי נפש"
+     ],
+     "confidence": 2,
+     "why": "The doctor leaves humiliated",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "התרעם הרב החולה על בניו מה עשיתם"
+     ],
+     "confidence": 2,
+     "why": "The sick tsaddik's sons act and are rebuked",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "עד עת פטירתו",
+      "ואחר פטירתו נתקבל אצלם לאב\"ד"
+     ],
+     "confidence": 2,
+     "why": "The rabbi's final illness and death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובבקר זירז א״ע הבעש״ט לנסוע"
+     ],
+     "confidence": 1,
+     "why": "The Besht's stay and departure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "אז התרעם הרב החולה על בניו"
+     ],
+     "confidence": 1,
+     "why": "The rabbi's resentment at his sons",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "וסיפר לו חמי ז\"ל"
+     ],
+     "confidence": 1,
+     "why": "Framed as told by the narrator's father-in-law",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "tsaddik versus medical doctor (folk healer vs physician)",
+    "chain of transmission / witness report"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [
+   "story_type_virtues"
+  ],
+  "quotes": 22,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0008B"
+}

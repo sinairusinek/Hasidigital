@@ -1,0 +1,100 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short saying attributed to R. Yaakov Yosef is followed by R. Zusya's first-person memorate: praying in the Zolkiew beit midrash, he found his prayer unusually pure, and then learned that the spot had been the place of the Toldot's author.",
+  "boundary_note": "Text contains an editorial artifact 'check if sic' inside 'חולדות' (likely 'תולדות'); not quoted."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב שהיה אומר בז\"הל",
+   "end_quote": "המקום של בעהמ״ח ספר",
+   "hasidic": true,
+   "summary_en": "R. Zusya of Hanipoli, travelling from his brother R. Elimelekh through Zolkiew, prayed at one spot in the beit midrash with a prayer as pure as the Besht's, and was told that the spot had been the place of the author of Toldot Yaakov Yosef. The tale is prefaced by R. Yaakov Yosef's saying that ten pilpul distinctions were easier for him than one Amidah.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "נקל לו לומר עשרה חילוקים מלהתפלל ש\"ע אחת",
+      "והי׳ התפילה זכה וברורה כערך תפילות הבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "Prayer is the subject of both the saying and the memorate",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "עמדתי בבהמ\"ד במקום אחד להתפלל"
+     ],
+     "confidence": 3,
+     "why": "The scene takes place in the beit midrash",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ולא ידעתי מאיזה סיבה ואמרו כי במקום הזה"
+     ],
+     "confidence": 3,
+     "why": "The reason for the pure prayer is learned only afterwards",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כשנסע מאחיו ר׳ אלימלך דרך זאלקווא"
+     ],
+     "confidence": 2,
+     "why": "The event occurs during R. Zusya's stop on a journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "נקל לו לומר עשרה חילוקים"
+     ],
+     "confidence": 1,
+     "why": "Pilpul distinctions are contrasted with prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "והי׳ התפילה זכה וברורה כערך תפילות הבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "Pure, elevated prayer suggests a state of attachment to God",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ושמעתי מר׳ זוסי' מאנפאלי"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as told by a named tsaddik",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "holiness of a place where a tsaddik prayed (sacred space / residual sanctity)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0076"
+}

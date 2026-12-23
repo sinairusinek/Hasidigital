@@ -1,0 +1,137 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short narrative in which R. Leib, who kept a daily reckoning of his deeds, meets the Besht after immersing, is told to hurry his deeds, goes round the synagogues, and dies that same day.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב שאמר על ר׳ ליב",
+   "end_quote": "ובו ביום נפטר מן העולם",
+   "hasidic": true,
+   "summary_en": "R. Leib, a man who reckoned his deeds every day and night, met the Besht on leaving the mikveh. The Besht told him to hurry and do his deeds. He rode on horseback from synagogue to synagogue to hear Kedushah and Barkhu, and died that very day.",
+   "tags": [
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ובו ביום נפטר מן העולם"
+     ],
+     "confidence": 3,
+     "why": "R. Leib dies that day",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אמר לו מהר ועשה מעשיך"
+     ],
+     "confidence": 3,
+     "why": "the Besht knows of the coming death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אמר לו מהר ועשה מעשיך",
+      "ובו ביום נפטר מן העולם"
+     ],
+     "confidence": 2,
+     "why": "the Besht's implicit warning comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the arc runs from the Besht's hint to its fulfilment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "הלך למקוה ובצאתו מן המרחץ"
+     ],
+     "confidence": 3,
+     "why": "he immerses in the mikveh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "הלך למקוה ובצאתו מן המרחץ פגע בבעש\"ט"
+     ],
+     "confidence": 2,
+     "why": "the encounter happens as he leaves the mikveh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "לשמוע בכל בתי כנסיות קדוש' וברכו"
+     ],
+     "confidence": 3,
+     "why": "he hears Kedushah and Barkhu in every synagogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וביום שנפחד הלך למקוה"
+     ],
+     "confidence": 2,
+     "why": "he goes to the mikveh on a day he felt fear",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "שהיה מן מארי דחושבנא מכל היום"
+     ],
+     "confidence": 2,
+     "why": "the story depicts his piety and self-accounting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "the tale centres on the last day of a pious man, though he is not clearly a tzaddik",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב שאמר על ר׳ ליב"
+     ],
+     "confidence": 1,
+     "why": "the tale is framed as heard from the rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "self-accounting of one's deeds (חשבון הנפש, מארי דחושבנא)",
+    "preparing for one's own death"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0069"
+}

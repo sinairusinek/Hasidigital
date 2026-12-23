@@ -1,0 +1,107 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "An anecdote about the Besht and R. Nahman of Horodenka: while praise of R. Nahman is being told in his presence, he leans in to listen, the people marvel, and two explanations of the event are given.",
+  "boundary_note": "text appears cut off mid-sentence at the end ('למה יעלה במעלות'); may continue in next division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א היה מספר בשבחו של הרב",
+   "end_quote": "אינו עפ\"י מעשיו למה יעלה במעלות",
+   "hasidic": true,
+   "summary_en": "While the Besht tells praise of R. Nahman of Horodenka, R. Nahman, sitting far off, leans in to listen. The Besht explains that R. Nahman asked God to hear only what he needs to hear, so he took the speech for words of Torah. A second version says the Besht did this on purpose, to expose this request to ridicule because he disapproved of it.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ביקש מהש״י שיתנו לו במתנה שלא ישמע כ\"א מה שצריך לשמוע"
+     ],
+     "confidence": 2,
+     "why": "R. Nahman's supernatural selective hearing is the subject of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "וזה שאני מספר בשבחו אינו שומע"
+     ],
+     "confidence": 2,
+     "why": "R. Nahman's gift keeps him from hearing praise of himself",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ויהי לצחוק בעיני כולם"
+     ],
+     "confidence": 2,
+     "why": "R. Nahman is made a laughingstock in front of everyone",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "ובאופן אחר שמעתי שהרב עשה זה בכוונה"
+     ],
+     "confidence": 1,
+     "why": "In the second version the Besht stages a prank to make his point",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The Besht judges and corrects his associate's spiritual request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "כמו שמצינו אצל א\"א ע\"ה שאחר המילה ניתנו גם ה' איברים ברשותו"
+     ],
+     "confidence": 2,
+     "why": "A homiletic justification drawn from Abraham's circumcision",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "פ\"א היה מספר בשבחו של הרב מ׳ נחמן"
+     ],
+     "confidence": 2,
+     "why": "The Besht is shown telling stories in praise of a tzaddik",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Partly illustrates R. Nahman's virtue, but the second version critiques it",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "asking Heaven for spiritual gifts",
+    "variant versions of the same tale",
+    "critique of seeking unearned spiritual rank"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0186"
+}

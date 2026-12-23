@@ -1,0 +1,265 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about R. Aharon, the Besht's brother-in-law: his quarrel with an opponent of the Hasidim, the opponent's death after excommunication, and R. Aharon's posthumous appearances in dreams.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו שהיה בקוטעב איש",
+   "end_quote": "איך היו חלומותיה' מבוררים וברורים",
+   "hasidic": true,
+   "summary_en": "An opponent of the Hasidim in Kutov pulls the beard of R. Aharon, the Besht's brother-in-law. R. Gershon excommunicates the man, who soon dies. After R. Aharon's own death, a husk (klipah) takes his form in R. Gershon's dream and R. Gershon drives it off by spitting. R. Aharon then appears to R. Leib the Preacher, tells of the heavenly lawsuit and of his lonely Sabbath in paradise, and reveals two hidden thalers for his widow. Both the coins and the beard hairs are found, proving the dreams true.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "ראה אותו ר׳ גרשון אחיו בחלום",
+      "וכשניעור משנתו הלך בבוקר לאלמנה"
+     ],
+     "confidence": 3,
+     "why": "The dreams drive the whole plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:excommunication",
+     "scope": "span",
+     "quotes": [
+      "ועמד ר׳ גרשון אחיו והחרים אותו"
+     ],
+     "confidence": 3,
+     "why": "R. Gershon excommunicates the opponent.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "והיה מדבר תמיד נגד החברה של חסידים"
+     ],
+     "confidence": 3,
+     "why": "The antagonist is an opponent of the Hasidim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והיה מריב עמו וקפץ האיש הלז",
+      "ותלשו בזקנו של ר׳ אהרן"
+     ],
+     "confidence": 3,
+     "why": "A physical quarrel with the opponent.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ובימים מועטים מת האיש ההוא",
+      "שגרשו אותו מג״ע לגיהנם"
+     ],
+     "confidence": 3,
+     "why": "The opponent dies and is cast from paradise to hell.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ובימים מועטים מת האיש ההוא",
+      "ואחר כמה שנים מת רבי אהרן"
+     ],
+     "confidence": 3,
+     "why": "Two deaths are narrated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "הכיר בו שהוא קליפה",
+      "שנתלבש קליפה בדמות שלך"
+     ],
+     "confidence": 3,
+     "why": "An evil husk disguises itself as R. Aharon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "ג״ע התחתון קצת מגושם",
+      "וכשבא ע״ש הלכתי לבה״כ"
+     ],
+     "confidence": 3,
+     "why": "R. Aharon describes events that took place in paradise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:hell",
+     "scope": "span",
+     "quotes": [
+      "שגרשו אותו מג״ע לגיהנם"
+     ],
+     "confidence": 1,
+     "why": "Hell is the destination of the punished opponent, not a scene.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "אני אתבע אותך לב\"ד של מעלה",
+      "והנחתי לפני הב\"ד"
+     ],
+     "confidence": 2,
+     "why": "A trial before the heavenly court.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שאל מה זה שנתלבש קליפה בדמות שלך"
+     ],
+     "confidence": 3,
+     "why": "R. Leib converses with the dead R. Aharon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והציץ על הסימן וראה שהוא ר׳ אהרן בעצמו",
+      "יש לי שני טאלער טמונים בתיבה"
+     ],
+     "confidence": 2,
+     "why": "The husk is recognized, and hidden coins are made known.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "ר' ליב מוכיח מפולנאי"
+     ],
+     "confidence": 3,
+     "why": "R. Leib the Preacher of Polonne plays a central role.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ר׳ אהרן גיסו של הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The Besht's brothers-in-law are the main characters.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "רגז עליו ואמר רשע"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon is angry at the husk.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ופחדתי מאוד ולקחתי השערות"
+     ],
+     "confidence": 2,
+     "why": "R. Aharon fears the heavenly lawsuit.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "והיה לי צער גדול מזה כל השבת"
+     ],
+     "confidence": 1,
+     "why": "Grief over his lonely Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "וקודם קבלת שבת יצא כרוז",
+      "לעלות עמהם לשבת הבאה"
+     ],
+     "confidence": 2,
+     "why": "The heavenly scene takes place on the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפללתי תפילת מנחה",
+      "ואמרתי לכו נרננה",
+      "שיתפללו בעדי"
+     ],
+     "confidence": 2,
+     "why": "Prayer leading in heaven and a request for intercession.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "עזבת את אשתך עני' גדולה",
+      "ועכשיו תקח לה"
+     ],
+     "confidence": 1,
+     "why": "Providing for the destitute widow.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "והיא השיבה בוודאי אין בתיבה מעות",
+      "וחפשה ומצאה הב׳ טאלער"
+     ],
+     "confidence": 3,
+     "why": "The widow acts by searching the chest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומזה תראה איך היו חלומותיה' מבוררים וברורים"
+     ],
+     "confidence": 2,
+     "why": "The finds confirm afterwards that the dreams were true.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "apparition of the dead during shiva",
+    "a husk impersonating a dead person",
+    "physical proof of a dream (hidden coins and beard hairs)",
+    "a lawsuit by the dead before the heavenly court"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 35,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0079"
+}

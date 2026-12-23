@@ -1,0 +1,157 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the downfall of the Drizdovtses family: the Duke of Slutsk arrests them, Tovla asks for the Besht's help, and the Besht declines because Jews asked him not to help.",
+  "boundary_note": "Opens with a stray editorial note ('does Scholem classify this story?'). 'הסוף של הדירזאווצעס' suggests it concludes a story told in an earlier division."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הסוף של הדירזאווצעס שמעתי מר' יצחק אייזיק",
+   "end_quote": "שנה שעברו כפי שכתב אליו הבעש\"ט",
+   "hasidic": true,
+   "summary_en": "The wealthy Drizdovtses family, debtors to the Radziwill Duke of Slutsk, try to move to Breslau under the king's protection. Their agent betrays them and the family is arrested. Tovla, wife of R. Shmuel, asks the townspeople to send to the Besht for help, but they secretly ask him not to help, and the Besht refuses.",
+   "tags": [
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "הדוכס של סלוצק הי' ראדזוויל ולווה מהם סך מעות",
+      "הלך המאיאר בעצמו לאשה טובלי' אשת ר׳ שמואל"
+     ],
+     "confidence": 3,
+     "why": "Dealings with the duke and the major",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "ודברו עם המלך שיקח אותם תחת תקיפתו",
+      "וצוה לשלוח לק\"ק סלוצק דראגונס עם שר המאיאר"
+     ],
+     "confidence": 3,
+     "why": "King, duke and dragoons",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "ומי שלא שמע נתפס",
+      "לשלוח להבעש״ט אולי יעזור להם בתפילתו"
+     ],
+     "confidence": 3,
+     "why": "Appeal to the tsaddik to free the imprisoned family",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ואנשי העיר היו שונאים אותם",
+      "בא אליו והכה את הפקיד על לחיו"
+     ],
+     "confidence": 3,
+     "why": "Hostility of the agent and of the townspeople",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "ועשה עצמו כשכור וישן הרבה מאוד",
+      "ושמו דבריהם בפי השליח בסוד כמוס"
+     ],
+     "confidence": 2,
+     "why": "The major feigns drunkenness; the townspeople send a secret counter-request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נפל בלב המאיאר אימה",
+      "השמיט הפקיד ממנו והפחיד מאד"
+     ],
+     "confidence": 2,
+     "why": "The major's dread",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "מאחר שישראלים מבקשים שלא לעזור לה׳ לא אעזור להם"
+     ],
+     "confidence": 2,
+     "why": "The tsaddik's power to intercede depends on the community's request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "אולי יעזור להם בתפילתו"
+     ],
+     "confidence": 1,
+     "why": "Intercessory prayer is requested but not depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "אני פניתי איזה דרך שאוכל לעזור להם"
+     ],
+     "confidence": 1,
+     "why": "The Besht's intervention does not happen, and he explains why",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ובקשה מ׳ טובלע הנ\"ל מאנשי עירם",
+      "ושלחה את חתנה וברח עם התכשיטין"
+     ],
+     "confidence": 3,
+     "why": "Tovla acts: she sends her son-in-law away and requests help",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר' יצחק אייזיק ז\"ל כך"
+     ],
+     "confidence": 1,
+     "why": "Framed as an orally transmitted account",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Radziwill's debts and the family's fall, placed in a historical setting",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the Jewish community's hostility to a wealthy family",
+    "the tsaddik deferring to the community's will by withholding help",
+    "lease-holding and the economic ties of Jewish financiers to magnates",
+    "betrayal by a servant or agent"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0173B"
+}

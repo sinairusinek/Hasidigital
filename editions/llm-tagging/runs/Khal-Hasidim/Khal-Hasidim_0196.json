@@ -1,0 +1,243 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "A string of separate anecdotes copied from an earlier book about R. Zvi Hirsh ha-Levi Horowitz of Chortkov, father of R. Shmelke and R. Pinchas: his deathbed blessing against fires, the custom of reciting Bameh Madlikin, his tombstone, and his healing from blindness followed by the episode of the nobleman's dogs.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "סיפרו לו שבטשארטקוב ציוה לפני מותו",
+   "end_quote": "שריפת העמוד עד מקום הס\"ת",
+   "hasidic": false,
+   "summary_en": "Before his death the rabbi of Chortkov blessed the town that only one house would ever burn, and ordained reciting Bameh Madlikin before Barkhu; when his ordinances were later changed, great fires broke out, including one in the synagogue up to the Torah ark.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "praise of a pre-Hasidic rabbinic authority, copied from an earlier book",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ובירך העיר שלא יהי' בה שריפה רק בית אחד"
+     ],
+     "confidence": 3,
+     "why": "his blessing and prediction comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the narrative arc is a prediction fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ומקרוב שינוי תפקידיו והי׳ שריפה גדולה",
+      "והי' בליל ש\"ק שריפת העמוד"
+     ],
+     "confidence": 3,
+     "why": "fire follows the change to his ordinances",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "ובקרוב שינה הרב ממנהגו"
+     ],
+     "confidence": 3,
+     "why": "the townspeople depart from his instructions",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "שציוה לומר במה מדליקין קודם ברכו"
+     ],
+     "confidence": 2,
+     "why": "a liturgical custom",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "והי' בליל ש\"ק שריפת העמוד"
+     ],
+     "confidence": 2,
+     "why": "the fire breaks out on Friday night",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ציוה לפני מותו ובירך העיר"
+     ],
+     "confidence": 1,
+     "why": "deathbed instruction",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ומצבת אבן שלו יותר ממאה שנים והוא חדשה"
+     ],
+     "confidence": 2,
+     "why": "his tombstone stays miraculously new",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pilgrimage_to_the_graves_of_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "ומצבת אבן שלו יותר ממאה שנים"
+     ],
+     "confidence": 1,
+     "why": "his tomb is shown as a wondrous site",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "fire / conflagration as a communal disaster",
+    "communal ordinances (takkanot) of a deceased rabbi"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "וגם סיפרו עליו שהי' סומא ואח״כ נתרפא",
+   "end_quote": "כך נכתב בפינקס בטשארטקוב",
+   "hasidic": false,
+   "summary_en": "Healed of blindness, the rabbi finished the whole Talmud and held a great feast. The nobleman had barred meat from him, but the meat lessee supplied it anyway. Angered, the nobleman locked the rabbi in a room with two starving man-eating dogs, which fled through the window and were killed.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "wonder tale about a pre-Hasidic rabbi, recorded from the communal record book",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "שהי' סומא ואח״כ נתרפא וראה"
+     ],
+     "confidence": 3,
+     "why": "he is healed of blindness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ברחו בעד החלון ונפלו לארץ ונהרגו",
+      "וסיפר לו הנס שהי' לו"
+     ],
+     "confidence": 3,
+     "why": "the healing and the dogs fleeing are miracles",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "וגמר כל הש\"ס ועשה לסיום משתה גדול"
+     ],
+     "confidence": 3,
+     "why": "completion of the whole Talmud",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ושלח אחריו האדון וכעס עליו"
+     ],
+     "confidence": 3,
+     "why": "confrontation with the nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "וסגר אותו בחדר עם הכלבים"
+     ],
+     "confidence": 3,
+     "why": "the nobleman tries to harm him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ושלח אחריו האדון וכעס עליו"
+     ],
+     "confidence": 2,
+     "why": "the nobleman's anger",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "וכאשר ראו אותו הכלבים ברחו בעד החלון"
+     ],
+     "confidence": 2,
+     "why": "he is miraculously shielded from the dogs",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ונפלו לארץ ונהרגו"
+     ],
+     "confidence": 1,
+     "why": "the nobleman's dogs perish",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "ועשה לסיום משתה גדול"
+     ],
+     "confidence": 1,
+     "why": "a festive feast (משתה)",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "siyum (completion of the Talmud) feast",
+    "meat lease / nobleman's monopoly",
+    "animals (dogs) as an ordeal",
+    "communal record book (pinkas) as a source"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0196"
+}

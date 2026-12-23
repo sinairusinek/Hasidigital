@@ -1,0 +1,169 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single tale: a messenger seeking the Sassover rebbe's prayer for a woman in hard labour is unknowingly hosted by the rebbe himself.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה שהיה בכפר א' באשה אחת",
+   "end_quote": "לקיים הכנסת אורחים כהוגן",
+   "hasidic": true,
+   "summary_en": "A messenger from a village is sent to the tzaddik of Sassov to pray for a woman in difficult labour. Arriving at night, he is hosted, fed and given brandy by a man who is in fact the rebbe himself. In the morning the host tells him that the woman has borne a son, and only after leaving does the messenger realise who his host was.",
+   "tags": [
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שלחו שליח מיוחד להרב הצדיק לסאסיב לבקש רחמים בעדה"
+     ],
+     "confidence": 3,
+     "why": "messenger journeys to the rebbe with a request",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וכאשר בא בחוץ נודע לו כי היה בבית הרב הקדוש"
+     ],
+     "confidence": 3,
+     "why": "the host turns out to be the tzaddik",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the tale illustrates the rebbe's humility and hospitality",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "וכי הרב ז\"ל בעצמו נטפל אליו לשרתו"
+     ],
+     "confidence": 3,
+     "why": "the rebbe personally serves an unknowing guest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "לקיים הכנסת אורחים כהוגן"
+     ],
+     "confidence": 2,
+     "why": "hospitality as a virtue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו מעט יין שרף להחיות נפשו"
+     ],
+     "confidence": 3,
+     "why": "the rebbe serves him brandy",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הרב דפה אמר לי כי כבר ילדה זכר"
+     ],
+     "confidence": 2,
+     "why": "the rebbe knows of the birth at a distance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "כי המליטה המלוטה בן זכר בשלום"
+     ],
+     "confidence": 3,
+     "why": "a birth is reported",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "כבר ילדה זכר למזל"
+     ],
+     "confidence": 2,
+     "why": "a safe delivery after the rebbe's intercession",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "לבקש רחמים בעדה"
+     ],
+     "confidence": 2,
+     "why": "the tzaddik's intercession is sought",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "באשה אחת מקשה לילד"
+     ],
+     "confidence": 3,
+     "why": "the woman in labour triggers the plot but does not act",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ויפתח לו הרב הצדיק וקדוש"
+     ],
+     "confidence": 2,
+     "why": "the rebbe receives the visitor, though incognito",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "לבקש רחמים בעדה"
+     ],
+     "confidence": 1,
+     "why": "the request is for intercessory prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "באשה אחת מקשה לילד"
+     ],
+     "confidence": 1,
+     "why": "a dangerous labour is resolved",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "hospitality to guests (hachnasat orchim)",
+    "tzaddik incognito / concealing his identity",
+    "difficult childbirth"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0229"
+}

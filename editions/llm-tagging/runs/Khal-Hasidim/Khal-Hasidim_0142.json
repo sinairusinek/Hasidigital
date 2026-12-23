@@ -1,0 +1,361 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "The division holds three separate narratives told by R. Nahum of Chernobyl about R. Avraham the Angel: his death on Yom Kippur and R. Nahum's grief, the dead Maggid summoning a nagid who harassed his son, and the circumcision at which R. Nahum was overcome with fear. A bracketed variant of the last tale closes the division.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה כשנתקבל הרב המגיד הגדול למ\"מ",
+   "end_quote": "ואח״כ אני ניעור משנתי ומדבר עמו בהקיץ",
+   "hasidic": true,
+   "summary_en": "R. Avraham, son of the Maggid, falls ill on Yom Kippur and dies before R. Nahum of Chernobyl can reach him. R. Nahum weeps bitterly on hearing the news on the holiday, then recalls that R. Avraham told him he saw his late father in dreams and spoke with him while awake.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The central event is R. Avraham's death and the mourning for him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ושלחו אחריו ובתוך כך נפטר"
+     ],
+     "confidence": 3,
+     "why": "His death is narrated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "בא אליו שליח למחרת יוה\"כ",
+      "ואמרו רבי זכור כי היום יו\"ט"
+     ],
+     "confidence": 3,
+     "why": "The events fall on Yom Kippur and Sukkot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "והלך ר׳ נחום למקוה"
+     ],
+     "confidence": 3,
+     "why": "R. Nahum immerses in the mikveh before praying for him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "כי אמר אתפלל במקומי עבורו",
+      "ובעת נעילה פסק לדבר"
+     ],
+     "confidence": 2,
+     "why": "R. Nahum prays for him from afar; R. Avraham stops speaking at the Ne'ilah prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "להכות את ראשו בכותל ובכה בכיה גדולה"
+     ],
+     "confidence": 2,
+     "why": "R. Nahum grieves bitterly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "בא אלי בחלום ומדבר עמי"
+     ],
+     "confidence": 3,
+     "why": "His dead father comes to him in a dream.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ושאלתי אותו אם רואה את אביו",
+      "ומדבר עמו בהקיץ"
+     ],
+     "confidence": 3,
+     "why": "He speaks with his dead father while awake.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "מהרה\"ק ר׳ אברהם בנו"
+     ],
+     "confidence": 2,
+     "why": "The tale concerns the Maggid's son and his relation to his father.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ונח מבכיתו והתחיל לספר בשבחיו"
+     ],
+     "confidence": 3,
+     "why": "R. Nahum tells R. Avraham's praises on the holiday.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "mourning or grief over a tzaddik",
+    "mourning set aside because of the holiday"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "וסיפר לר׳ נחום שהי' שם נגיד אחד",
+   "end_quote": "כי אבי אמר לי שיקרא אותו אותי",
+   "hasidic": true,
+   "summary_en": "A rich man harasses R. Avraham. The dead Maggid sends his servant R. Pilt, who was far away at the time, to summon the man to the study hall. There the Maggid rebukes him, and the man faints on returning home and goes to R. Avraham.",
+   "tags": [
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ראה שהמגיד יושב בראש השולחן לבוש בבגדים"
+     ],
+     "confidence": 3,
+     "why": "The dead Maggid appears in the flesh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "אמר לו המגיד אתה סבור שאיני בכאן"
+     ],
+     "confidence": 3,
+     "why": "The dead tzaddik speaks to the living.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והיה מצער אותו כמה פעמים"
+     ],
+     "confidence": 3,
+     "why": "The rich man torments the tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "לך מעלי",
+      "וכששב לביתו נתעלף והי' צעקה גדולה"
+     ],
+     "confidence": 2,
+     "why": "The harasser is rebuked and collapses.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וכששב לביתו נתעלף"
+     ],
+     "confidence": 2,
+     "why": "He faints from terror.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ואמר לי אבי אני אשלח לקרא אותו"
+     ],
+     "confidence": 2,
+     "why": "The father protects his son from the harasser.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "וכשבא הנגיד לבהמ״ד של ר׳ אברהם"
+     ],
+     "confidence": 3,
+     "why": "The confrontation takes place in the study hall.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "הלא רבינו כבר מת ונפטר לעולם"
+     ],
+     "confidence": 2,
+     "why": "The man is puzzled that Pilt is there and realizes the summons comes from the dead Maggid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:contraction_of_the_road",
+     "scope": "span",
+     "quotes": [
+      "רחוק מאניפאלי ערך ששים פרסאות"
+     ],
+     "confidence": 1,
+     "why": "Pilt arrives at once from sixty parasangs away.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וכשראה אותם שחק אמר מסתמא אבי קרא אותו"
+     ],
+     "confidence": 2,
+     "why": "R. Avraham knows what happened.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וקבלתי לפני אבי"
+     ],
+     "confidence": 3,
+     "why": "The story turns on father and son.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "a dead tzaddik appearing among the living"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 3,
+   "start_quote": "עוד סיפר ר׳ נחום הנ״ל כי",
+   "end_quote": "האיך אפשרי לשאול שאלה כזו]",
+   "hasidic": true,
+   "summary_en": "At a circumcision where the secluded R. Avraham is sandak, the crowd flees in fear of him, and R. Nahum, the mohel, is so terrified that the knife falls from his hand. Afterwards R. Nahum cannot drink coffee, stunned by such divine service. A bracketed variant tells the episode with the roles reversed.",
+   "tags": [
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "פ״א הי' ברית מילה ונתנו לר׳ נחום",
+      "ולר' אברהם נתנו מצות סנדיק"
+     ],
+     "confidence": 3,
+     "why": "The scene is a circumcision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נפל פחד עליהם",
+      "כ״כ נתפחדתי בבואו עד שנפל הסכין מידי"
+     ],
+     "confidence": 3,
+     "why": "The crowd and R. Nahum are afraid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "וכאשר אמר ברכת המילה ביראה גדולה"
+     ],
+     "confidence": 3,
+     "why": "Awe before God and before the tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "מפני פחד ורעדה גדולתו ית׳"
+     ],
+     "confidence": 2,
+     "why": "He trembles before God's greatness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "סגר סגור ומסוגר ולא זכו לראות פניו"
+     ],
+     "confidence": 3,
+     "why": "R. Avraham lives shut away from the town.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "כי היה מאריך בתפלתו"
+     ],
+     "confidence": 2,
+     "why": "His prolonged prayer delays the ceremony.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "שאדם עובד עבודה כזו להשי\"ת"
+     ],
+     "confidence": 2,
+     "why": "His intense absorption in serving God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The tale illustrates R. Avraham's awe and fervent worship.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "עוד סיפר ר׳ נחום הנ״ל"
+     ],
+     "confidence": 2,
+     "why": "R. Nahum tells the tale.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "a tzaddik's terrifying presence",
+    "variant versions of the same tale"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 34,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0142"
+}

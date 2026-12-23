@@ -1,0 +1,147 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative, told as an aside, about a rabbi whose community delayed welcoming the Sabbath for a rich man. The rich man's wife threatens the rabbi and dies when he gestures during prayer.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ואגב אכתוב ששמעתי מהרב מ׳ יחיאל",
+   "end_quote": "ואומר וכרות ונענע בידו ומתה",
+   "hasidic": true,
+   "summary_en": "The congregation delays Kabbalat Shabbat for the rich R. Zusman, and the rabbi rebukes them for it. Zusman's wife then threatens to close the study hall to the rabbi if he prays without waiting for her husband. The next morning she freezes like a stone while drying her hands and dies as the rabbi, at prayer, says 've-kharot' and waves his hand.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ועמדה כאבן דומם ורצו להרב",
+      "ואומר וכרות ונענע בידו ומתה"
+     ],
+     "confidence": 3,
+     "why": "The woman is struck dead for threatening the rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ואומר וכרות ונענע בידו ומתה"
+     ],
+     "confidence": 3,
+     "why": "Her death is narrated.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "שמעה אשתו של ר׳ זוסמאן ואמרה",
+      "אסגור לכם הבהמ\"ד שלכם"
+     ],
+     "confidence": 3,
+     "why": "The wife is the antagonist and acts on her own.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "יצא הרב מתפלתו בליל שבת לביתו",
+      "שמקבלים שבת בבה״כ"
+     ],
+     "confidence": 3,
+     "why": "The conflict begins over the Sabbath eve service.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והרב הי׳ מתפלל ואומר וכרות",
+      "ולא ימתינו על בעלי בקדושה וברכו ואמן"
+     ],
+     "confidence": 3,
+     "why": "Communal and private prayer are central, and the rabbi's prayer delivers the punishment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "אסגור לכם הבהמ\"ד שלכם",
+      "ואם ר׳ זוסמאן לא הי׳ עד למחר"
+     ],
+     "confidence": 3,
+     "why": "The rabbi is in conflict with the wealthy man's family.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "והוא הי' עושר גדול",
+      "אסגור לכם הבהמ\"ד שלכם"
+     ],
+     "confidence": 2,
+     "why": "The arrogance of the rich wife toward the rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ועמדה כאבן דומם",
+      "ונענע בידו ומתה"
+     ],
+     "confidence": 2,
+     "why": "A supernatural death is brought about through the rabbi's prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "בבית קטן מיוחד בבית המדרש"
+     ],
+     "confidence": 2,
+     "why": "The synagogue and study hall form the setting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ואם ר׳ זוסמאן לא הי׳ עד למחר לא היו מקבלים שבת עד למחר"
+     ],
+     "confidence": 1,
+     "why": "The rabbi's indignant rebuke.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ששמעתי מהרב מ׳ יחיאל אב\"ד דק\"ק קאוולע"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as transmitted orally by a named rabbi.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "communal power of the wealthy over synagogue ritual",
+    "lethal power of a tsaddik's word or gesture (killing by prayer)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0144"
+}

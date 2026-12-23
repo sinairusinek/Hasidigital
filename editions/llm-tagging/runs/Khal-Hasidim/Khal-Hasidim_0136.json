@@ -1,0 +1,182 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A single narrative about a rain fast in Jerusalem, centred on a Jerusalem sage (R\"G) and R. Shalom from the Maghreb, not on Hasidic figures.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מפי מ\"מ הנ' פ\"א גזר",
+   "end_quote": "ב׳ או ג' ימים רצופים לאחר זה וכן היה",
+   "hasidic": false,
+   "summary_en": "During a rain fast in Jerusalem ordered by R. Shalom of the Maghreb, R\"G loses his voice from preparing his sermon, then regains it and leads the prayer. He stops after the opening selichah for fear of pride, and predicts the rain that then falls for two or three days.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Praises Jerusalem (Sephardi) sages outside the Hasidic movement",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "span",
+     "quotes": [
+      "תענית על הגשמים בירושלים"
+     ],
+     "confidence": 3,
+     "why": "Set in Jerusalem",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "גזר הר' שלום מארץ המערב תענית על הגשמים"
+     ],
+     "confidence": 3,
+     "why": "A public fast for rain is decreed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "וירד ר\"ג לעמוד להתפלל ש״ע בקול",
+      "התחיל לומר סליחות ואמר הפתיחה"
+     ],
+     "confidence": 3,
+     "why": "Leading the prayer and reciting selichot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "צריך לומר דברי כבושים",
+      "והיה מכין את עצמו לדרוש"
+     ],
+     "confidence": 2,
+     "why": "Preparing the customary sermon of rebuke",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ויראתי מגסות רוח לכן לא התפללתי"
+     ],
+     "confidence": 3,
+     "why": "He stops praying for fear of arrogance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "ויראתי מגסות רוח לכן לא התפללתי"
+     ],
+     "confidence": 3,
+     "why": "Humility is the motive for breaking off the prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ויראתי מגסות רוח"
+     ],
+     "confidence": 2,
+     "why": "He fears falling into pride",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "יודע אני שירדו גשמים ב׳ או ג' ימים רצופים"
+     ],
+     "confidence": 3,
+     "why": "He predicts the rain and it comes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The arc ends with the prediction fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ובתוך השירה שמע ר׳ שלום שחזר הקול לר\"ג",
+      "והרגשתי אם אמרתי עוד סליחות ירדו גשמים"
+     ],
+     "confidence": 2,
+     "why": "Knows things he could not know by ordinary means",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ירדו גשמים ב׳ או ג' ימים רצופים לאחר זה וכן היה"
+     ],
+     "confidence": 2,
+     "why": "Rain falls in answer to the prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אמר לבנו ר׳ ליב הנ\"ל",
+      "ושאל אותו בנו ר׳ ליב הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "His son R. Leib acts in the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "ור׳ שלום בבה״מ שלו במקומו"
+     ],
+     "confidence": 1,
+     "why": "R. Shalom prays in his own study hall",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "והרגשתי אם אמרתי עוד סליחות ירדו גשמים תיכף"
+     ],
+     "confidence": 1,
+     "why": "Inner disclosure that the prayer has been answered",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "rain fast / prayer for rain in drought",
+    "Sephardi Jerusalem kabbalists (R. Shalom of the Maghreb)",
+    "loss and miraculous return of voice",
+    "Jerusalem custom for the prayer leader"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0136"
+}

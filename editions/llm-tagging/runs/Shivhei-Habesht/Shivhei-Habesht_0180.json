@@ -1,0 +1,185 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "Two separate parallel episodes, each a rescue from a river guided at a distance by the Besht during a meal, joined by 'וכמו כן פ\"א'.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א ישב הבעש״ט בסעודה עם אנשיו",
+   "end_quote": "שהועילה לי ויצאתי מן הנהר",
+   "hasidic": true,
+   "summary_en": "During a meal the Besht made swimming motions and called out instructions; an hour later a man who had fallen into a river with his wagon told how a sudden idea to move his hands that way saved him.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הרים את ידיו ועשה תנועות רבות כמו אדם ששט בנהר"
+     ],
+     "confidence": 3,
+     "why": "The Besht sees a distant drowning man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole story is the tzaddik rescuing someone from danger",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "שוטה עשה כך וכך ותנצל"
+     ],
+     "confidence": 3,
+     "why": "He saves a man from drowning",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "וב\"ה שהועילה לי ויצאתי מן הנהר"
+     ],
+     "confidence": 2,
+     "why": "He shields the man from harm from afar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ומיד בא בדעתו אנסה נא לעשות ביד כך וכך"
+     ],
+     "confidence": 1,
+     "why": "The instruction reaches the man as a sudden thought",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויהי בעיני הרואים לפלא",
+      "וסיפר איך שנפל עם העגלה שלו בנהר"
+     ],
+     "confidence": 3,
+     "why": "Onlookers later understand what the gestures meant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והוא אינו יודע לשוט"
+     ],
+     "confidence": 2,
+     "why": "A man who cannot swim is saved",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "remote guidance or telepathic instruction",
+    "the meal (seudah) of the tzaddik with his followers as setting",
+    "drowning"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "וכמו כן פ\"א בסעודה צעק ואמר",
+   "end_quote": "ומיד באו והצילו אותו בעז\"ה",
+   "hasidic": true,
+   "summary_en": "At another meal the Besht cried out to someone to throw his bagel to the gentiles in the field; later a drowning man told how he thought of throwing his bagel to gentiles on the hill, who then came and pulled him out.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שוטה הלא ראית כמה ערלים ע״פ השדה"
+     ],
+     "confidence": 3,
+     "why": "The Besht sees a distant situation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story is a rescue by the tzaddik",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "ומיד באו והצילו אותו בעז\"ה"
+     ],
+     "confidence": 3,
+     "why": "The man is saved from drowning",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "טול בייגל שלך וזרוק אותו לעיניהם"
+     ],
+     "confidence": 2,
+     "why": "He shields the man from harm from afar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "כי הערלים הי׳ על ההר",
+      "וזרק הבייגל לערלים ומיד באו"
+     ],
+     "confidence": 3,
+     "why": "Gentiles are drawn to rescue the Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וג״כ אחר שעה בא איש א׳ ואמר שנפל בנהר"
+     ],
+     "confidence": 3,
+     "why": "The man's report reveals what the Besht's outcry meant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ונזכר שיש אצלו בייגל"
+     ],
+     "confidence": 1,
+     "why": "The instruction reaches the man as a sudden thought",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "remote guidance or telepathic instruction",
+    "the meal (seudah) of the tzaddik as setting",
+    "drowning"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0180"
+}

@@ -1,0 +1,167 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: R. Yosef Ashkenazi, the Besht's prayer leader, dreams of a dead hasid asking him to stop his son's unsuitable match and sees him at a heavenly altar; the Besht explains the vision and acts on it.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד שמעתי מפי הרב ר' פאלק",
+   "end_quote": "ואמר לה הדברים אודות השידוך",
+   "hasidic": true,
+   "summary_en": "A deceased hasid appears in R. Yosef Ashkenazi's dream, asking that his widow cancel an unworthy match for their bright young son and instead marry him to the first man who comes to her house that day. He is then seen at a heavenly altar chanting the 'Anenu' litany and ascending. The Besht says this was a true vision he also saw, explains that Michael offers souls on that altar and that souls ascend only through Anenu prayers, and tells the widow about the match.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "פ״א חלם ר׳ יוסף הנ\"ל שראה חסיד א׳ שנפטר",
+      "ובבקר הלך לבעש״ט וסיפר לפניו החלום"
+     ],
+     "confidence": 3,
+     "why": "the dream drives the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "לא כן ראית חזיון וגם אני ראיתי"
+     ],
+     "confidence": 3,
+     "why": "the Besht calls it a vision that he shared",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "והמזבח הוא המזבח שמקריב מיכאל הנשמות"
+     ],
+     "confidence": 2,
+     "why": "disclosure of heavenly matters",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ובא החסיד להר׳ יוסף בחלום וביקש ממנו"
+     ],
+     "confidence": 3,
+     "why": "the dead man's soul speaks to him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וגם אני ראיתי ובעיני נתגשם"
+     ],
+     "confidence": 2,
+     "why": "the Besht saw the same vision",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "ועלה אותו הנפטר אל המזבח",
+      "ושט לרקיע"
+     ],
+     "confidence": 3,
+     "why": "the heavenly altar and ascent to the firmament",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "שמקריב מיכאל הנשמות לפני השי\"ת",
+      "שאין מלאך ונשמות יכולין לעלות"
+     ],
+     "confidence": 3,
+     "why": "the archangel Michael",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתחיל לצעוק הסליחה עננו ה׳ עננו",
+      "אלא ע\"י תפלות עננו"
+     ],
+     "confidence": 3,
+     "why": "the Anenu litany and its heavenly role",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "וקפץ עליו שידוך נחות דרגה",
+      "עם זה תעשה שידוך"
+     ],
+     "confidence": 3,
+     "why": "the son's match is the subject",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "שילך לאשתו ויאמר לה בשמו",
+      "ושלח הבעש\"ט אחר אשת המת"
+     ],
+     "confidence": 2,
+     "why": "the widow is the addressee of the message and decides the match",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "עוד שמעתי מפי הרב ר' פאלק הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "the tale is framed by a chain of oral transmission",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ובבקר הלך לבעש״ט וסיפר לפניו החלום"
+     ],
+     "confidence": 2,
+     "why": "a disciple brings his dream to the Besht for interpretation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "והשיב כי למעלה כן הנוסח"
+     ],
+     "confidence": 1,
+     "why": "explanation of the liturgical text",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "dead souls intervening in the affairs of the living",
+    "heavenly altar where souls are offered",
+    "interpreting a dream as a true vision"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0027"
+}

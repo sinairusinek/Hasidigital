@@ -1,0 +1,93 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Leib: a lost promissory note blesses a shopkeeper's salt barrel, and the rabbi declares the debt repaid.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פעם אחת בא הר\"ר ליב לעיר לויצק",
+   "end_quote": "עם עוד נוסף על מה שקבלתי ממך",
+   "hasidic": true,
+   "summary_en": "R. Leib borrows 300 roubles in Lutsk and gives a promissory note. The note falls into the lender's salt barrel, which then stays full all year. When the note cannot be found, the rabbi tells him to search the salt and declares that the note has already repaid the debt, and more.",
+   "tags": [
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והמלח מהכור לא היה חסר",
+      "והי׳ שלח שולח ברכה בהכור הזה"
+     ],
+     "confidence": 3,
+     "why": "the salt barrel stays miraculously full for a year",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ויצו עליו לבקש אותו בכור המלח שלו"
+     ],
+     "confidence": 3,
+     "why": "the rabbi knows where the lost note is",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "תמיד פורע חובות לזה ומלוה לזה"
+     ],
+     "confidence": 2,
+     "why": "his habit is to pay others' debts and lend money",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פעם אחת בא הר\"ר ליב לעיר לויצק",
+      "ולשנה הבאה כשבא הרב לשם"
+     ],
+     "confidence": 2,
+     "why": "the story is set during the rabbi's visits to Lutsk",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "כי השטר חוב כבר פרע לך מעצמו"
+     ],
+     "confidence": 1,
+     "why": "the rabbi's witty closing remark about the debt",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויחפשו וימצאו שם"
+     ],
+     "confidence": 1,
+     "why": "the shopkeeper realizes the source of the barrel's blessing",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "loans and debts / promissory note",
+    "blessing of plenty (non-diminishing goods)",
+    "shopkeeper / merchant character"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0166"
+}

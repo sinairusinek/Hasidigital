@@ -1,0 +1,118 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short narrative about R. Eliezer of Amsterdam travelling to the Land of Israel to join R. Nahman of Horodenka in bringing the redeemer, and the two missing each other.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב הנ\"ל שהלך הגאון האלקי",
+   "end_quote": "מת רב אליעזר בעו\"ה",
+   "hasidic": true,
+   "summary_en": "R. Eliezer of Amsterdam goes to the Land of Israel so that he and R. Nahman of Horodenka can bring the redeemer together, but finds Nahman has gone abroad; Nahman hurries back, and Eliezer dies before he arrives.",
+   "tags": [
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Land of Israel is the destination and setting for both men.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:messiah",
+     "scope": "span",
+     "quotes": [
+      "כשנהי' שנינו נביא את הגואל"
+     ],
+     "confidence": 3,
+     "why": "The purpose of the journey is to bring the redeemer together.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "כשנהי' שנינו נביא את הגואל"
+     ],
+     "confidence": 2,
+     "why": "Messianic redemption is the goal of the journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ועד שלא בא לאה״ק מת רב אליעזר בעו\"ה"
+     ],
+     "confidence": 3,
+     "why": "R. Eliezer's death ends the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ה׳ ר' שמשון בן רב נחמן"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman's son receives the visitor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "לאה״ק בשביל רב נחמן מהאראדענקי"
+     ],
+     "confidence": 2,
+     "why": "R. Eliezer journeys to meet another tsaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "אמר ווי ווי אני באתי בשבילו"
+     ],
+     "confidence": 2,
+     "why": "The messianic plan fails because the two never meet.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "אמר ווי ווי אני באתי בשבילו"
+     ],
+     "confidence": 1,
+     "why": "He laments on learning that R. Nahman has left.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב הנ\"ל"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as heard from a named rabbi.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "missed meeting / tragic timing",
+    "joint messianic attempt by two tsaddikim (forcing the end)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0153"
+}

@@ -1,0 +1,141 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the brothers R. Shmelke and R. Pinhas travel to the Maggid of Mezeritch to settle which rabbinate each should take and to ask about a Zohar passage, and the Maggid answers both through a tale.",
+  "boundary_note": "Contains page-number and running-header residue ('46 47 ... שבחי הבעש״ט 48') in mid-text."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב הק׳ ר׳ שמעלקא ואחיו הרב",
+   "end_quote": "ומתוכו הבינו מאמר הזהר על בוריו",
+   "hasidic": true,
+   "summary_en": "R. Shmelke and his brother R. Pinhas are both offered the rabbinates of Frankfurt and Nikolsburg and each humbly defers to the other; they go to the Maggid of Mezeritch, who calls the rabbi of Nikolsburg the greater brother and tells them a story of a nobleman, his servants and his palaces, through which they later understand the Zohar passage they had not asked about.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "ברוב ענוותנותו אמר כי אחיו הרב ר\"פ הגון",
+      "כי כל א׳ אמר לאחיו שהוא גדול ממנו"
+     ],
+     "confidence": 3,
+     "why": "Each brother defers to the other out of humility.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story shows the brothers' humility and the Maggid's wisdom.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כאשר יפטרו מרבינו הגדול המ״מ דק\"ק מעזריטש",
+      "וכשבאו לבית הרב"
+     ],
+     "confidence": 3,
+     "why": "The brothers travel to the Maggid to ask for his decision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "וכשנכנסו לפנים סיפר להם הרב",
+      "צוה להם שילכו לשלום"
+     ],
+     "confidence": 3,
+     "why": "The Maggid receives the brothers and then sends them away.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ומיד אמר הרב המגיד בזה\"ל הרב דק\"ק ק\"ק נ\"ש ילך בראש"
+     ],
+     "confidence": 2,
+     "why": "The Maggid knows their dispute and their unasked question without being told.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "סיפר להם הרב מעשה משר א׳",
+      "כי בוודאי לא סיפר לבטלה"
+     ],
+     "confidence": 3,
+     "why": "The tsaddik tells a story as his way of teaching.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_parable",
+     "scope": "span",
+     "quotes": [
+      "וראו בעינא פקיחא שהוא משל ומליצה"
+     ],
+     "confidence": 2,
+     "why": "The Maggid's tale turns out to be a parable explaining the Zohar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "מאמר א׳ מהזהר אשר לא יוכלו לעמוד על הבנתו"
+     ],
+     "confidence": 2,
+     "why": "A difficult Zohar passage is the hidden subject.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומתוכו הבינו מאמר הזהר על בוריו"
+     ],
+     "confidence": 3,
+     "why": "Only afterwards do they grasp the hidden meaning of the tale.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The disciples submit their decision to their master.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "התחילו האחים מדיינים זה עם זה מי ילך בראש"
+     ],
+     "confidence": 2,
+     "why": "The two Hasidic brothers interact and defer to each other.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "appointment to a communal rabbinate",
+    "seniority and precedence between brothers",
+    "the tsaddik answering an unasked question"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0047"
+}

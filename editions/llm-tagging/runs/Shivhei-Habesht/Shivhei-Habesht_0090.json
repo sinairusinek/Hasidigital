@@ -1,0 +1,98 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short memorate: at the Besht's funeral R. Nahman of Horodenka is puzzled that he sees nothing, and on returning from the cemetery he sees great wonders.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו בעת הלווית הבע״שט",
+   "end_quote": "שבוודאי צריך להיות כך",
+   "hasidic": true,
+   "summary_en": "At the Besht's funeral R. Nahman of Horodenka wonders why he sees nothing, then sees great wonders on returning from the cemetery and tells R. Zeev Kutses it surely had to be so.",
+   "tags": [
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "בעת הלווית הבע״שט"
+     ],
+     "confidence": 3,
+     "why": "the Besht's funeral is the setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the story centres on events at the Besht's burial",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וכשבא מן בית עלמין ראה נוראות גדולים"
+     ],
+     "confidence": 2,
+     "why": "he sees wondrous things others presumably do not",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "ראה נוראות גדולים"
+     ],
+     "confidence": 2,
+     "why": "a waking supernatural sight",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pilgrimage_to_the_graves_of_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "וכשבא מן בית עלמין"
+     ],
+     "confidence": 1,
+     "why": "the Besht's burial at the cemetery as a site of wonders",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ואמר לר׳ זאב קוציס קוצעת"
+     ],
+     "confidence": 2,
+     "why": "an exchange between two of the Besht's associates",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "שבוודאי צריך להיות כך"
+     ],
+     "confidence": 1,
+     "why": "he afterwards understands why he saw nothing at first",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "funeral / burial of a tzaddik as a scene",
+    "chain of oral transmission (שמעתי מהרב דקהלתינו)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0090"
+}

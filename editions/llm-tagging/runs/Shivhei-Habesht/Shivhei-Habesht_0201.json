@@ -1,0 +1,101 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short memorate: R. David Purkes dreams he sees the Besht with four men, and after the Besht's death the Maggid identifies the unknown one as the Ari. An appended anecdote has the Besht calling R. Haim Tsanzer a spark of R. Yohanan ben Zakkai, which the Maggid confirms.",
+  "boundary_note": "The appended Tsanzer anecdote could be counted as a second, minimal story."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א חלם הרב מו' דוד פורקעס",
+   "end_quote": "כי הי׳ לו צורת ריב\"ז ממש",
+   "hasidic": true,
+   "summary_en": "R. David Purkes dreams he sees the Besht with four men, one of them Elijah; after the Besht's death the Maggid identifies the unknown fourth man from his description as the Ari, and he also confirms that R. Haim Tsanzer, whom the Besht called a spark of R. Yohanan ben Zakkai, had his face.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "פ\"א חלם הרב מו' דוד פורקעס איך שבא להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "The plot is framed by a dream.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:elijah_the_prophet",
+     "scope": "span",
+     "quotes": [
+      "והג' הי' אליהו ז\"ל"
+     ],
+     "confidence": 3,
+     "why": "Elijah appears in the dream.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אמר המגיד כי זהו מ' יצחק לוריא ז\"ל"
+     ],
+     "confidence": 3,
+     "why": "The unknown figure is identified afterward as the Ari.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "שהוא נצוץ ריב\"ז",
+      "כי הי׳ לו צורת ריב\"ז ממש"
+     ],
+     "confidence": 3,
+     "why": "R. Haim Tsanzer is said to be a spark of R. Yohanan ben Zakkai.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ״א אחר הסתלקותו הי' אצל הרב המגיד"
+     ],
+     "confidence": 2,
+     "why": "After the Besht's death the disciple goes to the Maggid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ושאל ממנו האיך תוארו וצורתו תנועותיו"
+     ],
+     "confidence": 1,
+     "why": "The Maggid recognizes the Ari from a description of a dream figure.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "וראה עומדים אצלו ד' אנשים"
+     ],
+     "confidence": 1,
+     "why": "Departed holy figures are seen standing with the Besht.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "The Ari appearing as a figure in a dream or vision",
+    "Physiognomic resemblance as a sign of soul identity"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0201"
+}

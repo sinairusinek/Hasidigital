@@ -1,0 +1,214 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht, while still a tavern-keeper in a village, defeating a witch and her demon during a rain prayer.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי וגם מהרב דקהלתינו",
+   "end_quote": "ושאלו לו וסיפר להם המעשה הנ\"ל",
+   "hasidic": true,
+   "summary_en": "The young Besht, still a tavern-keeper, prays for rain and undoes a village witch's sorcery; ignoring his mother's warning, he turns the witch's demon back on her and imprisons it in a forest, and years later he laughs at the sight of it and tells his companions the tale.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:witch",
+     "scope": "span",
+     "quotes": [
+      "והי׳ שם מכשפ' אחת שהי' לה שד אחד"
+     ],
+     "confidence": 3,
+     "why": "A village witch is the antagonist.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "שלחה עליו השד שלה",
+      "תפס אותו בבית הכלא ביער"
+     ],
+     "confidence": 3,
+     "why": "The witch's demon is sent against the Besht and then imprisoned by him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "ועשת' כשפים שלא ירד גשם",
+      "קילקל כשפיה"
+     ],
+     "confidence": 3,
+     "why": "The witch uses sorcery to prevent rain.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "כשהי׳ יושב הבעש״ט עדיין בשיינק בכפר"
+     ],
+     "confidence": 3,
+     "why": "The Besht is keeping a tavern (שיינק) at the time.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ואמרה לו אמו בני עזוב מן הגוי' הלז"
+     ],
+     "confidence": 3,
+     "why": "The Besht's mother appears and warns him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "באה המכשפה לאמו ואמרה לה"
+     ],
+     "confidence": 3,
+     "why": "The witch is an active antagonist with her own agency.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "סברה אמו שהיריב עמה על עסק חוב"
+     ],
+     "confidence": 3,
+     "why": "The Besht's mother acts in a peripheral role.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפלל על הגשמים",
+      "והבעש״ט בתפילתו קילקל כשפיה"
+     ],
+     "confidence": 3,
+     "why": "The Besht's prayer for rain drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "אמור לבנך שיעזוב ויניח ממני כי אני אעשה לו כישוף"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik is in conflict with a witch and her demon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "בני עזוב מן הגוי' הלז כי היא מכשפה"
+     ],
+     "confidence": 3,
+     "why": "The witch is a gentile woman.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "לא הי' יכול לכנוס לד׳ אמותיו"
+     ],
+     "confidence": 2,
+     "why": "The Besht is shielded from the demon, which he then subdues.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "תיכף תלך ותזיק את הגוי'"
+     ],
+     "confidence": 2,
+     "why": "The witch is harmed by her own demon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ואח״כ תפס אותו בבית הכלא ביער"
+     ],
+     "confidence": 2,
+     "why": "The Besht supernaturally imprisons the demon forever.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והציץ בו שהוא יושב בתפיסה ושחק מאוד"
+     ],
+     "confidence": 2,
+     "why": "He sees the imprisoned demon, which his companions cannot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ושאלו לו וסיפר להם המעשה הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "The Besht narrates the tale to his companions.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "נסע עם אנשים דרך יער"
+     ],
+     "confidence": 1,
+     "why": "The frame scene happens while he travels through a forest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "ושחק מאוד"
+     ],
+     "confidence": 1,
+     "why": "The Besht laughs at the imprisoned demon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ושאלו לו וסיפר להם המעשה הנ\"ל"
+     ],
+     "confidence": 1,
+     "why": "His companions learn later what lay behind his laughter.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "praying for rain / drought",
+    "tzaddik's early life before he became known (התגלות period)",
+    "turning sorcery back on the sorcerer"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 21,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0062"
+}

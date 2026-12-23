@@ -1,0 +1,172 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht notices a humble stocking-maker going to the synagogue, questions him, and declares him a foundation of the synagogue.",
+  "boundary_note": "Text contains page-number/running-header noise ('52 אני שבחי הבעש״ט 53 54') mid-story."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "גם שמעתי מר' מאיר הנ\"ל שהי' באותו העיר",
+   "end_quote": "הנהנה מיגיע כפו בכשרות בכשרית",
+   "hasidic": true,
+   "summary_en": "While smoking his pipe before prayer, the Besht sees a felt-stocking maker walking to the synagogue and trembles. He buys stockings from him and asks about his honest trade, his secluded life and his prayer, then declares him a foundation of the synagogue until the Redeemer comes.",
+   "tags": [
+    {
+     "tag": "practice:smoking",
+     "scope": "span",
+     "quotes": [
+      "בעת שעשן הלולקע קודם התפילה"
+     ],
+     "confidence": 3,
+     "why": "Besht smoking his pipe before prayer when he perceives the artisan",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "ונזדעזע מאוד"
+     ],
+     "confidence": 3,
+     "why": "Besht trembles upon seeing the man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והסתכל בחלון את האומן הולך לבה״כ ונזדעזע מאוד",
+      "כי הוא יסוד בהכ\"נ עד ביאת הגואל"
+     ],
+     "confidence": 2,
+     "why": "Besht discerns the hidden spiritual stature of a simple artisan",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "ואיני הולך מפתח ביתי כ״א לבה״כ",
+      "כי הוא יסוד בהכ\"נ עד ביאת הגואל"
+     ],
+     "confidence": 2,
+     "why": "An unassuming artisan is revealed as a pillar of the synagogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The arc is the Besht's disclosure of a simple man's hidden worth",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ידעתי שהוא שגעון ובוודאי לא ירצה לילך"
+     ],
+     "confidence": 2,
+     "why": "The host thinks the man a madman; the Besht shows his true worth",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "אם יש מנין אני מתפלל בצבור",
+      "הי׳ מתפלל ביחידות"
+     ],
+     "confidence": 3,
+     "why": "The artisan's constant synagogue prayer is central",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:recitation_of_psalms",
+     "scope": "span",
+     "quotes": [
+      "ותהילים איך אתה אומר",
+      "מה שאני יכול לומר בע״פ אני אומר"
+     ],
+     "confidence": 2,
+     "why": "His Psalm recitation is discussed as part of his devotion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "שהלך וטלית ותפילין בידו"
+     ],
+     "confidence": 1,
+     "why": "He is seen carrying tallit and tefillin to the synagogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א ראה הבעש״ט בעיר הזאת",
+      "ואמר הבעש״ט לבה״ב צא וראה"
+     ],
+     "confidence": 2,
+     "why": "The Besht is staying with a householder in another town",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Honesty, diligence and piety of a simple artisan",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "אני איני יוצא מפתח ביתי"
+     ],
+     "confidence": 1,
+     "why": "He lives a modest, retiring life",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:virtues",
+     "scope": "span",
+     "quotes": [
+      "ומזה נראה הנהנה מיגיע כפו"
+     ],
+     "confidence": 2,
+     "why": "The closing 'from this we see' frames the tale as a lesson in honest labor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "ונזדעזע מאוד"
+     ],
+     "confidence": 1,
+     "why": "The Besht shows religious awe at the man's piety",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "honest manual labor / living from one's own toil",
+    "simple artisan's piety (craftsman as spiritual pillar)",
+    "fair pricing / honesty in trade"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0052"
+}

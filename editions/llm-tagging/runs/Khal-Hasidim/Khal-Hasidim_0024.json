@@ -1,0 +1,257 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht saves an arendator's newborn from a sorcerer-lord who killed his previous sons, then defeats the sorcerer in a magical contest.",
+  "boundary_note": "opens mid-journey ('ויסע משם'), so it may continue a travel frame from the previous division; the narrative itself is complete"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויסע משם בדרך ג' ימים רצופים",
+   "end_quote": "לעשות רעה עם שום אדם",
+   "hasidic": true,
+   "summary_en": "On the road, the Besht lodges with a Jewish arendator whose four infant sons each died at midnight of the eve of their circumcision. He has the sorcerer-lord, who comes in the form of a rat, caught in a sack and beaten, so the fifth son lives. He then defeats the lord and his fellow sorcerers in a contest of magic circles, and two ravens blind the lord.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ויסע משם בדרך ג' ימים רצופים",
+      "באו לבית מלון א׳ לאיש עברי מחזיק את האראנדע"
+     ],
+     "confidence": 3,
+     "why": "the story happens during the Besht's journey, at an inn",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "לבית מלון א׳ לאיש עברי מחזיק את האראנדע"
+     ],
+     "confidence": 3,
+     "why": "the host is an innkeeper and arendator",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "הלילה היא אצלו וואך נאחט",
+      "ויכבדו את הבעש״ט בכיבוד סנדק"
+     ],
+     "confidence": 3,
+     "why": "the eve of the circumcision is the setting; the Besht serves as sandak",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "מבטיחך כי יחיה הנער בלי שום אסון",
+      "והוא הציל את בני ממות"
+     ],
+     "confidence": 3,
+     "why": "the infant is saved from a death expected that night",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the central plot is protection from a sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "חולדה גדולה נפלה בתוך השק",
+      "ויכו על השק בכל כחם"
+     ],
+     "confidence": 3,
+     "why": "the Besht shields the child from sorcery",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_nefesh",
+     "scope": "span",
+     "quotes": [
+      "רק תתן פדיון תיכף כך וכך"
+     ],
+     "confidence": 3,
+     "why": "a pidyon is demanded to avert the child's death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:magician",
+     "scope": "span",
+     "quotes": [
+      "כי האדון הנ\"ל היה מכשף גדול",
+      "והאדון הנ\"ל עם כל המכשפים"
+     ],
+     "confidence": 3,
+     "why": "the gentile lord is a sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "שנעמוד במלחמת הכישוף יחד",
+      "וישלח האדון על הבעש״ט נחשים שרפים"
+     ],
+     "confidence": 3,
+     "why": "sorcery attacks and a sorcery contest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "ונראה מי יהיה גדול בחכמה הזאת"
+     ],
+     "confidence": 3,
+     "why": "a contest of power between the tzaddik and his rival",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ידעתי כי אתה היית בעוכרי"
+     ],
+     "confidence": 3,
+     "why": "the tzaddik is in conflict with a hostile sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "סיפר לו האדון מהכפר איש רע הוא"
+     ],
+     "confidence": 3,
+     "why": "the antagonist is a gentile nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "כל אחד נקר עין אחת מהאדון",
+      "וגם כח הכישוף נטל ממנו"
+     ],
+     "confidence": 3,
+     "why": "the sorcerer is blinded and loses his power",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ויעפו שני עורבים וכל אחד נקר עין"
+     ],
+     "confidence": 3,
+     "why": "miraculous ravens blind the sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וירא מאוד כי לא יקראנו אסון",
+      "והוא ירא ממנו"
+     ],
+     "confidence": 3,
+     "why": "the father fears both the child's death and the lord",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ויהרהרו כולם בתשובה ויקראו אל ה׳"
+     ],
+     "confidence": 2,
+     "why": "the disciples' thoughts of repentance serve as spiritual defense",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "כי האדון הנ\"ל היה מכשף גדול והוא הרג את כל בני המוכסן"
+     ],
+     "confidence": 2,
+     "why": "the lord turns out to be the killer, in the form of the rat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי אנכי בעש״ט מבטיחך כי יחיה הנער"
+     ],
+     "confidence": 2,
+     "why": "the Besht knows the hidden cause of the deaths",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ויזהיר להם הבעש״ט כי יסתכלו בפניו"
+     ],
+     "confidence": 2,
+     "why": "the disciples act under the Besht's instructions in the contest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "בהגיע חצות ליל הוואך נאכט גווע התינוק"
+     ],
+     "confidence": 1,
+     "why": "the earlier sons' deaths are recounted, not depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ולהתלמידים ציוה הבעש״ט כי ישבו ללמוד"
+     ],
+     "confidence": 1,
+     "why": "the disciples study through the night vigil",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "התינוק הנולד לו מאשתו"
+     ],
+     "confidence": 3,
+     "why": "the wife is mentioned only",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sorcerer shapeshifting into an animal (rat)",
+    "magic protective circles",
+    "infant-killing sorcery (lilith-like motif)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 29,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0024"
+}

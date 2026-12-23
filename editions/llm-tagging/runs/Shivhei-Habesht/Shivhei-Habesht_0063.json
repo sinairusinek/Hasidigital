@@ -1,0 +1,171 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a heavenly voice gives the Besht a choice of afflictions, he chooses fever, prays fervently in Shargorod, and is healed by drinking wine.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר׳ יואל שהי׳ מ״מ בק\"ק נעמרוב",
+   "end_quote": "עוד כוס א׳ יין כי הוא טוב מאוד",
+   "hasidic": true,
+   "summary_en": "While travelling, the Besht hears a heavenly proclamation offering him a choice of punishments: robbery by Haidamaks or fever. To spare his money he chooses fever, falls very ill, still leads the Sabbath-eve prayer in Shargorod with fiery fervor, is cured by a cup of good wine, and jokes that he would gladly have the fever another hour for another cup.",
+   "tags": [
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שמע כרוז א' משני דברים אילו אני מטיל עליך"
+     ],
+     "confidence": 3,
+     "why": "heavenly proclamation addresses him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט מן הדרך"
+     ],
+     "confidence": 3,
+     "why": "the event happens on his journey and stay in Shargorod",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "שיפלו עליך היידאמאקין ויגזלו ממך את ממונך"
+     ],
+     "confidence": 1,
+     "why": "the Haidamak raids are a historical background",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "א' משני דברים אילו אני מטיל עליך"
+     ],
+     "confidence": 2,
+     "why": "an imposed affliction from Heaven",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ובא עש\"ק לק\"ק שאריגראד"
+     ],
+     "confidence": 2,
+     "why": "set on Sabbath eve",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "הלך לבה\"מד ח והתפלל לפני התיבה"
+     ],
+     "confidence": 3,
+     "why": "the prayer scene takes place in the beit midrash",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפלל לפני התיבה"
+     ],
+     "confidence": 3,
+     "why": "he leads the prayer as cantor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "והתפלה הי׳ להבת אש"
+     ],
+     "confidence": 3,
+     "why": "his prayer is a fiery flame",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:light_or_fire_as_a_sign_of_righteousness",
+     "scope": "span",
+     "quotes": [
+      "והתפלה הי׳ להבת אש"
+     ],
+     "confidence": 2,
+     "why": "fire as a sign of his holiness during prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וציוה שיביאו לו יין טוב מאוד ושתה כוס אחד"
+     ],
+     "confidence": 3,
+     "why": "wine drinking brings about the cure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "והבריא ונתרפא מיד"
+     ],
+     "confidence": 3,
+     "why": "he is cured of the fever",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ושתה כוס אחד והבריא ונתרפא מיד"
+     ],
+     "confidence": 2,
+     "why": "instant cure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "ואמר מילתא דבדיחות׳ טוב להיות הקדחת עוד שעה"
+     ],
+     "confidence": 3,
+     "why": "explicit jest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר׳ יואל שהי׳ מ״מ בק\"ק נעמרוב"
+     ],
+     "confidence": 1,
+     "why": "the tale is framed as transmitted by a named informant",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "choice between afflictions (heavenly decree with options)",
+    "illness of the tzaddik",
+    "concern for money / wealth"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0063"
+}

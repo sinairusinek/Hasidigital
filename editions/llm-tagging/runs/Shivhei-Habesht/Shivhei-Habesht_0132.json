@@ -1,0 +1,150 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht, summoned by a childless rich man in Ludmir, perceives the bed's sinful history and promises children who will be born deformed.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי ג״כ מהרב דקהלתינו עשיר א׳",
+   "end_quote": "והיו לו שלשה בנים בעלי חטוטרות",
+   "hasidic": true,
+   "summary_en": "A childless rich man in Ludmir sends for the Besht. The Besht jumps up from a bed, sensing that adultery was committed on it and that it was looted from a dead informer, then promises the man sons if he accepts that they will be blemished, and three hunchbacked sons are born.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ואמר על אותו מטה עברו על עון א״א",
+      "ואמר כי אין המטה זו משלו"
+     ],
+     "confidence": 3,
+     "why": "The Besht perceives the bed's hidden history",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "על אותו מטה עברו על עון א״א"
+     ],
+     "confidence": 3,
+     "why": "Adultery committed on the bed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "אם יסכים לבנים שיהיו בעלי מומין יהי' לו בנים"
+     ],
+     "confidence": 3,
+     "why": "Childlessness ended through the Besht's word",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "והיו לו שלשה בנים בעלי חטוטרות"
+     ],
+     "confidence": 3,
+     "why": "The prediction of blemished sons comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story's arc is a prediction fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "והיו לו שלשה בנים בעלי חטוטרות"
+     ],
+     "confidence": 2,
+     "why": "Births of the sons, briefly told",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שלח אחר הבעש״ט וכשבא ערכו לו",
+      "ושבת שם הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The Besht travels to Ludmir and spends Shabbat there",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ושבת שם הבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "Shabbat is the stay's setting, mentioned only in passing",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וכשמת ביזו את כל אשר לו"
+     ],
+     "confidence": 1,
+     "why": "The informer's death is part of the bed's backstory",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "לבנים שיהיו בעלי מומין"
+     ],
+     "confidence": 1,
+     "why": "The blemished sons are implicitly the price of the tainted bed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי ג״כ מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "Framed as told by the local rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The tsaddik is summoned to intercede for children",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "informer (moser) as a sinful figure",
+    "ritual impurity or taint of objects (a sinful bed)",
+    "a conditional blessing with a physical price (blemished children)",
+    "looting a dead man's property"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0132"
+}

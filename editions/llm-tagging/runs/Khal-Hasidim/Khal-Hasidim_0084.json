@@ -1,0 +1,182 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about a shopkeeper who travels with the Besht, who repels bandits by studying the Zohar.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "רצה החנוני לנסוע לק\"ק שדה לבן",
+   "end_quote": "אין עולה על זכרוני ממי שמעתי",
+   "hasidic": true,
+   "summary_en": "A shopkeeper, on his wife's advice, travels with the Besht through a bandit-infested forest. The Besht sits between the wagons gazing into the Zohar, the bandits are seized by trembling and flee twice, and the Besht tells the grateful merchant that he still does not truly know him.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Central arc: the Besht protects the traveller from bandits.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "והבעש\"ט ישב באמצע ופתח ספר הזוהר והסתכל בו"
+     ],
+     "confidence": 3,
+     "why": "The Besht shields the party through holy study.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וכשקרבו עליהם רעדה אחזתם וברחו הפוחזים"
+     ],
+     "confidence": 3,
+     "why": "The bandits are miraculously repelled.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "רעדה אחזתם וברחו הפוחזים",
+      "וכשקרבו אחזתם עוד רעדה"
+     ],
+     "confidence": 2,
+     "why": "The bandits tremble as a supernatural response.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וירא כי אמרו שיש פוחזי׳ באותו הדרך",
+      "והאיש הזה נתפחד מאוד"
+     ],
+     "confidence": 3,
+     "why": "The merchant fears the bandits.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע עם הבעש״ט בצוותא חדא"
+     ],
+     "confidence": 3,
+     "why": "The story turns on the Besht's journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ופתח ספר הזוהר והסתכל בו"
+     ],
+     "confidence": 2,
+     "why": "The Besht is studying the Zohar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "ופתח ספר הזוהר והסתכל בו"
+     ],
+     "confidence": 1,
+     "why": "Use of the Zohar, a kabbalistic text.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ויצאו הפוחזים מיער"
+     ],
+     "confidence": 1,
+     "why": "The bandits are probably non-Jews.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "אמרו הפוחזים נלכה עוד הפעם עליהם"
+     ],
+     "confidence": 2,
+     "why": "The bandits' threatened attack.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "ואמרה לו אשתו שמעתי שהבעש״ט נוסע בכאן"
+     ],
+     "confidence": 3,
+     "why": "The wife's advice sets the plot in motion.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "אתה סבור שאתה מכירני עדיין אין אתה מכיר אותי"
+     ],
+     "confidence": 1,
+     "why": "The Besht deflects praise, though the remark may hint at his greater stature.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "נפל על צוואר הבעש״ט ונשק אותו"
+     ],
+     "confidence": 2,
+     "why": "The merchant's reverence for the tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "עתה ידעת מעלתו של רומע\"ל"
+     ],
+     "confidence": 2,
+     "why": "The merchant belatedly recognizes the Besht's greatness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "תן לעבדו איזה מתנה שיודיע לך"
+     ],
+     "confidence": 1,
+     "why": "Borderline: a gift to the servant, not really alms.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "bandits/robbers on the road",
+    "protective power of studying the Zohar",
+    "the tzaddik's unknowable greatness",
+    "narrator's note on an uncertain oral source"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0084"
+}

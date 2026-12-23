@@ -1,0 +1,231 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative in two linked episodes. R. Elimelekh reveals R. Mordecai Banet's hidden fast. Later Banet recalls that incident and vindicates the hasidim when they are denounced to the king.",
+  "boundary_note": "The two episodes could be read as separate stories, but the second explicitly refers back to the first."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ובימים האלה כאשר היה הרה\"ק בניקלשפורג",
+   "end_quote": "ותודות להשם כי לא טעיתי",
+   "hasidic": true,
+   "summary_en": "While visiting R. Shmelke in Nikolsburg, R. Elimelekh tells the young scholar Mordecai Banet to repent, because he had fasted all week at the cost of Torah study. Years later, when informers denounce the tzaddikim to the king, Banet, reminded of this by the Ropshitzer's messenger, testifies that the hasidim are upright.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אנכי יודע את אשר נעלם אתך כי התענת כל השבוע",
+      "כי יודע מצפוני לבבו אשר לא ידע מזה"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik knows Banet's secret fast.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "כי התענת כל השבוע הזו",
+      "ללמוד תורה ולא להתענות ולבטל מד״ת"
+     ],
+     "confidence": 3,
+     "why": "Banet's week-long fast is the issue.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:asceticism",
+     "scope": "span",
+     "quotes": [
+      "והיה לך ביטול תור' מסיגוף התענית"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik criticizes the self-mortification.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ושמע אחד לומד תורה בהתלהבות בדחילו ורחימו",
+      "מעוצם התמדתו ועיונו בגמרא אשר למד"
+     ],
+     "confidence": 3,
+     "why": "Banet is shown absorbed in Talmud study.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "לומד תורה בהתלהבות בדחילו ורחימו"
+     ],
+     "confidence": 2,
+     "why": "He studies with fervor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "אחי אחי עשה תשובה ושוב ושב לבוראך"
+     ],
+     "confidence": 2,
+     "why": "He is called to repent.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ובעל תורה כמוך מחויב מחיוב ללמוד תורה ולא להתענות"
+     ],
+     "confidence": 2,
+     "why": "Duty of a scholar to study rather than fast.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ויהי ביום שבת קודש עבר בחוץ"
+     ],
+     "confidence": 2,
+     "why": "The first encounter happens on Shabbat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ויירא מאוד כאשר ירא איש את האלקים",
+      "ויחרדו מאוד צדיקי הדור"
+     ],
+     "confidence": 3,
+     "why": "Banet fears the tzaddik; the tzaddikim fear the decree.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "ויירא מאוד כאשר ירא איש את האלקים כמאמרם ז\"ל מורא רבך"
+     ],
+     "confidence": 3,
+     "why": "Banet feels reverence for the tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויהי כראות הרב הגאון כי איש אלקים הוא"
+     ],
+     "confidence": 2,
+     "why": "Banet realizes Elimelekh's holiness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Banet, a non-Hasidic gaon, interacts with tzaddikim and judges the hasidim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "הלשינו פושעי ישראל את צדיקי הדור לפני המלכות",
+      "וישלח המלך את המשפט לפני הרב הגאון"
+     ],
+     "confidence": 3,
+     "why": "The denunciation reaches the king, who asks Banet to rule.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "באמרם כי המה אנשים תועים ומתעים את העם"
+     ],
+     "confidence": 3,
+     "why": "Informers act against the tzaddikim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ולכן יחמול עליהם לבלי להחרידם מחמת המלך"
+     ],
+     "confidence": 2,
+     "why": "The Ropshitzer intercedes to protect the tzaddikim from expulsion.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The second episode centers on averting the king's decree.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "כי ידע כי רבו הקדוש מו' שמעלקא אוהב אותו מאוד"
+     ],
+     "confidence": 2,
+     "why": "R. Shmelke is Banet's teacher, and the tzaddikim are disciples of the Maggid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בא הרב הקדוש מו\"ה אלימלך ז\"ל לשחר פני ריעו"
+     ],
+     "confidence": 2,
+     "why": "R. Elimelekh visits Nikolsburg, where the encounter happens.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "הלשינו פושעי ישראל את צדיקי הדור לפני המלכות הקיר\"ה"
+     ],
+     "confidence": 2,
+     "why": "The denunciation of the hasidim to the Austrian authorities.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "בגודל דביקותם ועבודתם יוכלו לחיות בעולם הגשמי"
+     ],
+     "confidence": 1,
+     "why": "Banet praises the tzaddikim's cleaving to God.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "informers (malshinim) denouncing hasidim",
+    "a non-Hasidic rabbinic authority testifying for the hasidim"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 23,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0199"
+}

@@ -1,0 +1,139 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Rabbi of Polonne, prompted by repeated appearances of the Besht, has a drunken, light-minded shochet caught, tried before a rabbinical court and dismissed.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה שהי' בארץ אחד שוחט שהי'",
+   "end_quote": "והעיד הקצב בדבר והעבירו אותו:",
+   "hasidic": true,
+   "summary_en": "The Rabbi of Polonne tells the narrator that the Besht has appeared to him several times about an unfit, drunken shochet; out of caution about a man's livelihood he waits until the narrator catches him, then convenes a court that takes the butcher's testimony and dismisses the shochet.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "אחד שוחט שהי' קל מאוד ושכור"
+     ],
+     "confidence": 3,
+     "why": "The shochet is the subject of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:ritual_slaughtering",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story turns on dismissing an unfit shochet.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "צוה הרב להושיב ב\"ד ויגבה עדות מן הקצב"
+     ],
+     "confidence": 3,
+     "why": "A court is convened and takes testimony.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ואם יהי' כן ע״פ ד״ת תעבירו אותו"
+     ],
+     "confidence": 3,
+     "why": "The removal is made according to Torah law, on the basis of testimony.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "והעיד הקצב בדבר והעבירו אותו"
+     ],
+     "confidence": 2,
+     "why": "The shochet loses his post for his misconduct.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "ראיתי הבעש״ט וחזר לפני כמה פעמים"
+     ],
+     "confidence": 2,
+     "why": "The Besht appears to the rabbi repeatedly, apparently in a dream or vision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ראיתי הבעש״ט וחזר לפני כמה פעמים"
+     ],
+     "confidence": 2,
+     "why": "The Besht's soul communicates with the rabbi about the shochet.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "הרב ז\"ל הי׳ נזהר מאוד לקפח פרנסת אדם"
+     ],
+     "confidence": 2,
+     "why": "The rabbi takes great care not to deprive a man of his livelihood.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "שוחט שהי' קל מאוד ושכור"
+     ],
+     "confidence": 1,
+     "why": "The shochet's drunkenness is the reason he is unfit.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "נדון הקצבים הנכרי'"
+     ],
+     "confidence": 1,
+     "why": "The case of the non-Jewish butchers is mentioned alongside the shochet's.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "קרא אותי הרב דק\"ק פולונאי בשחרית"
+     ],
+     "confidence": 1,
+     "why": "The rabbi entrusts the narrator, his disciple, with watching the shochet.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "communal supervision of kashrut and dismissal of a communal functionary",
+    "posthumous appearance of the Besht",
+    "protecting a person's livelihood (hasagat/kipuach parnasah)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0039"
+}

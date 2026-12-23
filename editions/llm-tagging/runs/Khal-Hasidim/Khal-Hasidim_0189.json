@@ -1,0 +1,204 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative of R. Shneur Zalman of Liadi during the 1812 French invasion: his prayer contest with R. Shlomo of Karlin over the Rosh Hashanah shofar, his flight with the Russian army, and his prediction that the cold would destroy the French.",
+  "boundary_note": "The opening ('עתה נספר סדר ההשתלשלות עד פטירת רבינו') announces a sequence leading to the rebbe's death, so the story probably continues into the next division."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עתה נספר סדר ההשתלשלות עד פטירת רבינו",
+   "end_quote": "וע״כ נפלו בדרך בברחם כזבובים",
+   "hasidic": true,
+   "summary_en": "During the 1812 war the Alter Rebbe prays for a Russian victory while R. Shlomo of Karlin prays for the French; they agree that whoever blows the shofar first on Rosh Hashanah will prevail, and the rebbe wins. The rebbe then flees from Liadi with the Russian army, advises its commander, and foretells that the cold will destroy the French, which comes true.",
+   "tags": [
+    {
+     "tag": "times:historical_event",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Napoleon's 1812 invasion of Russia frames the whole story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "שמי שיקדים עצמו לתקוע בשופר בר״ה",
+      "הוא יהיה המנצח והשני יהיה המנוצח"
+     ],
+     "confidence": 3,
+     "why": "Two tzaddikim compete over who will blow the shofar first.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_conflict_between_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "והרה״ק ר׳ שלמה מקארלין התחזק בתפל' שתגבר יד הצרפתים",
+      "וכאשר הציקו זה לזה נתראו פנים"
+     ],
+     "confidence": 3,
+     "why": "The two rebbes oppose each other through their prayers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "התפלל רבינו בשלום המלכות",
+      "נזדרז הרב ר' שלמה הנ\"ל בזריזות עצומה בתפלת שחרית"
+     ],
+     "confidence": 3,
+     "why": "Prayer is the weapon of the contest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "וכן הי׳ כשבא ר״ה נזדרז הרב"
+     ],
+     "confidence": 3,
+     "why": "The key scene takes place on Rosh Hashanah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ברח הרח הרב חרב ביום השבת עם כל בני ביתו",
+      "והוא ברח הלאה ביום השבת"
+     ],
+     "confidence": 2,
+     "why": "The flight happens on Shabbat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "הרגיש תיכף כי הרב כבר תקע"
+     ],
+     "confidence": 3,
+     "why": "R. Shlomo senses from afar that the rebbe has already blown the shofar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אמר הרב כי הקור ילחצום ויכתת׳ עד כלותם",
+      "ועל הדרך לחץ אותם הקור הנורא"
+     ],
+     "confidence": 3,
+     "why": "The rebbe's prediction about the cold comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The arc ends with the fulfilled prediction of the French defeat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "ושר המנהיג את החיל (קאמידאנט) הכיר את הרב",
+      "וקיסר הצרפתים הרגיש כי הרב מנגד לו"
+     ],
+     "confidence": 3,
+     "why": "The rebbe deals with a Russian commander and is hunted by the French emperor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו הרב עצה שימהר לברוח מכאן עם חילו"
+     ],
+     "confidence": 2,
+     "why": "The rebbe advises a non-Jewish commander.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והרב ברח עם חיל הרוסים לא התרחק מכל החיל"
+     ],
+     "confidence": 2,
+     "why": "The rebbe's flight across Russia drives the narrative.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "השר ההוא נתן להרב חיל גדול לשמרו בדרך"
+     ],
+     "confidence": 1,
+     "why": "The army guards the rebbe (protection of, not by, the tzaddik).",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "עם כל בני ביתו עד קראשנע",
+      "ששלח בן הרב הקדוש מוה׳ דוב בער"
+     ],
+     "confidence": 2,
+     "why": "His household flees with him and his son's letter is cited.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "הרגו במלחמה ההוא אח ר' שלמה הקאזקין"
+     ],
+     "confidence": 3,
+     "why": "R. Shlomo is killed by a Cossack.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ונתבהל מאוד"
+     ],
+     "confidence": 2,
+     "why": "R. Shlomo is terrified when he realizes he has lost.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ואמר חבל על דאבדין"
+     ],
+     "confidence": 1,
+     "why": "R. Shlomo realizes that he has lost the contest.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heresy (אפיקורסות) as the stake of a political outcome",
+    "the shofar as the decisive ritual act",
+    "citing a written letter as a source (המכתב)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 22,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0189"
+}

@@ -1,0 +1,71 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote, heard from R. Elimelekh, in which the tzaddik senses that a goldsmith's ring was bought with usury money and the goldsmith confirms it.",
+  "boundary_note": "Opens with 'וכזה המעשה', linking it to a similar tale in the preceding text; the protagonist is unnamed here, probably the Besht."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "וכזה המעשה שמעתי מר׳ אלימלך",
+   "end_quote": "רבית וחקר הצורף שכן הי'",
+   "hasidic": true,
+   "summary_en": "Visiting his neighbour the goldsmith, the tzaddik picks up a ring, throws it away at once and says it was bought with usury money, which the goldsmith's inquiry confirms.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ותיכף זרקה ואמר שטבעת זו נלקחה מממון"
+     ],
+     "confidence": 3,
+     "why": "He senses the ring's tainted origin supernaturally.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "נלקחה מממון מממין רבית"
+     ],
+     "confidence": 2,
+     "why": "The prohibition on usury is what taints the object.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וחקר הצורף שכן הי'"
+     ],
+     "confidence": 2,
+     "why": "The goldsmith's inquiry afterwards confirms the hidden truth.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "וכזה המעשה שמעתי מר׳ אלימלך"
+     ],
+     "confidence": 1,
+     "why": "Framed as a tale told by R. Elimelekh.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "usury (ribbit)",
+    "sensing the impurity of objects or money",
+    "craftsman / goldsmith character"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 4,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0109"
+}

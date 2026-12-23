@@ -1,0 +1,122 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about a rebbe lodging with a hasid, asking for a horse and then a debt note, revealing that the horse was the reincarnated debtor.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בנסיעת הרב התאכסן בכפר אצל א׳ מאנשיו",
+   "end_quote": "ונפסק חיות הסוס ולכן מת לגמרי",
+   "hasidic": true,
+   "summary_en": "On a journey the rebbe lodges with a village hasid, asks in vain for his strongest small horse, then gets him to give up an old debt note of a dead debtor, tears it up and forgives the debt, upon which the horse dies; the rebbe explains that the debtor had been reincarnated as the horse to work off the debt.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בנסיעת הרב התאכסן בכפר אצל א׳ מאנשיו"
+     ],
+     "confidence": 3,
+     "why": "The story happens while the rebbe lodges on a journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "נפסק דינו שיעשה לך נח\"ר ויעבוד לך עבור המעות ונתגלגל בסוס"
+     ],
+     "confidence": 3,
+     "why": "The debtor was reincarnated as the horse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והוטב בעיניו סוס קטן וביקש הרב",
+      "וכאשר ראה שט\"ח א׳ ביקש הרב"
+     ],
+     "confidence": 3,
+     "why": "The rebbe knows the horse's hidden identity.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "וקרע אותו לשני׳ קרעים ומחלו במחילה גמורה להמת",
+      "וכאשר נמחל שעבודו חזר למקומו"
+     ],
+     "confidence": 3,
+     "why": "Forgiving the debt redeems the transmigrated soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "והנה הסוס מוטל מת"
+     ],
+     "confidence": 3,
+     "why": "The horse dies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והבין כי לא דבר רק הוא"
+     ],
+     "confidence": 3,
+     "why": "The host realizes the hidden meaning of the requests.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The tsaddik acts on behalf of a dead soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ויבא וירא והנה הסוס מוטל מת"
+     ],
+     "confidence": 2,
+     "why": "The horse's sudden death is a discrete wondrous event.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "נפסק דינו שיעשה לך נח\"ר ויעבוד לך"
+     ],
+     "confidence": 2,
+     "why": "Heavenly sentence on the debtor who did not pay.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "debt and moneylending (debt note, creditor-debtor obligation)",
+    "animal as vessel of a soul",
+    "heavenly court judging monetary obligations",
+    "hospitality of a hasid toward the visiting rebbe"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0094"
+}

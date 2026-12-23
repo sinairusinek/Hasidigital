@@ -1,0 +1,131 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A single anecdote about an unnamed rabbi (av beit din) of Horodno, not identified as a Hasidic figure, who supernaturally knows that a child at a circumcision is a mamzer.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה שהיה אב\"ד בק\"ק הוראדנע",
+   "end_quote": "אותה ונשתקו כל בני משפחת׳",
+   "hasidic": false,
+   "summary_en": "The rabbi of Horodno refuses to be sandak at a circumcision and says the child is a mamzer. When the family protests, he sends the beadle with his staff to the mother, who confesses she was raped by a nobleman in the cellar, and the family falls silent.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Praises the spiritual insight of a rabbinic authority who is not a Hasidic figure.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "והי׳ ברית מילה ולא רצה להיות סנדק"
+     ],
+     "confidence": 3,
+     "why": "The circumcision and the sandak honour are the setting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "עד שאמר שהילד ממזר"
+     ],
+     "confidence": 3,
+     "why": "The rabbi knows the child's hidden illegitimacy.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "עד שאמר שהילד ממזר"
+     ],
+     "confidence": 2,
+     "why": "The child's mamzer status is the legal issue at stake.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "ורץ אחריה אדון א׳ ואנסה אותה"
+     ],
+     "confidence": 1,
+     "why": "Illicit relations are at issue, though here it is rape, not consensual adultery.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ורץ אחריה אדון א׳ ואנסה אותה"
+     ],
+     "confidence": 2,
+     "why": "A nobleman rapes the Jewish woman.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "התחילו לצעוק והיתה צעקה גדולה בבה״כ"
+     ],
+     "confidence": 2,
+     "why": "The family protests loudly against the rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והיא הודה ואמרה כי אנוסה היא",
+      "ונשתקו כל בני משפחת׳"
+     ],
+     "confidence": 2,
+     "why": "The mother's confession shows the rabbi was right.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "והיא הודה ואמרה כי אנוסה היא"
+     ],
+     "confidence": 3,
+     "why": "The new mother acts by confessing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ותיכף תודה ואם לא תמות"
+     ],
+     "confidence": 1,
+     "why": "The death threat attached to the staff forces her confession.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "mamzerut / illegitimacy of a child",
+    "rape",
+    "the rabbi's staff as an object of power",
+    "communal honor of the sandak"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0146"
+}

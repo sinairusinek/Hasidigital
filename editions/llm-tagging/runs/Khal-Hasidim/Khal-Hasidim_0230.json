@@ -1,0 +1,180 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about R. Moshe Leib of Sasov helping a leaseholder who has lost his lease win a new one at auction.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה מאת הצדיק ר' משה ליב מסאסיב",
+   "end_quote": "והשפיע לו פרנסה ברכה ורוב הצלחה",
+   "hasidic": true,
+   "summary_en": "Before his greatness was revealed, R. Moshe Leib of Sasov had a jobless leaseholder spend his Sabbath money on mead for him and told him to bid at the estate auction with his last 800 gulden; rival bidders conspired against him, so he won the lease cheaply and a priest unexpectedly supplied the rest of the money; the tzaddik had acted as a pidyon to send him livelihood.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the protagonist is an arendar (leaseholder)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:business_advice",
+     "scope": "span",
+     "quotes": [
+      "תבא העירה ותלך גם כן על הליציטאציע ואתה תחזיק כל הפאסעסיע"
+     ],
+     "confidence": 3,
+     "why": "the tzaddik instructs him to bid for the lease",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "ותשלם עבורי דבש ואשתה"
+     ],
+     "confidence": 3,
+     "why": "the tzaddik drinks mead paid for by the arendar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "יום ו' עש\"ק ברחוב העיר",
+      "אשר היה נחוץ לו להוצאות שבת"
+     ],
+     "confidence": 2,
+     "why": "the money was meant for Sabbath needs",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "והנה לפניו כומר אחד אשר אמר לו"
+     ],
+     "confidence": 3,
+     "why": "a priest provides the missing money",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ויתן לו שבע מאות רייניש כסף וילך ויסלק"
+     ],
+     "confidence": 2,
+     "why": "unexpected wondrous provision of the funds",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ואתה תחזיק כל הפאסעסיע"
+     ],
+     "confidence": 2,
+     "why": "the tzaddik foretells that he will win the lease",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the tale's arc is the fulfilment of the tzaddik's word",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_nefesh",
+     "scope": "span",
+     "quotes": [
+      "והצדיק הקדוש עשה בופדיון לגוו רוחו ונפשו"
+     ],
+     "confidence": 2,
+     "why": "the money he took is framed as a pidyon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ועשו כולם יד אחת לבלי הגבה המקח"
+     ],
+     "confidence": 2,
+     "why": "the rival bidders conspire against him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "וכעסה עליו אשתו"
+     ],
+     "confidence": 2,
+     "why": "his wife is angry at him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "וכעסה עליו אשתו",
+      "ותאמר לו אשתו מה אתה עושה"
+     ],
+     "confidence": 3,
+     "why": "the wife speaks and acts briefly",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אך רחמנא לבא בעי והצדיק הקדוש עשה"
+     ],
+     "confidence": 2,
+     "why": "the closing explains the tzaddik's power to send livelihood",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ובאמת הצדיק ר' משה ליב זי\"ע לא היה צריך אל הדבש"
+     ],
+     "confidence": 1,
+     "why": "the strange demand turns out to have had a hidden purpose",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "בעוד טרם נתגלה צדקתו וקדושתו"
+     ],
+     "confidence": 2,
+     "why": "set before his righteousness was revealed",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "livelihood granted by a tzaddik's blessing",
+    "faith (emunah) in the tzaddik's word",
+    "the tzaddik's strange demand as a test",
+    "an auction for a lease (licytacja)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0230"
+}

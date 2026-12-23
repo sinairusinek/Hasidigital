@@ -1,0 +1,109 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht's stolen horse is returned a year later, as his sudden words had predicted, despite R. Gershon's mockery.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל שהי׳ לבעש״ט סוס",
+   "end_quote": "מן הסוס והחזיר לו הסוס",
+   "hasidic": true,
+   "summary_en": "The Besht's horse is stolen; while R. Gershon rebukes him, the Besht blurts out that the horse will be returned; R. Gershon mocks him for about a year, until a gentile rides up on the horse to ask for a light for his pipe, the Besht recognizes it, and the gentile gives it back.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The arc is the Besht's sudden prediction coming true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ונזרקה דיבר מפיו פתאום הסוס יחזירו לו"
+     ],
+     "confidence": 3,
+     "why": "He predicts the horse's return, and it is returned.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והי׳ ר׳ גרשון מוכיח אותו"
+     ],
+     "confidence": 3,
+     "why": "R. Gershon of Kuty, the Besht's brother-in-law, is a character.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ובכל פעם שבא לעיר הי' מתגרה בו",
+      "ושחק עליו ר׳ גרשון הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon rebukes, mocks and provokes the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "לסוף בא נכרי אחד רוכב על סוס הנ\"ל"
+     ],
+     "confidence": 3,
+     "why": "A gentile brings back the stolen horse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:smoking",
+     "scope": "span",
+     "quotes": [
+      "שיוצאו לו אש ללולקי"
+     ],
+     "confidence": 1,
+     "why": "The gentile asks for a light for his pipe. This is incidental to the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ותיכף ירד מן הסוס והחזיר לו הסוס"
+     ],
+     "confidence": 1,
+     "why": "The horse's return is presented as a wondrous fulfilment, though no explicit miracle is described.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מחמי ז\"ל"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as heard from the author's father-in-law.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "theft / stolen property",
+    "mockery of the tzaddik by a relative before his greatness is recognized"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0011"
+}

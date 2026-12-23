@@ -1,0 +1,161 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht visits his dying opponent, the third brother, and heals him.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בק\"ק אחת היו ג' אחים לומדים מופלגים",
+   "end_quote": "והתפלל מוסף עם כולם והבריא בעזה\"שי",
+   "hasidic": true,
+   "summary_en": "Of three learned brothers, two follow the Besht and the third opposes him. On a Sabbath visit the Besht prays in the dying opponent's house, rouses him from his deathbed through questions about the Talmud's 'are sufferings dear to you', and heals him so that he prays Musaf with the congregation.",
+   "tags": [
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "והג' הי' מתנגד נגדו",
+      "וואש מאכט מיין מתנגד"
+     ],
+     "confidence": 3,
+     "why": "The sick man is a mitnaged and the Besht reaches out to him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "הב לי ידך יהב לי' ידי' ואוקמי'",
+      "והתפלל מוסף עם כולם והבריא"
+     ],
+     "confidence": 3,
+     "why": "The Besht heals the sick man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "שמע קול יללה איך שהחולה הוא גוסס"
+     ],
+     "confidence": 3,
+     "why": "The man is already dying when the Besht saves him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והבריא בעזה\"שי"
+     ],
+     "confidence": 3,
+     "why": "A dying man is suddenly restored to health",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "להתפלל שם אצל אחיהם בשבת קודש",
+      "וביום ו' עש\"ק אמר לשני האחים"
+     ],
+     "confidence": 3,
+     "why": "The events take place on Friday and the Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והאריך בתפילה עד ב׳ שעות אחר חצות",
+      "והתפלל מוסף עם כולם"
+     ],
+     "confidence": 3,
+     "why": "The Besht's long prayer is depicted, and the healed man prays Musaf",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בכל פעם שהי׳ הבעש״ט בק\"ק הנ' הי' אכסניא שלו",
+      "פעם א' בא לק\"ק הנ' ביום ה׳"
+     ],
+     "confidence": 2,
+     "why": "The Besht's visit to the town and his lodging there frame the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "שאל הרב את החולה אם למד גמרא"
+     ],
+     "confidence": 1,
+     "why": "Talmud learning is the theme of the healing dialogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ואמרה לו אמו מדוע אינך נותן שלום להרב"
+     ],
+     "confidence": 3,
+     "why": "The sick man's mother speaks and places his hand in the rabbi's",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The central arc is the tzaddik saving a man from illness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The Besht shows concern for his own opponent",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "הי' מתנגד נגדו"
+     ],
+     "confidence": 1,
+     "why": "There is a background of opposition, though it does not drive the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "חביבים עליך יסורים והשיב לא הן ולא שכרם"
+     ],
+     "confidence": 1,
+     "why": "A talmudic saying (Berakhot) is quoted as the key to the healing",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the talmudic healing formula 'are sufferings dear to you' (Berakhot 5b) reenacted",
+    "visiting the sick (bikkur holim)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0185"
+}

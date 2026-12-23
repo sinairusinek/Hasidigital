@@ -1,0 +1,99 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A frame event (R. Nahman of Horodenka hears people slandering the Besht and grows angry) leads him to tell a parable of two ministers quarrelling over a king's crown.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א שמע הרב מוהר\"ן מאנ\"ש שהיו",
+   "end_quote": "יכולים להכניס ראשכם בזה",
+   "hasidic": true,
+   "summary_en": "R. Nahman, angered at people speaking ill of the Besht, tells a parable: two ministers who argue over how to set the stone in the king's crown both seek the king's honour and rebuke a commoner who meddles, just as the quarrel among the tzaddikim is an old one, like that of Saul and David or Hillel and Shammai, which outsiders must not enter.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_parable",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The core is a mashal told by R. Nahman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והיטב חרה לו עד מאד עבור זה"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman is very angry at the slander",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "שהיו מדברים סרה על הבעש״ט",
+      "נפל ביניהם מחלוקת איך להעמיד האבן"
+     ],
+     "confidence": 3,
+     "why": "Slander against the Besht and the quarrel in the parable",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_conflict_between_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "וכן ג״כ מחלוקת שבינינו היא מחלוקת ישינה"
+     ],
+     "confidence": 2,
+     "why": "The parable is applied to a dispute among tzaddikim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "שהיו מדברים סרה על הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The speakers are probably opponents of the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אתה מה לך פה להכניס א״ע בתגר שאינו שלך"
+     ],
+     "confidence": 2,
+     "why": "Ordinary people may not judge the tzaddikim's disputes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "מחלוקת ישינה שהי׳ בין שאול לדהע\"ה ואח\"ז בין הלל ושמאי"
+     ],
+     "confidence": 1,
+     "why": "The parable closes with a homiletic lesson",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "defense of the Besht against slander",
+    "dispute for the sake of Heaven (machloket le-shem shamayim)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0190"
+}

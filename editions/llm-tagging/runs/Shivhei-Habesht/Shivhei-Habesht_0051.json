@@ -1,0 +1,108 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht recognizes a righteous poor teacher living next to a church, and the church then burns down.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר׳ מאיר מאנפאליע שר׳ יוסף",
+   "end_quote": "לבנות שוב בית אחר במקום הזה",
+   "hasidic": true,
+   "summary_en": "When the Besht comes to a town, he perceives that a righteous man lives in the house next to a church. R. Yosef the teacher says he is too poor to move, and soon after the church burns down and the town's lord forbids rebuilding it.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א בא הבעש״ט לעירו"
+     ],
+     "confidence": 2,
+     "why": "the Besht visits the town",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ואמר בבית זה דר איש צדיק"
+     ],
+     "confidence": 3,
+     "why": "the Besht knows the dweller is righteous without having met him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולא איחר הדבר ונשרף בית ע״א"
+     ],
+     "confidence": 2,
+     "why": "the church burns, implicitly a wonder",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "בבית זה דר איש צדיק"
+     ],
+     "confidence": 1,
+     "why": "an unknown poor teacher is revealed as a tzaddik",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "the Besht reveals the teacher's righteousness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ולא הניח שר העיר לבנות שוב"
+     ],
+     "confidence": 2,
+     "why": "a church next door and the town lord's ruling",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "וכשבא ר׳ יוסף להקביל פניו"
+     ],
+     "confidence": 1,
+     "why": "R. Yosef comes to greet the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר׳ מאיר מאנפאליע"
+     ],
+     "confidence": 1,
+     "why": "the tale is framed as heard from a named teller",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "proximity to a church / idolatrous house of worship",
+    "the poverty of a melamed (not voluntary poverty)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0051"
+}

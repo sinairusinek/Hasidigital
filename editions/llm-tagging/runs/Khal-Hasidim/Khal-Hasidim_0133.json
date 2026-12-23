@@ -1,0 +1,100 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short saying about R. Yaakov Yosef, followed by R. Zusha's first-person account of praying in the Zolkiew beit midrash and later learning why his prayer there was so pure.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ושמעתי מהרה\"ק מ' זושא מאניפאלי",
+   "end_quote": "בעהמ\"ח ספר תולדות יעקב יוסף",
+   "hasidic": true,
+   "summary_en": "R. Zusha, travelling from his brother R. Elimelekh through Zolkiew, found his prayer in one spot of the beit midrash as pure as the Besht's, and was then told that this had been the place of the author of Toldot Yaakov Yosef.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "עמדתי בבהמ״ד במקום אחד להתפלל",
+      "והי׳ התפלה זכה וברורה כערך תפלת הבעש\"ט"
+     ],
+     "confidence": 3,
+     "why": "The story centres on the quality of his prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "עמדתי בבהמ״ד במקום אחד להתפלל"
+     ],
+     "confidence": 3,
+     "why": "The scene takes place in the beit midrash.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כשנסע מאחיו הרה\"ק ר׳ אלימלך דרך זאלקוי"
+     ],
+     "confidence": 2,
+     "why": "The event happens during Zusha's stop on a journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ולא ידעתי מאיזה סיבה",
+      "ואמרו כי במקום הזה היה המקום"
+     ],
+     "confidence": 3,
+     "why": "He learns only afterwards why the spot made his prayer pure.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ושמעתי מהרה\"ק מ' זושא מאניפאלי"
+     ],
+     "confidence": 2,
+     "why": "The tale is framed as told by a named tsaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והי׳ התפלה זכה וברורה כערך תפלת הבעש\"ט"
+     ],
+     "confidence": 1,
+     "why": "He senses the holiness of the place without knowing why.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The point is the holiness of R. Yaakov Yosef's prayer, which lingers in his place.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "holiness of a tsaddik's fixed place of prayer (makom kavua)",
+    "a sacred place that keeps a tsaddik's spiritual imprint"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0133"
+}

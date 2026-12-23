@@ -1,0 +1,181 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a merchant who opposes the Besht consults him about his missing son, and the Besht's prediction from the Zohar comes true.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בק\"ק הנ\"ל הי' סוחר א' גדול",
+   "end_quote": "ולא אשגה ברוא' בעז\"ה",
+   "hasidic": true,
+   "summary_en": "A merchant who opposed the Besht is pressed by his wife to ask about their only son, missing on a trip to Breslau; the Besht looks in the Zohar and says the son will spend Shabbat in a nearby village; the merchant mocks this, but the son arrives right after Shabbat; the merchant repents, asks forgiveness, and the Besht explains that the hidden primordial light is stored in the Torah.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The plot turns on the Besht's prediction coming true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ושבת זה ישבות בכפר סמוך לעירינו א׳ פרסה"
+     ],
+     "confidence": 3,
+     "why": "He predicts where the son will spend Shabbat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כשאני פותח ס׳ הזהר אני רואה כל העולם כולו"
+     ],
+     "confidence": 3,
+     "why": "He sees far-off events in the Zohar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "span",
+     "quotes": [
+      "הי' מאותן אנשים שהיו עדיין נגד הבעש״ט",
+      "והלך להבעש״ט וביקש ממנו מחילה"
+     ],
+     "confidence": 3,
+     "why": "An opponent is won over to the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "הי' מאותן אנשים שהיו עדיין נגד הבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "The merchant is an opponent of the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אז ראה למפרע כי כל דברי הבעש״ט המה כנים"
+     ],
+     "confidence": 3,
+     "why": "He realizes afterwards that the Besht was right.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והלך עש\"ק להבעש״ט ואמר"
+     ],
+     "confidence": 3,
+     "why": "He goes to the Besht with a request.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "מיד צוה הבעש״ט שיביאו לו ס׳ הזהר"
+     ],
+     "confidence": 2,
+     "why": "The Besht receives the petitioner.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ושבת זה ישבות בכפר סמוך",
+      "ותיכף במ\"שק בא בנו לביתו"
+     ],
+     "confidence": 3,
+     "why": "The prediction and its outcome are tied to Shabbat.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "פ\"א אמרה אמו אשת הסוחר מה זה",
+      "ותאלצהו מאד והוכרח לעשות רצון אשתו"
+     ],
+     "confidence": 3,
+     "why": "The wife pushes her husband to go to the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "שלח ערל א׳ לכפר הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "A non-Jew is sent as a messenger.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "וביקש ממנו מחילה היות שדיבר עליו לה\"ר"
+     ],
+     "confidence": 2,
+     "why": "He asks forgiveness for slandering the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "וגנזו לצדיקים לעת\"ל והיכן גנזו בתורה"
+     ],
+     "confidence": 2,
+     "why": "Teaching on the hidden primordial light.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כל העולם כלו נוסעי' אליו ממש מד' כנפות הארץ"
+     ],
+     "confidence": 2,
+     "why": "The tsaddik's power to act for petitioners.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Not applicable; included only to check, low confidence.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Zohar used as a divinatory book",
+    "the hidden primordial light (אור הגנוז)",
+    "a missing son / worried parents",
+    "slander (lashon hara) against a tsaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0014"
+}

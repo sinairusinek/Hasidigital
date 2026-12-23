@@ -1,0 +1,99 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: R. Nachman hears people slandering the Besht, grows angry and answers them with a parable about two ministers quarrelling over the king's crown.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א שמע הרב מוהר\"ן מאנשים",
+   "end_quote": "האיך אתם יכולים להכניס ראשכם בזה",
+   "hasidic": true,
+   "summary_en": "R. Nachman, angered by people speaking against the Besht, tells a parable: two great ministers quarrel over setting a jewel in the king's crown, both for the king's glory, and rebuke a commoner who meddles. So too the dispute among the great is an old one, like Saul and David or Hillel and Shammai, and outsiders have no place in it.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_parable",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The core of the tale is a mashal told by the tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והיטב חרה לו עד מאוד עבור זה"
+     ],
+     "confidence": 3,
+     "why": "R. Nachman is very angry at the slander.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "מאנשים שהיו מדברים סרה על הבעש\"ט",
+      "נפל ביניהם מחלוקת איך להעמיד האבן טוב"
+     ],
+     "confidence": 3,
+     "why": "Opponents slander the Besht; the parable is about a dispute.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_conflict_between_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "מחלוקת שבינינו היא מחלוקת ישינה"
+     ],
+     "confidence": 2,
+     "why": "The parable justifies a dispute among the great ones as a dispute for the sake of heaven.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "מאנשים שהיו מדברים סרה על הבעש\"ט"
+     ],
+     "confidence": 2,
+     "why": "Detractors of the Besht are rebuked.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ואמר להם משל ע״ז"
+     ],
+     "confidence": 2,
+     "why": "The tzaddik tells a tale (a mashal) to his listeners.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "מחלוקת ישינה שהיה בין שאול לדע\"ה ואח״ז בין הלל ושמאי"
+     ],
+     "confidence": 1,
+     "why": "The parable ends in a homiletic application.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "dispute for the sake of heaven (machloket le-shem shamayim)",
+    "defending the honour of the Besht against slander"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0108"
+}

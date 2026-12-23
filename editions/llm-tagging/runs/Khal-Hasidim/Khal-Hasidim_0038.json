@@ -1,0 +1,175 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a Lithuanian emissary comes to test the Besht, is puzzled by his anger at a servant over a horse on the Sabbath, and the Besht explains that his anger saved a Jew attacked by a robber.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מגיסי מ' מרדכי ששמע מר׳ יחיאל",
+   "end_quote": "שיביאו אותו מהרה לעיר וכן היה",
+   "hasidic": true,
+   "summary_en": "A man sent from Lithuania to test the Besht is troubled when the Besht angrily rebukes his servant over a horse after Sabbath-eve prayer; the Besht explains that the fear he cast on his servant was transferred to a robber attacking a Jew stranded in a field, saving him, and he predicts that the man will soon be brought to town, as indeed happened.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "התחיל לצעוק על עבדו שילך מהר",
+      "וחזר ורגז עליו ורצה להכותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht's apparent anger at his servant drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "הטלתי אימה ופחד על עבדי",
+      "נפל יותר פחד על הגזלנים"
+     ],
+     "confidence": 3,
+     "why": "Fear is cast on the servant and transferred to the robbers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "וכששמע בעש״ק התפילה של הבעש״ט",
+      "ובפרט בשבת"
+     ],
+     "confidence": 3,
+     "why": "The events take place on Sabbath eve and the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "וכששמע בעש״ק התפילה של הבעש״ט הוטב בעניו",
+      "ובבקר כששמע תפילתו הוטב בעיניו"
+     ],
+     "confidence": 2,
+     "why": "The visitor is impressed by the Besht's prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ששלחו אותו בני מדינתו לתהות על קנקנו"
+     ],
+     "confidence": 3,
+     "why": "An emissary travels to the Besht to examine him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "בא איש א׳ ממדינת ליטא",
+      "מה לכם לתהות על קנקני"
+     ],
+     "confidence": 2,
+     "why": "A Lithuanian (likely skeptical) emissary tests the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי סוס א׳ חנק א\"ע",
+      "ובא גזלן אחד והתחיל להכותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht perceives distant events.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The central point is the Besht protecting a Jew from a robber at a distance.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "עד שהניחו אותו בחיים"
+     ],
+     "confidence": 3,
+     "why": "The Besht shields the traveler from the robbers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "ורצה להרגו",
+      "עד שהניחו אותו בחיים"
+     ],
+     "confidence": 3,
+     "why": "The Besht saves a man from imminent death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וכל מה שהטלתי יותר פחד על עבדי"
+     ],
+     "confidence": 2,
+     "why": "Fear is supernaturally transferred to the robbers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ותראה שיביאו אותו מהרה לעיר וכן היה"
+     ],
+     "confidence": 3,
+     "why": "The Besht's prediction comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ע\"כ הטלתי אימה ופחד על עבדי"
+     ],
+     "confidence": 3,
+     "why": "The puzzling anger is revealed to have had a hidden purpose.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ובא גזלן אחד והתחיל להכותו"
+     ],
+     "confidence": 1,
+     "why": "A robber attacks a Jew.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "testing the tsaddik (emissary sent to examine him)",
+    "tsaddik's seemingly improper behavior explained by a hidden reason"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 20,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0038"
+}

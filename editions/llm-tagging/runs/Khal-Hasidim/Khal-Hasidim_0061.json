@@ -1,0 +1,165 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative, heard from R. Falk ha-Kohen, about the Besht promising his host R. Shmeril a son at the cost of his wealth.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב ר' פאלק הכהן שחמיו",
+   "end_quote": "מ״ץ דק\"ק סאגראן סאבראן",
+   "hasidic": true,
+   "summary_en": "R. Shmeril, the Besht's host, is too ashamed to ask him to pray for a son; the Besht calls his wife and, holding his staff, tells her she will bear a son. She bears R. David, and the Besht then explains that Heaven offered a choice of money or a son and he chose the son, so Shmeril loses his fortune and later becomes a preacher.",
+   "tags": [
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "ראה שתלד ב״ז כי אני אשבור לך עצמות",
+      "וכן הי' שילדה בזו השנה בן זכר"
+     ],
+     "confidence": 3,
+     "why": "A childless (sonless) couple conceives a son through the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "תדע שלא יהיה לך עוד מעות",
+      "וכן היה כל הסחורה שקנה הפסיד בה"
+     ],
+     "confidence": 3,
+     "why": "Both of the Besht's predictions come true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story is built around predictions that are fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וכן הי' שילדה בזו השנה בן זכר"
+     ],
+     "confidence": 2,
+     "why": "A son is born through the tsaddik's intervention",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "וכשנולד לו בן הנ\"ל נסע להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "The birth of the son is a plot event",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ולא יכול לדבר מפני הבושה",
+      "ולא יכול ובוש ממנו"
+     ],
+     "confidence": 3,
+     "why": "Shmeril is too embarrassed to ask",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:writing_amulets",
+     "scope": "span",
+     "quotes": [
+      "נסע להבעש״ט ולקח ממנו קמיע",
+      "ליקח ממנו קמיע כמנהגו"
+     ],
+     "confidence": 3,
+     "why": "Shmeril's custom of getting an amulet from the Besht at each birth",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "נסע להבעש״ט ליקח ממנו קמיע כמנהגו"
+     ],
+     "confidence": 3,
+     "why": "Shmeril travels to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והבעש״ט היה מתאכסן אצלו",
+      "יום אחד קודם נסיעתו"
+     ],
+     "confidence": 2,
+     "why": "The Besht lodges with Shmeril while travelling",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "נתנו לך ברירה או מעות או בן ובררתי אני בשבילך"
+     ],
+     "confidence": 2,
+     "why": "The tsaddik chooses the heavenly alternative on his host's behalf",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "ונתקבל אח״כ למגיד משרים בק\"ק וויערחאווע"
+     ],
+     "confidence": 2,
+     "why": "Shmeril ends up as a maggid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "שלח אחר אשתך ובאה",
+      "ואמר לה הבעש״ט ראה שתלד ב״ז"
+     ],
+     "confidence": 3,
+     "why": "The wife is summoned and addressed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב ר' פאלק הכהן שחמיו"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as an oral report from a named rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly choice between wealth and children",
+    "loss of wealth as the price of a blessing",
+    "the tsaddik's staff as a threatening ritual object"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0061"
+}

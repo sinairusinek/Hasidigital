@@ -1,0 +1,155 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht is summoned by a duchess to face a famous doctor, reads his pulse and exposes him as a thief.",
+  "boundary_note": "Ends with a short kabbalistic gloss on the pulse (דפק = 184 letters)."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בא איזה דאקטיר גדול ומפורסם לדוכסה",
+   "end_quote": "ונסע הדאקטר משם בחרפה ובוז",
+   "hasidic": true,
+   "summary_en": "A famous doctor scoffs at the Besht's medical knowledge at the duchess's court. He cannot diagnose the Besht's pulse, which shows lovesickness for God. The Besht reads the doctor's pulse, reveals that he stole the duke's valuables years ago, and the goods are found in his trunk, so the doctor leaves in disgrace.",
+   "tags": [
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Set at the court of a duke and duchess, with a gentile doctor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "A contest of diagnostic skill between the Besht and the doctor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ויהי לצחוק בעיני הדאקטר"
+     ],
+     "confidence": 2,
+     "why": "The skeptical doctor mocks the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "תפס הרב את הדאקטר בדפק שלו",
+      "הנגנבו לך חפצים יקרים אלו ואלו"
+     ],
+     "confidence": 3,
+     "why": "The Besht learns of the theft from the doctor's pulse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "כי באמת הי' חולי חולת אהבה"
+     ],
+     "confidence": 2,
+     "why": "The Besht's pulse shows lovesickness for God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ונסע הדאקטר משם בחרפה ובוז"
+     ],
+     "confidence": 3,
+     "why": "The doctor is disgraced.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ויהי לצחוק בעיני הדאקטר"
+     ],
+     "confidence": 2,
+     "why": "The doctor's arrogance toward the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ונסע הדאקטר משם בחרפה ובוז"
+     ],
+     "confidence": 2,
+     "why": "The thief is exposed and disgraced.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The doctor had concealed his theft.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומצאו כדבריו הק'"
+     ],
+     "confidence": 2,
+     "why": "The honored doctor turns out to be the thief.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Shows the Besht's superior, God-given wisdom.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ותתפאר הדוכסה בשבח הבעש״ט",
+      "ותשלח אחריו ויבא לפניהם"
+     ],
+     "confidence": 3,
+     "why": "The duchess praises the Besht and sends for him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "כי אחורים דאבא הוא קפ"
+     ],
+     "confidence": 1,
+     "why": "The closing kabbalistic gloss on the pulse.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "pulse diagnosis",
+    "tsaddik vs. physician / medical knowledge from God",
+    "theft and recovery of stolen goods"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0121"
+}

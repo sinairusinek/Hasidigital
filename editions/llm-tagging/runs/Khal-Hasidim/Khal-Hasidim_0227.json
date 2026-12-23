@@ -1,0 +1,97 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A holy rabbi recounts a short anecdote (a villager at a drinking party asks his friend whether he loves him) and draws from it a lesson on love of fellow Jews; the event is minimal but narrated, so it counts as a story framed as a teaching.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "אמר הרב הקדוש ז\"ל למדתי אהבת ישראל",
+   "end_quote": "ולסבול כל מכאובם ובצרתם לו צר",
+   "hasidic": true,
+   "summary_en": "The holy rabbi says he learned love of Israel from a drunken villager who told his companion that one who truly loves knows the other's needs, and concludes that loving Jews means feeling their every lack and sharing their pain.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The declared purpose is instruction in the virtue of love of Israel ('מזה למד').",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "כי אהבת ישראל הוא להרגיש כל מחסורם"
+     ],
+     "confidence": 3,
+     "why": "Love of fellow Jews and empathy are the virtue at issue.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:sermon",
+     "scope": "span",
+     "quotes": [
+      "מזה למד כי אהבת ישראל הוא"
+     ],
+     "confidence": 2,
+     "why": "The anecdote is wrapped in an ethical-teaching frame.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וכטוב לבו ביין אמר לרעהו"
+     ],
+     "confidence": 3,
+     "why": "The exchange happens while the villager is drinking at a feast.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_parable",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The tzaddik tells an exemplum to make a moral point, though he presents it as something he witnessed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "אמר הרב הקדוש ז\"ל למדתי אהבת ישראל"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as told by the tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "מכפרי אחד שהיה במסובה עם כפריים אחרים"
+     ],
+     "confidence": 1,
+     "why": "In parallel versions the villagers are gentile peasants; this text does not say so explicitly.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "love of Israel (ahavat Yisrael)",
+    "empathy / sharing others' suffering",
+    "learning a moral lesson from simple folk"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 5,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0227"
+}

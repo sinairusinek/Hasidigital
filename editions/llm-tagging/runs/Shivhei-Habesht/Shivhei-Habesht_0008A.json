@@ -1,0 +1,214 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "The division holds two separate narratives. The first is about R. Abba of Krivosh becoming a follower of the Besht, with an attached anecdote about his prayer error. The second is about R. Hayyim of Sde Lavan and the menorah plaque.",
+  "boundary_note": "second story breaks off mid-sentence and continues into next division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה שהי' שנסע ובא לעיר קריבוש",
+   "end_quote": "יפה קריבושטער רב התפלל אתה חונן",
+   "hasidic": true,
+   "summary_en": "The Besht arrives in Krivosh, where the rabbi R. Abba and his in-law fail to greet him. He knows unaided which mishnah they were really studying and shows them its true difficulty and meaning, and they chase after him and become attached to him. R. Abba later visits him monthly for Shabbat, and once, when R. Abba mistakenly says 'Atah Honen' on Shabbat, the Besht remarks on it at home.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "יודע אני שעסקת' במשנה אחרת",
+      "יפה קריבושטער רב התפלל אתה חונן"
+     ],
+     "confidence": 3,
+     "why": "Besht knows what they studied and the prayer error without being told",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "rabbi who ignored the Besht becomes his devoted follower",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הי׳ נוסע הרב מ' אבא ממש בכל חודש להבעש״ט על שבת"
+     ],
+     "confidence": 3,
+     "why": "monthly journeys to the Besht for Shabbat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "מעשה שהי' שנסע ובא לעיר קריבוש"
+     ],
+     "confidence": 3,
+     "why": "the Besht passing through Krivosh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "והיו מפלפלים על משנה אחת",
+      "והראה להם במשנה זו קושי׳ גדולה"
+     ],
+     "confidence": 3,
+     "why": "pilpul on a mishnah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "שבת אצלו וטעה בתפילת ערבית"
+     ],
+     "confidence": 3,
+     "why": "Shabbat visit and Shabbat prayer error",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "וטעה בתפילת ערבית והתחיל לומר אתה חונן"
+     ],
+     "confidence": 3,
+     "why": "error in the Maariv prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "וטעה בתפילת ערבית והתחיל לומר אתה חונן"
+     ],
+     "confidence": 1,
+     "why": "the weekday blessing said on Shabbat is a liturgical-legal error",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ומעת הזאת הי׳ נוסע הרב מ' אבא"
+     ],
+     "confidence": 2,
+     "why": "R. Abba becomes the Besht's regular follower",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "יפה קריבושטער רב התפלל אתה חונן"
+     ],
+     "confidence": 2,
+     "why": "ironic remark on the rabbi's error",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "התחילו לדבר א\"לא איך למדנו המשנה הזאת"
+     ],
+     "confidence": 2,
+     "why": "they belatedly realize the Besht's greatness",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "neglect of honour / failing to greet the tsaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "וכשבא הבעש״ט לק\"ק שדה לבן",
+   "end_quote": "י\"א שהי׳ רשע גדול",
+   "hasidic": true,
+   "summary_en": "In Sde Lavan the Besht has the gabbai remove the menorah plaque that hangs opposite the rabbi R. Hayyim. He then explains that the plaque was causing the rabbi a stray thought in prayer, because of its scribe (who either played with a dog while writing it or was very wicked).",
+   "tags": [
+    {
+     "tag": "practice:coping_with_alien_thoughts",
+     "scope": "span",
+     "quotes": [
+      "כי יש לך מחשבה זרה אחת בתפלתך מחמת מנורה זו"
+     ],
+     "confidence": 3,
+     "why": "the plaque causes a stray thought in prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי יש לך מחשבה זרה אחת בתפלתך"
+     ],
+     "confidence": 3,
+     "why": "Besht knows the rabbi's inner thought and the plaque's flaw",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והבעש\"ט התפלל בשדה",
+      "והלך לשמוע קדושה ועמד בעזרת בה״כ"
+     ],
+     "confidence": 3,
+     "why": "prayer scenes in the field and the synagogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "י\"א ששחק הסופר עם כלב בשעת כתיבתו"
+     ],
+     "confidence": 2,
+     "why": "the scribe of the plaque is the cause of the defect",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכשבא הבעש״ט לק\"ק שדה לבן"
+     ],
+     "confidence": 3,
+     "why": "the Besht arrives in Sde Lavan",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "והבעש\"ט התפלל בשדה"
+     ],
+     "confidence": 1,
+     "why": "praying in the field",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sacred objects / synagogue fixtures (shiviti-menorah plaque) and their spiritual flaw"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0008A"
+}

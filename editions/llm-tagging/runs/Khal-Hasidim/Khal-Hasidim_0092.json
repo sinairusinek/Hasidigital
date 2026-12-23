@@ -1,0 +1,207 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht sends R. Michel of Zlotshov home on a Friday, provides a wagon, and predicts his wife's difficult labour and the birth of a son, R. Yosef of Yampol.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי כשהי׳ הרב הקדוש האלקי ר׳ יחיאל",
+   "end_quote": "הוא הרה\"ק ר׳ יוסף מיאמפאלע :",
+   "hasidic": true,
+   "summary_en": "The Besht tells R. Yehiel Michel of Zlotshov to go home on a Friday; a wagon miraculously appears and he travels a long way before the Sabbath. The Besht foretells that he will find his wife in hard labour and teaches him a whisper to say to her, and she gives birth to R. Yosef of Yampol.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_birth_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the story ends with the birth of R. Yosef of Yampol",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the Besht's predictions all come true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ותמצא את אשתך מקשה לילד",
+      "ויהיה לך בן זכר למזל טוב"
+     ],
+     "confidence": 3,
+     "why": "predicts the hard labour and a son",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שב לאכול ויהי' לך עגלה"
+     ],
+     "confidence": 2,
+     "why": "foreknowledge of the wagon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:contraction_of_the_road",
+     "scope": "span",
+     "quotes": [
+      "ואמרו שמעיר מעזיבוז לעיר אליק י\"ז פרסאות"
+     ],
+     "confidence": 2,
+     "why": "17 parasangs covered before the Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "וילדה זכר והילד הזה הוא"
+     ],
+     "confidence": 3,
+     "why": "a birth is depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "ותלחש לה באזנה מה שלמדתי אותך"
+     ],
+     "confidence": 1,
+     "why": "supernatural help in childbirth, not conception",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ע\"ש היום ועדיין אין לי עגלה",
+      "להגיע שם על שבת"
+     ],
+     "confidence": 3,
+     "why": "the plot is the race to arrive home before the Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שאלה אשת הבעש״ט היכן ר' מיכל"
+     ],
+     "confidence": 3,
+     "why": "the Besht's wife and R. Michel's wife appear",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ואעפ\"כ שלחה אחריו ומצאוהו בבהמ״ד"
+     ],
+     "confidence": 3,
+     "why": "the Besht's wife acts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "ותמצא את אשתך מקשה לילד"
+     ],
+     "confidence": 2,
+     "why": "R. Michel's labouring wife is the reason for the urgency",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "והלך לבה״מד לקרות שמו״ת"
+     ],
+     "confidence": 3,
+     "why": "a scene takes place in the study hall",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "R. Michel is with the Besht and obeys his instructions",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "כשהי׳ הרב הקדוש האלקי ר׳ יחיאל מיכל מזלאטשוב אצל הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "a visit to the Besht's court",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ותלחש לה באזנה מה שלמדתי אותך"
+     ],
+     "confidence": 2,
+     "why": "a whispered remedy for hard labour",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:practical_kabbalah",
+     "scope": "span",
+     "quotes": [
+      "ותלחש לה באזנה מה שלמדתי אותך"
+     ],
+     "confidence": 1,
+     "why": "a secret whispered formula",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וראה נער אחד עומד עם עגלה בשוק",
+      "וכן היה שבא לביתו שני שעות קודם הלילה"
+     ],
+     "confidence": 2,
+     "why": "the wagon appears and he arrives in time",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "לקרות שמו״ת"
+     ],
+     "confidence": 1,
+     "why": "weekly Torah reading (shnayim mikra)",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "difficult childbirth / whispered birth charm",
+    "a wagon providentially provided (the wagon driver)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0092"
+}

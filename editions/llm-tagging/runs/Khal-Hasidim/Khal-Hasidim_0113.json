@@ -1,0 +1,129 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: on Passover eve the Besht delays the matza baking to talk with and honour a priest, and so averts a blood libel.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א באו תלמידי הבעש״ט לביתו בע\"פ",
+   "end_quote": "נעקר מלב הכומר לעשות זאת",
+   "hasidic": true,
+   "summary_en": "On Passover eve the Besht keeps his disciples waiting to bake matzot while he talks with a priest and hosts him with honour; he later explains that this uprooted the priest's plan to plant a stabbed child's body by the synagogue and blame the Jews.",
+   "tags": [
+    {
+     "tag": "times:holidays",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Set on Erev Pesach, with matza baking.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ראה מרחוק את הכומר והלך אליו",
+      "הביאו לביתו והושיבו וכבד אותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht converses with and hosts a priest.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Besht protects the community from a blood libel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "והי׳ מטיל האשמה על בני העיר",
+      "נעקר מלב הכומר לעשות זאת"
+     ],
+     "confidence": 3,
+     "why": "Averts a blood libel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שהכומר הכין במחשבתו להשליך ממזר נדקר"
+     ],
+     "confidence": 3,
+     "why": "He knows the priest's hidden intention.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "וטרוד מאוד בעמקות המחשבה"
+     ],
+     "confidence": 2,
+     "why": "He is described as absorbed in deep contemplation.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "שאלו ממנו התלמידים מה זה הי' לו"
+     ],
+     "confidence": 2,
+     "why": "The disciples wait for the master and question him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ולערב שאלו ממנו התלמידים מה זה"
+     ],
+     "confidence": 2,
+     "why": "The disciples learn afterwards the hidden meaning of the delay.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:institutions_hassidic_court",
+     "scope": "span",
+     "quotes": [
+      "באו תלמידי הבעש״ט לביתו"
+     ],
+     "confidence": 1,
+     "why": "The scene is at the Besht's home and court.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "להשליך ממזר נדקר נדקד ברחוב"
+     ],
+     "confidence": 1,
+     "why": "The priest plots against the Jews, a latent antagonist.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "blood libel",
+    "matza baking / Passover preparation",
+    "averting harm through honouring an enemy"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0113"
+}

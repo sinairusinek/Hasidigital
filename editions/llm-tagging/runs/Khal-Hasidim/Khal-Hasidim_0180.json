@@ -1,0 +1,185 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A biographical narrative of R. Shneur Zalman (\"הרב\") at Mezeritch: his humility, a mission to the Vilna Gaon, and the dispute over the Maggid's burial in which the dead Maggid dips his own head in the mikveh.",
+  "boundary_note": "opens mid-biography ('ויהי כי ארכו לו שם הימים'), so it probably continues an earlier division about R. Shneur Zalman's arrival at Mezeritch"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויהי כי ארכו לו שם הימים",
+   "end_quote": "ואח״כ גנזוהו זכותו יגן עלינו ועכ\"י אמן",
+   "hasidic": true,
+   "summary_en": "R. Shneur Zalman stays humble among the Maggid's disciples and is sent with R. Menahem Mendel of Vitebsk to Vilna, where they are refused entry to the Gaon; after the Maggid's death the disciples and the burial society dispute the burial, and when R. Shneur Zalman lets go of the Maggid's head in the mikveh, the dead Maggid dips it three times himself.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "היה נחבא אל הכלים",
+      "והי' שפל בעיניו מאוד"
+     ],
+     "confidence": 3,
+     "why": "his concealment and lowliness are described explicitly",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "ולא שינה מלבושיו כי כל החברים הלכו בבגדי לבן בשבת"
+     ],
+     "confidence": 3,
+     "why": "he refuses the white Sabbath garments the other disciples wear",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the first part illustrates the tsaddik's humility",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "והוא לא פסע פסיעה לבר מבית רבו החוצה",
+      "כי הם שמשו אותו בחייו"
+     ],
+     "confidence": 3,
+     "why": "his discipleship to the Maggid is the frame of the narrative",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "לווילנא להתראות עם הגאון למען המשיכו אליו",
+      "לא הניחו אותם ליכנס אליו"
+     ],
+     "confidence": 3,
+     "why": "the failed mission to the Vilna Gaon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:messiah",
+     "scope": "span",
+     "quotes": [
+      "כי בזה תלויה הגאולה האמיתית"
+     ],
+     "confidence": 1,
+     "why": "redemption is said to depend on winning over the Gaon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שלחו רבו עם הרה\"ג והקדוש ר' מנחם מענדיל מוויטעפסק לווילנא"
+     ],
+     "confidence": 1,
+     "why": "a journey to Vilna, mentioned only briefly",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ונתבקש הרב המגיד בישיבה של מעלה"
+     ],
+     "confidence": 3,
+     "why": "the death of the Maggid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ויהי ריב בין התלמידים ובין החברה קדישא של מעזריטש"
+     ],
+     "confidence": 2,
+     "why": "the second half centres on the Maggid's death and burial",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ויהי ריב בין התלמידים ובין החברה קדישא",
+      "ונעשה פשרה שכל מי מהתלמידים הכתוב בפנקס"
+     ],
+     "confidence": 3,
+     "why": "the disciples and the burial society dispute who may handle the burial",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "הטילו התלמידים שהי' מהח\"ק גורל על אברי הרב המגיד"
+     ],
+     "confidence": 2,
+     "why": "the disciples act together as a group in casting lots",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "וכאשר הורידו את המגיד למקוה",
+      "ובבואם למקוה אמר הרב"
+     ],
+     "confidence": 3,
+     "why": "the climactic scene takes place in the mikveh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "הרכין המגיד בעצמו את ראשו תחת המים ג\"פ"
+     ],
+     "confidence": 3,
+     "why": "the body is immersed before burial",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ואז הרכין המגיד בעצמו את ראשו תחת המים ג\"פ"
+     ],
+     "confidence": 3,
+     "why": "the dead Maggid immerses his own head",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pilgrimage_to_the_graves_of_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "כי להם שייך התעסקות בגניזת הרב"
+     ],
+     "confidence": 1,
+     "why": "the burial of a tsaddik is treated as a sacred honour",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "burial society (chevra kadisha) and its register as an institution",
+    "taharah, the purification of a tsaddik's corpse",
+    "the Vilna Gaon as an opponent of Hasidism",
+    "a tsaddik saying, from his later greatness, that miracles were so plentiful at Mezeritch no one bothered to pick them up"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0180"
+}

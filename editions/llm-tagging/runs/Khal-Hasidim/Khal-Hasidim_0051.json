@@ -1,0 +1,174 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about two travellers collecting ransom money who are detained by the Maggid and R. Pinhas of Korets, ending with healing and the birth of daughters.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר' שמואל הקצין שסיפר לפני הרב",
+   "end_quote": "ונולדה לו ג״כ בת בזה השנה",
+   "hasidic": true,
+   "summary_en": "R. Shmuel and R. Ber ben Bunim, travelling to collect ransom money before Rosh Hashanah, decline the Maggid's invitation. R. Pinhas of Korets keeps the childless R. Ber for the holiday. R. Ber falls ill, is healed when called up to the Torah, and he and R. Shmuel each have a daughter that year.",
+   "tags": [
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "נסעו בשביל פ״ש קודם ר״ה",
+      "צריכין אנחנו לפדות את השבוי' על ר\"ה"
+     ],
+     "confidence": 3,
+     "why": "the purpose of their journey is ransoming captives",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:redemption_of_captives",
+     "scope": "span",
+     "quotes": [
+      "צריכין אנחנו לפדות את השבוי' על ר\"ה"
+     ],
+     "confidence": 3,
+     "why": "duplicate of pidyon_shvuyim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "וישאר ר' בער פה על ר\"ה",
+      "ור' שמואל בא על ש״ע"
+     ],
+     "confidence": 3,
+     "why": "Rosh Hashanah and Shemini Atzeret",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובאו להרב המגיד הגדול ורצה המגיד",
+      "תבא על ש״ע הבע״ל"
+     ],
+     "confidence": 2,
+     "why": "they visit the tsaddikim and are invited to spend the holidays with them",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ולאחר ברכה שניה חזר לאיתנו"
+     ],
+     "confidence": 3,
+     "why": "the sick R. Ber recovers when R. Pinhas calls him up to the Torah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולאחר ברכה שניה חזר לאיתנו",
+      "וגם נולד לו בת בזו השנה"
+     ],
+     "confidence": 3,
+     "why": "sudden recovery and a child born to a childless man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "כי אין לו בנים",
+      "וגם נולד לו בת בזו השנה"
+     ],
+     "confidence": 3,
+     "why": "a childless man has a child after staying with the tsaddik",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "ונולדה לו ג״כ בת בזה השנה"
+     ],
+     "confidence": 2,
+     "why": "the births are reported",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ולא יכול לילך בר\"ה לבה\"כ להתפלל"
+     ],
+     "confidence": 2,
+     "why": "holiday prayer and the Torah reading",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ועיכב אותם ולא רצו ג\"כ",
+      "ור' בער צריך להיות בכאן"
+     ],
+     "confidence": 2,
+     "why": "R. Pinhas detains the visitors and directs each of them",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "being present with the tsaddik on the holiday brings offspring and healing",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "והיא היתה כלתו של הר' פנחס"
+     ],
+     "confidence": 1,
+     "why": "the daughter later marries into R. Pinhas's family",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר' שמואל הקצין שסיפר לפני הרב"
+     ],
+     "confidence": 2,
+     "why": "the tale is framed as told before the rabbi",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "וגם נולד לו בת בזו השנה"
+     ],
+     "confidence": 2,
+     "why": "the daughters are mentioned but do not act",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "being called up to the Torah (aliyah) as a means of healing",
+    "a tsaddik's household Torah reading (minyan) at a sick man's home"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0051"
+}

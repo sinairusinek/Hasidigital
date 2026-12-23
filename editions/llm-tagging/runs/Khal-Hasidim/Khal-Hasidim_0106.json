@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: R. Nahman of Kosov, an opponent of the Besht, is urged by his students to visit him, and he tests the Besht's ability to read his thoughts.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב מ׳ נחמן קאסווער היה מתנגד להבעש\"ט",
+   "end_quote": "ואח\"ז דברו בסודות התורה",
+   "hasidic": true,
+   "summary_en": "R. Nahman of Kosov, an opponent of the Besht, travels to Medzhybizh at his students' urging and tests whether the Besht can read his thoughts. The Besht correctly names the divine name he is concentrating on, R. Nahman concedes, and the two then discuss the secrets of the Torah.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "An opponent comes to test the Besht and ends up conceding to him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "הרב מ׳ נחמן קאסווער היה מתנגד להבעש\"ט"
+     ],
+     "confidence": 3,
+     "why": "The story centres on the Besht's opponent.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "הרב מוהר״ן רודף אחרי להמיתני",
+      "גלל כן הי' עוין את דוד כל הימים"
+     ],
+     "confidence": 3,
+     "why": "The text describes hostility between the two figures.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "לתהות על קנקנו ונדע האמת עם מי"
+     ],
+     "confidence": 2,
+     "why": "The students want to know which of the two is in the right.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שאתה אומר שיודע אתה מחשבות ב\"א",
+      "ויאמר הבעש״ט שם הוי\"ה במחשבתך"
+     ],
+     "confidence": 3,
+     "why": "The Besht reads another man's thoughts.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "הבעש״ט הי' מנשמת דע\"ה והרב מוהר״ן מנשמת שאול המלך"
+     ],
+     "confidence": 2,
+     "why": "The two men are said to carry the souls of David and Saul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע לק\"ק מעזיבוז להרב הבעש\"ט"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman travels to the Besht's town.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "וקיבל אותו בכבוד גדול"
+     ],
+     "confidence": 2,
+     "why": "The Besht receives his visitor with honour.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "kabbalah:kabbalistic_terms_kavvanot",
+     "scope": "span",
+     "quotes": [
+      "כידוע שיש כוונה בנפ\"א להרוג השונא",
+      "ותוכל לכוון באיזה שתרצה"
+     ],
+     "confidence": 2,
+     "why": "Mystical intentions in prayer and intentions directed at holy names are discussed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "אם תצמצם מחשבתך בדבר א׳ אז אדע"
+     ],
+     "confidence": 2,
+     "why": "R. Nahman focuses his mind contemplatively on a divine name.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "ואח\"ז דברו בסודות התורה"
+     ],
+     "confidence": 2,
+     "why": "The two end by discussing the secrets of the Torah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "נגשו התלמידים לרבם מ׳ נחמן הנ\"ל"
+     ],
+     "confidence": 1,
+     "why": "R. Nahman's students prompt the journey, though the relationship is not central.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "כידוע שיש כוונה בנפ\"א להרוג השונא"
+     ],
+     "confidence": 1,
+     "why": "A brief reference to the prayer of falling on one's face (נפילת אפיים).",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "testing a tsaddik's powers (a skeptic's trial of the tsaddik)",
+    "thought-reading as a specific motif",
+    "typological identification of figures with biblical figures (David and Saul)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0106"
+}

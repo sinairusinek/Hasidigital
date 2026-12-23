@@ -1,0 +1,239 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative of the Rav (R. Shneur Zalman) visiting the Besht's grave in Medzhybizh and his confrontation with R. Barukh, with a moral coda.",
+  "boundary_note": "contains an editorial insertion 'מכאן השלמה מתוך מהדורת ווארשא תרכ״ו' mid-text"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויהי כאשר נתעכבה המחלוקות בין הרב",
+   "end_quote": "עלינו לדור דורים אמן",
+   "hasidic": true,
+   "summary_en": "During the dispute with R. Barukh of Medzhybizh, the Rav visits the Besht's grave, then confronts R. Barukh, claiming spiritual descent from the Besht and showing that the Besht's tefillin are invalid; afterwards the Rav's writings burn and R. Barukh's daughter dies, which the narrator presents as a lesson about the cost of controversy.",
+   "tags": [
+    {
+     "tag": "social:inter_hasidic_conflict_between_tsaddikim",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story centers on the dispute between the Rav and R. Barukh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "צעק אל הר\"ר ברוך מה תאבו ממני",
+      "איך תעיזו לריב אתי"
+     ],
+     "confidence": 3,
+     "why": "The two tsaddikim argue heatedly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "אתם הנכם נכד הבעש\"ט בגשמיות ואנכי נכדו ברוחניות"
+     ],
+     "confidence": 2,
+     "why": "They compete over who is the Besht's rightful heir.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pilgrimage_to_the_graves_of_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "נסע אז להשתטח על קבר הבעש״ט הקדוש",
+      "הלך הרב לבדו על הציון ועשה מה שעשה"
+     ],
+     "confidence": 3,
+     "why": "The Rav visits the Besht's grave.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וישב על העגלה לנסוע לדרכו"
+     ],
+     "confidence": 2,
+     "why": "The Rav's journey to Medzhybizh frames the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "הלך להטביל עצמו בנהר"
+     ],
+     "confidence": 3,
+     "why": "The Rav immerses in the river.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "הלא אנכי לבוש בתפילין של זקני הבעש״ט",
+      "ומצאו חסר אות אחת"
+     ],
+     "confidence": 3,
+     "why": "The Besht's tefillin are found to be invalid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ואם אינם שומעים תיבה אחת ממנה אינם יוצאים י\"ח",
+      "ויאמר הרב התפילין פסולים"
+     ],
+     "confidence": 2,
+     "why": "Halakhic arguments about the Megillah and invalid tefillin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "מעצמי אכיר את ציון הבעש״ט הקדוש",
+      "ויאמר הרב התפילין פסולים"
+     ],
+     "confidence": 3,
+     "why": "The Rav knows the grave's location and the tefillin's defect without being told.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ונפל עליהם פחד גדול",
+      "ונתיראו העם"
+     ],
+     "confidence": 3,
+     "why": "The crowd is struck with fear.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "מרוב האימה אשר איים עליהם"
+     ],
+     "confidence": 2,
+     "why": "The crowd feels awe of the tsaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "וטען כך בערך רבע שעה בהתלהבות עצומה"
+     ],
+     "confidence": 2,
+     "why": "The Rav argues with fervor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "צעק הר״ר ברוך זעקה גדולה",
+      "ויריבו אז בחזקה"
+     ],
+     "confidence": 2,
+     "why": "A heated, angry quarrel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ואיך לא תתביישו ממני"
+     ],
+     "confidence": 1,
+     "why": "R. Barukh appeals to shame.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "כי הי׳ שריפה בביתו ונשרפו הרבה כתבי'",
+      "גם אצל הר\"ר ברוך מתה בתו"
+     ],
+     "confidence": 2,
+     "why": "The losses are presented as the consequence of the controversy.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "גם אצל הר\"ר ברוך מתה בתו בשנה ההוא"
+     ],
+     "confidence": 2,
+     "why": "R. Barukh's daughter dies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הלא אני נכד הבעש״ט",
+      "מתה בתו בשנה ההוא"
+     ],
+     "confidence": 2,
+     "why": "The Besht's grandson and R. Barukh's daughter appear.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "מתה בתו בשנה ההוא"
+     ],
+     "confidence": 2,
+     "why": "The daughter is only mentioned.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:secret_texts",
+     "scope": "span",
+     "quotes": [
+      "ונשרפו הרבה כתבי' מהשו\"ע שלו"
+     ],
+     "confidence": 1,
+     "why": "The Rav's manuscripts are lost, though they are halakhic rather than secret.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:sermon",
+     "scope": "span",
+     "quotes": [
+      "ובזה נראה כמה קשה היא המחלוקת",
+      "שיקח מוסר כל אדם להיות זהיר ברוחו"
+     ],
+     "confidence": 1,
+     "why": "A moralizing frame closes the story.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "genealogical vs spiritual descent / legitimacy of succession from the Besht",
+    "burning of manuscripts",
+    "moral lesson against controversy (machloket)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 29,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0188"
+}

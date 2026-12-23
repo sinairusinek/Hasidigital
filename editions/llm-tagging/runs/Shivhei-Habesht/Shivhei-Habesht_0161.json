@@ -1,0 +1,152 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about R. Moshe, the cantor of the Medzhybizh beit midrash, who interrupted the Rosh Hashana Amidah with an unconscious rebuke and later remembered nothing; it ends with a comparison to the Besht.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר' יעקיל דק\"ק מעזיבוז ע\"ה",
+   "end_quote": "שיוכל להיות כן",
+   "hasidic": true,
+   "summary_en": "On Rosh Hashana, R. Moshe, the cantor of the Medzhybizh beit midrash, interrupts the loud Amidah to rebuke the prayer-leader who swapped turns with him, moving the congregation to tears and angering the scholars; afterwards he remembers nothing, and the narrator believes it only because of a similar report about the Besht.",
+   "tags": [
+    {
+     "tag": "times:holidays",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Rosh Hashana setting, including Tashlikh",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ובתוך התפילה של ש\"ע בקול רם",
+      "וחזר לתפילתו"
+     ],
+     "confidence": 3,
+     "why": "Leading the Amidah is the central action",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "נתנו תפילה בר\"ה בבהמ\"ד"
+     ],
+     "confidence": 3,
+     "why": "Setting is the beit midrash",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "ולא הי' יודע מאומה מזה ולא זכר שום דבר"
+     ],
+     "confidence": 2,
+     "why": "An unconscious, rapt state during prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:devekut",
+     "scope": "span",
+     "quotes": [
+      "ולא הי' יודע מאומה מזה ולא זכר שום דבר"
+     ],
+     "confidence": 2,
+     "why": "Loss of self-awareness in prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ואמר דברי מוסר לערך חצי שעה"
+     ],
+     "confidence": 2,
+     "why": "A moral rebuke delivered mid-prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והלומדים והלימדים חרו אפם עליו"
+     ],
+     "confidence": 3,
+     "why": "The scholars are angry at the interruption",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "האיך העמדתני כמטרה לחץ",
+      "חרו אפם עליו על שהפסיק בתפלתו"
+     ],
+     "confidence": 2,
+     "why": "Tension with the prayer-leader and with the scholars",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "על שהפסיק בתפלתו בש\"ע"
+     ],
+     "confidence": 2,
+     "why": "Interrupting the Amidah is a halakhic violation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "על שהפסיק בתפלתו בש\"ע"
+     ],
+     "confidence": 1,
+     "why": "Breaking the prohibition on interruption",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר' יעקיל דק\"ק מעזיבוז",
+      "ואמר לי ר׳ יעקיל לא הייתי מאמין"
+     ],
+     "confidence": 2,
+     "why": "Framed as an oral report from a named informant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "האיך העמדתני כמטרה לחץ"
+     ],
+     "confidence": 1,
+     "why": "Possibly a supernatural sense of the swap's motive",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "unconscious speech or trance during prayer",
+    "the role of the cantor (shaliach tzibbur)",
+    "the narrator's skepticism and credibility"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0161"
+}

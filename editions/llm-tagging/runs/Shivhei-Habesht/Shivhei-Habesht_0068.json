@@ -1,0 +1,90 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: because of his devekut the Besht could not speak with people, and his famous teacher taught him to recite certain Psalms daily, after which he could speak without losing devekut.",
+  "boundary_note": "Text contains print page-number and running-head noise ('67 68 אומר שבחי הבעש״ט טו 69') mid-sentence."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דק\"ק פולנאי שהבעש״ט",
+   "end_quote": "בכל יום אותן הקאפיטלעך תהילים",
+   "hasidic": true,
+   "summary_en": "As told by the rabbi of Polonne: the Besht's devekut kept him from speaking normally with people, until his well-known master taught him to recite Psalm 119 and other Psalms daily, so he could talk with people while keeping his devekut, and he went on reciting them every day.",
+   "tags": [
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "לא הי׳ יכול לדבר עם בני אדם מחמת דביקותו",
+      "ולא נתבטל דביקותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht's absorption in God is the problem the story addresses.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:devekut",
+     "scope": "span",
+     "quotes": [
+      "לא הי׳ יכול לדבר עם בני אדם מחמת דביקותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht's mystical cleaving is depicted as a state he experiences.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:recitation_of_psalms",
+     "scope": "span",
+     "quotes": [
+      "שיאמר בכל יום קאפיטיל אשרי תמימי דרך",
+      "בכל יום אותן הקאפיטלעך תהילים"
+     ],
+     "confidence": 3,
+     "why": "Daily recitation of set Psalm chapters is the remedy, and he kept the practice.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ולמד אותו רבו שלו הידוע"
+     ],
+     "confidence": 1,
+     "why": "His 'well-known master' is traditionally the heavenly teacher Ahijah the Shilonite.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ולמד אותו רבו שלו הידוע"
+     ],
+     "confidence": 1,
+     "why": "The teacher-disciple instruction drives the plot, though the master is not a Hasidic rebbe.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story illustrates the intensity of the Besht's devekut.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "balancing devekut with ordinary social interaction (speaking with people)",
+    "the Besht's heavenly teacher (Ahijah the Shilonite)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0068"
+}

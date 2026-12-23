@@ -1,0 +1,241 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: R. Aaron of Karlin, sent by the Maggid of Mezeritch, exposes an adulterous scribe and arranges divorces in a town with the help of R. Menahem Mendel before the local lord.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב המגיד הגדול ממעזריטש צוה פעם",
+   "end_quote": "ונתן להם תקיפות גדולות",
+   "hasidic": true,
+   "summary_en": "Sent by the Maggid to a certain town, R. Aaron of Karlin forgets his tefillin. When he buys a new pair from the local scribe, he perceives that the scribe committed adultery. This uncovers widespread adultery requiring over a hundred divorces. The Maggid foresees an informer plot and sends R. Menahem Mendel, who speaks Polish, along with white Sabbath clothes. The lord receives them graciously and forces the sinners to confess and divorce.",
+   "tags": [
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "צוה פעם א' לתלמידו הקדוש מ׳ אהרן קארלינר"
+     ],
+     "confidence": 3,
+     "why": "The Maggid sends his disciple and guides him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "שכח כיס הטלית והתפילין",
+      "בעצמו הלך להסופר לקנות תפילין"
+     ],
+     "confidence": 3,
+     "why": "Buying tefillin sets off the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "ויהי כאשר נתן הסופר התפילין לידו"
+     ],
+     "confidence": 3,
+     "why": "The sinning scribe",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אתמול בא על א\"א והיום מוכר תפילין",
+      "שרבינו רואה בעין השכל"
+     ],
+     "confidence": 3,
+     "why": "Supernatural knowledge of the sin and of the informers' plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "אתמול בא על א\"א",
+      "ובפרט בעניני ניאוף"
+     ],
+     "confidence": 3,
+     "why": "Adultery is central",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:divorce",
+     "scope": "span",
+     "quotes": [
+      "נצרך ליותר ממאה גיטין",
+      "וצוה השר עליהם לעשות גירושין"
+     ],
+     "confidence": 3,
+     "why": "Mass divorces",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "רשע תן תודה. והודה על חטאו"
+     ],
+     "confidence": 2,
+     "why": "Confession of sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ובענין א׳ היה לו שאלה ולא ידע מה לעשות",
+      "והאיך הוא הלכה למעשה"
+     ],
+     "confidence": 3,
+     "why": "A halakhic question about the divorces is decided",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "תקחו עמכם בגדי לבן על שבת",
+      "לבושים בבגדי לבן מצאו חן בעיניו"
+     ],
+     "confidence": 3,
+     "why": "White garments win the lord's favor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "והלשינו לשר העיר",
+      "ויהי כבואם אל השר"
+     ],
+     "confidence": 3,
+     "why": "Dealings with the town lord",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "העמיד השר שומרים שיביאו אותם תיכף להשר"
+     ],
+     "confidence": 2,
+     "why": "The lord as local authority",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "יסע עמך הרב מ' מנחם מענדיל שהוא יודע לדבר בלשון פוליש"
+     ],
+     "confidence": 2,
+     "why": "The Maggid's foresight shields them from the informers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "הרשעים נתחרטו על הודאתן והלשינו לשר העיר"
+     ],
+     "confidence": 3,
+     "why": "Conflict with the informing sinners",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_sinners",
+     "scope": "span",
+     "quotes": [
+      "הרעיש הרב מוהר\"א עליהם בקול רעש ורגז"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik confronts the sinners",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שיסע דרך איזה קהילה ידוע",
+      "והנה בנסיעת' אמר הרב מוהר״מ"
+     ],
+     "confidence": 3,
+     "why": "The plot turns on the mission journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והוכרח לשוב להרב הגדול מוהר\"ד"
+     ],
+     "confidence": 2,
+     "why": "Returns to the master with a question",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "בקול רעש ורגז"
+     ],
+     "confidence": 2,
+     "why": "Heated rebuke",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אין זה אלא שרבינו רואה בעין השכל",
+      "וכך הוה שבביאתם לעיר"
+     ],
+     "confidence": 2,
+     "why": "The Maggid's foresight comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "כמה וכמה אנשים ונשים",
+      "וצריכין כמה נשים להתגרש"
+     ],
+     "confidence": 2,
+     "why": "Women are referred to collectively but do not act",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "בגדי לבן על שבת"
+     ],
+     "confidence": 1,
+     "why": "Sabbath garments only; not set on Shabbat",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "informing (malshinut) to non-Jewish authorities",
+    "communal moral purge / sexual sin of a whole town",
+    "knowing a person's sin from objects he handled (tefillin)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 30,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0144"
+}

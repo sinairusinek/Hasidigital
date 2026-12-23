@@ -1,0 +1,159 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: R. Ze'ev, the local rabbi, doubts the Besht's long prayer, lifts his tallit, faints at the sight and becomes his follower.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בימים האלה היה שם ת\"ח גדול",
+   "end_quote": "זכותו יגן עלינו ועל כל ישראל אמן",
+   "hasidic": true,
+   "summary_en": "The skeptical rabbi R. Ze'ev resents the Besht's four-hour Amidah on Friday afternoon. He lifts the Besht's tallit, sees his corpse-like face, faints and falls ill for three months, and afterwards submits to the Besht.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "A skeptical rabbi becomes the Besht's follower.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "הוא היה חוקר אחרי דרכי הבעש\"ט ז\"ל"
+     ],
+     "confidence": 3,
+     "why": "A non-Hasidic rabbi investigates the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "היה מאריך בתפלה שמונה עשרה כארבע שעות"
+     ],
+     "confidence": 3,
+     "why": "The Besht's prolonged Amidah is the core of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "ראהו כמת אשר נשמה אין בו"
+     ],
+     "confidence": 3,
+     "why": "The Besht is shown absorbed in prayer, as if lifeless.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:devekut",
+     "scope": "span",
+     "quotes": [
+      "גם כל גופו עמד כגולם בלי שום תנועה"
+     ],
+     "confidence": 2,
+     "why": "His state during prayer is mystical communion.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ויהי בערב שבת קודש בתפלת המנחה"
+     ],
+     "confidence": 3,
+     "why": "The event happens on Friday afternoon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ויחר מאוד להרב מוה' זאב הנ\"ל"
+     ],
+     "confidence": 3,
+     "why": "The rabbi is angry at the long prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "על כן נפל עליו פחד גדול מאוד ונתעלף"
+     ],
+     "confidence": 3,
+     "why": "The rabbi is terrified by the sight.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "כי איש אלהים נורא מאוד הבעש\"ט"
+     ],
+     "confidence": 3,
+     "why": "He comes to hold the Besht in awe.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ויחלה כשלש חדשים"
+     ],
+     "confidence": 2,
+     "why": "His illness reads as a consequence of intruding on the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ויאמר מי יודע מה זה עושה עתה"
+     ],
+     "confidence": 2,
+     "why": "The rabbi suspects and opposes the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומאז קיבל עליו לשמוע בקולו"
+     ],
+     "confidence": 2,
+     "why": "He belatedly recognizes the Besht's holiness.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "kabbalah:kabbalistic_terms_kavvanot",
+     "scope": "span",
+     "quotes": [
+      "הוא תקון הנשמות איילין אזלין ואילין נחתין"
+     ],
+     "confidence": 1,
+     "why": "The prayer is framed with a kabbalistic rationale about repairing souls.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "fainting / loss of consciousness at the sight of a tzaddik",
+    "the transfigured face of the tzaddik in prayer",
+    "uncovering the tallit (intruding on a tzaddik's privacy)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0007"
+}

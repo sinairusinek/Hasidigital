@@ -1,0 +1,121 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a nobleman who hates the Besht and vows to shoot him fails to see him, though the Besht passes right before him, and is then appeased.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהילתינו שפריץ א׳ הי׳",
+   "end_quote": "כשרוצה אין רואין אותו אפייס אותו",
+   "hasidic": true,
+   "summary_en": "A hostile nobleman vowed to shoot the Besht. The Besht walked with the commissar at a fortress and entered the house where the nobleman was, yet the nobleman did not see him. Realizing the Besht can make himself invisible at will, the nobleman resolved to appease him.",
+   "tags": [
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "שפריץ א׳ הי׳ שונא לבעש״ט",
+      "והי׳ הולך ובא בחצר המבצר עם הקאמיסאר"
+     ],
+     "confidence": 3,
+     "why": "nobleman and commissar",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ואמר כשיראה את הבע״שט יהרוג אותו בקנה שרפה"
+     ],
+     "confidence": 3,
+     "why": "the nobleman's hostility and threat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונכנס גם הבעש״ט לבית ונפטר מהקאמיסער",
+      "ואמר אני לא ראיתיו"
+     ],
+     "confidence": 2,
+     "why": "the Besht passed unseen by the nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the Besht is shielded from the murderous noble",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "כשרוצה אין רואין אותו"
+     ],
+     "confidence": 2,
+     "why": "invisibility protects him from the threat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "כיוון שהוא איש כזה כשרוצה אין רואין אותו אפייס אותו"
+     ],
+     "confidence": 3,
+     "why": "the noble afterwards realizes the Besht's power",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "האדון הנ\"ל רגז מאד על הבעש״ט",
+      "מהבע״שט ורגז עליו ואמר כנ\"ל"
+     ],
+     "confidence": 3,
+     "why": "the noble's rage",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "span",
+     "quotes": [
+      "אפייס אותו"
+     ],
+     "confidence": 1,
+     "why": "the hostile noble decides to reconcile",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "כשרוצה אין רואין אותו אפייס אותו"
+     ],
+     "confidence": 1,
+     "why": "the change in the noble's attitude is implied by fear",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "invisibility of the tzaddik",
+    "oral transmission chain (heard from the local rabbi)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0142"
+}

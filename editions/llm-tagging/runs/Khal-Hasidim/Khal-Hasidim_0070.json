@@ -1,0 +1,260 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: R. Aharon, the Besht's brother-in-law, is attacked by an opponent of the Hasidim, R. Gershon excommunicates the man, and dream appearances after R. Aharon's death follow.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ושמעתי מהרב דקהלתינו שהיה בקוטעב איש",
+   "end_quote": "איך היו חלומותיהם מבוררים וברורים",
+   "hasidic": true,
+   "summary_en": "An opponent of the Hasidim in Kuty pulls R. Aharon's beard and dies after R. Gershon excommunicates him; after R. Aharon's death a husk (kelipah) in his likeness appears to R. Gershon, who spits it away, and the true R. Aharon then appears in a dream to R. Leib the Mokhiah of Polonne. He describes the opponent's heavenly lawsuit, which the hidden beard-hairs win; tells of his lonely Sabbath in the lower Garden of Eden; and reveals two thalers hidden for his poor widow, which are then found together with the hairs.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "ראה אותו ר' גרשון אחיו בחלום תוך שבע׳",
+      "וכשניעור משנתו הלך בבוקר לאלמנה"
+     ],
+     "confidence": 3,
+     "why": "the plot is carried by dream appearances",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "והיה מדבר תמיד נגד החברה של חסידים"
+     ],
+     "confidence": 3,
+     "why": "an opponent of the Hasidim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "וקפץ האיש הלז ותלשו בזקנו של הר׳ אהרן"
+     ],
+     "confidence": 3,
+     "why": "a physical clash",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:excommunication",
+     "scope": "span",
+     "quotes": [
+      "ועמד הר׳ גרשון אחיו והחרים אותו"
+     ],
+     "confidence": 3,
+     "why": "herem imposed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ובימים מועטים מת האיש ההוא",
+      "שגרשו אותו מג\"ע לגיהנם"
+     ],
+     "confidence": 3,
+     "why": "the opponent dies, then is expelled to Gehinnom",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ובימים מועטים מת האיש ההוא",
+      "ואחר כמה שנים מת רבי אהרן"
+     ],
+     "confidence": 3,
+     "why": "two deaths",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "הכיר בו שהוא קליפה רגז עליו"
+     ],
+     "confidence": 2,
+     "why": "a husk (kelipah) impersonates the dead man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "רגז עליו ואמר רשע איך מלאך"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon's anger at the husk",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שאל מה זה שנתלבש קליפה בדמות שלך"
+     ],
+     "confidence": 3,
+     "why": "conversation with a dead man's soul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "ר' ליב מוכיח מפולנאי"
+     ],
+     "confidence": 2,
+     "why": "a mokhiah (preacher) figure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "כי ג\"ע התחתון קצת מגושם",
+      "אני אתבע אותך לב״ד של מעלה"
+     ],
+     "confidence": 3,
+     "why": "Garden of Eden and the heavenly court as settings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:hell",
+     "scope": "span",
+     "quotes": [
+      "שגרשו אותו מג\"ע לגיהנם"
+     ],
+     "confidence": 1,
+     "why": "Gehinnom only as a destination",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ופחדתי ופחדי מאוד ולקחתי השערות"
+     ],
+     "confidence": 3,
+     "why": "fear of the heavenly trial",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "וכשבא ע\"ש הלכתי לבה״כ",
+      "וקודם קבלת שבת יצא כרוז"
+     ],
+     "confidence": 3,
+     "why": "the Sabbath in Eden",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפללתי תפלת מנחה וקודם קבלת שבת",
+      "ואמרתי לכו נרננה"
+     ],
+     "confidence": 3,
+     "why": "liturgy recited",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "והיה לי צער גדול מזה כל השבת"
+     ],
+     "confidence": 2,
+     "why": "sorrow at being left alone",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "עזבת את אשתך עניה גדולה ולא הנחת"
+     ],
+     "confidence": 2,
+     "why": "providing for the poor widow",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הר׳ אהרן גיסו של הבעש״ט",
+      "ועמד הר׳ גרשון אחיו"
+     ],
+     "confidence": 3,
+     "why": "the Besht's brothers-in-law and R. Aharon's widow",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "והיא השיבה בוודאי אין בתיבה מעות"
+     ],
+     "confidence": 3,
+     "why": "the widow acts and searches the chest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומזה תראה איך היו חלומותיהם מבוררים וברורים"
+     ],
+     "confidence": 2,
+     "why": "finding the money and hairs confirms the dream",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "והנחתי לפני הב\"ד וגרם לעצמו רעה"
+     ],
+     "confidence": 1,
+     "why": "heavenly court proceedings",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ושמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "framed as a tale heard from the local rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "dibbuk-like impersonation of the dead by a kelipah",
+    "afterlife lawsuit / heavenly trial",
+    "proof objects from a dream (hidden money, beard hairs)",
+    "reverence for a tsaddik's beard",
+    "the mourning week (shiva) as a time of apparitions"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 29,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0070"
+}

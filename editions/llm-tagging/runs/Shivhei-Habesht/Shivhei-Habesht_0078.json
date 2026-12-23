@@ -1,0 +1,119 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht meets R. Leib on the day of his death, hints that he should hurry, and R. Leib spends the day hearing Kedushah and Barkhu in every synagogue before dying.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ושמעתי מהרב שאמר על ר׳ ליב",
+   "end_quote": "ובו ביום מת ונפטר מן העולם",
+   "hasidic": true,
+   "summary_en": "R. Leib, who reckoned his deeds every day and night, meets the Besht after immersing on the day of his death; the Besht tells him to hurry and do his deeds, so he rides from synagogue to synagogue to hear Kedushah and Barkhu, and dies that same day.",
+   "tags": [
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "וביום שנפטר הלך למקוה"
+     ],
+     "confidence": 3,
+     "why": "he goes to the mikveh on the day of his death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "ובצאתו מן המרחץ פגע בבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "the meeting with the Besht happens as he leaves the bath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אמר לו מהר ועשה מעשיך"
+     ],
+     "confidence": 2,
+     "why": "the Besht knows that R. Leib's death is near",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אמר לו מהר ועשה מעשיך",
+      "ובו ביום מת ונפטר מן העולם"
+     ],
+     "confidence": 2,
+     "why": "the Besht's implied prediction of death comes true that day",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the story's arc is the Besht's hint and its fulfilment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ובו ביום מת ונפטר מן העולם"
+     ],
+     "confidence": 3,
+     "why": "R. Leib dies",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "לשמוע בכל בתי כנסיות קדושה וברכו"
+     ],
+     "confidence": 3,
+     "why": "he hears Kedushah and Barkhu in every synagogue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "שהיה מן מארי דחושבנא מכל היום שעושה"
+     ],
+     "confidence": 2,
+     "why": "his piety: a daily reckoning of his deeds",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ושמעתי מהרב שאמר על ר׳ ליב"
+     ],
+     "confidence": 1,
+     "why": "the tale is framed as heard from the rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "cheshbon ha-nefesh (nightly self-accounting of deeds)",
+    "preparing for one's death / the last day"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0078"
+}

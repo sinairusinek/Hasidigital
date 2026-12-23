@@ -1,0 +1,91 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht comes to a town, sees that a poor teacher's house stands next to a church, and the church soon burns down and is never rebuilt.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר' מאיר מאופאליע שר׳ יוסף",
+   "end_quote": "לבנות שוב בית אחר במקום הזה",
+   "hasidic": true,
+   "summary_en": "The Besht visits the town of R. Yosef the teacher and sees his house beside a church; Yosef says he is too poor to move, and soon the church burns down and the town's lord forbids rebuilding it there.",
+   "tags": [
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולא איחר הדבר ונשרף בית ע\"א"
+     ],
+     "confidence": 2,
+     "why": "The church burns right after the Besht's visit, which the story implies is a wonder",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ״א בא הבעש״ט לעירו"
+     ],
+     "confidence": 2,
+     "why": "The Besht comes to the teacher's town and the story turns on his visit",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "והיה ביתו סמוך לבית ע״א",
+      "ולא הניח שר העיר לבנות שוב"
+     ],
+     "confidence": 2,
+     "why": "The plot turns on the church next door and on the non-Jewish lord who forbids rebuilding it",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ונשרף בית ע\"א ולא הניח שר העיר"
+     ],
+     "confidence": 1,
+     "why": "The teacher is implicitly freed from living beside idolatry",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "ולא הניח שר העיר לבנות שוב"
+     ],
+     "confidence": 1,
+     "why": "The town's lord makes the decision not to allow rebuilding",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר' מאיר מאופאליע"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as oral transmission from a named informant",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "living near a church or idolatry as spiritual danger",
+    "a teacher (melamed) as a character"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0042"
+}

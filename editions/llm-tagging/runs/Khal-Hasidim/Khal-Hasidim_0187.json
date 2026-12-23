@@ -1,0 +1,238 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the rabbi (Shneur Zalman of Liadi), who rewards the woman Vitel for her help during his Petersburg imprisonment by healing her daughter and giving her husband business advice, which he ignores.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "והנה מדי עבר הרב לטולטשין נזקק",
+   "end_quote": "לא הי' דרכו להשתמש במופתים כלל",
+   "hasidic": true,
+   "summary_en": "Vitel, a postal-letter woman who had helped the hasidim intercept and safeguard letters during the rabbi's first imprisonment in Petersburg, later reaches him on his way to Tulchin. He heals her gravely injured daughter and tells her husband, a cattle dealer, to stop trading in oxen. The husband, a follower of R. Baruch, ignores him and suffers ups and downs and fires all his life.",
+   "tags": [
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "עד בואך לביתך תתרפא בתך",
+      "ראתה את בתה בריאה וחזקה כי נתרפאה שברה"
+     ],
+     "confidence": 3,
+     "why": "The daughter, given up by the doctors, is healed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונתיאשו ממנה כל הרופאים",
+      "לא הי' דרכו להשתמש במופתים כלל"
+     ],
+     "confidence": 3,
+     "why": "A wondrous cure, explicitly called a mofet.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "עד בואך לביתך תתרפא בתך",
+      "וכן היה כי כאשר באה לביתה"
+     ],
+     "confidence": 3,
+     "why": "The rabbi predicts the cure and it comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:business_advice",
+     "scope": "span",
+     "quotes": [
+      "לא יסחור עוד עם שוורים"
+     ],
+     "confidence": 3,
+     "why": "The rabbi tells the husband to give up trading in oxen.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "ולא רצה לשמוע להרב"
+     ],
+     "confidence": 3,
+     "why": "The husband ignores the rabbi's instruction.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "הי' עולה ויורד כל ימי חייו",
+      "נשרף כל אשר לו"
+     ],
+     "confidence": 2,
+     "why": "His losses follow from disobeying the rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "היתה שמה אשה אחת שמה ווייטיל",
+      "היא דפקה בדלתו לאמר הושיעה אדוני"
+     ],
+     "confidence": 3,
+     "why": "Vitel acts throughout the story with her own agency.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והיה לה אב זקן בפעטערסבורג שמו ר' חיים"
+     ],
+     "confidence": 1,
+     "why": "Family members appear, but they are the woman's family, not the tzaddik's; borderline at most.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "בעת אשר ישב הרב במאסר בפעטערסבורג",
+      "כאשר יצא הרב ממאסרו"
+     ],
+     "confidence": 3,
+     "why": "The setting is the rabbi's imprisonment by the state and the use of the state post.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "ישב הרב במאסר בפעטערסבורג פעם הראשון"
+     ],
+     "confidence": 3,
+     "why": "The rabbi's first Petersburg imprisonment is a historical event.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "להוציאני ממאסרי"
+     ],
+     "confidence": 2,
+     "why": "The hasidim's efforts, including bribery, help free the imprisoned rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "כי לא יראו צד המנגדים את המכתבים"
+     ],
+     "confidence": 3,
+     "why": "Rivalry with the mitnagdim over the letters.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "כי לא יראו צד המנגדים את המכתבים"
+     ],
+     "confidence": 2,
+     "why": "Hasidim and mitnagdim are in conflict during the imprisonment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_conflict_between_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "הי' ממקורביו של הר\"ר ברוך"
+     ],
+     "confidence": 1,
+     "why": "The husband's loyalty to R. Baruch, the rabbi's rival, explains his refusal; the rivalry is only implied.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "אמר בדרך הלצה חיים ויטיל הועילו"
+     ],
+     "confidence": 3,
+     "why": "The rabbi makes a witty remark playing on the names Haim and Vitel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "מדי עבר הרב לטולטשין",
+      "כאשר בא הרב לעיר ההוא"
+     ],
+     "confidence": 3,
+     "why": "The encounter happens at a stop on the rabbi's journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "לא הניחוה שומרי הפתח להכנס אליו",
+      "וציוה להכניסה"
+     ],
+     "confidence": 3,
+     "why": "The scene shows crowds, door-keepers, an audience and written petitions.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "צריך לשני פיתקות"
+     ],
+     "confidence": 1,
+     "why": "Petitions to the tzaddik and his intercessory power.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The plot turns on predictions that come true, both the cure and the husband's fate.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "וזה הי׳ חידוש גדול בעיני כל אשר הכירו את הרב"
+     ],
+     "confidence": 1,
+     "why": "Onlookers marvel afterwards; a weak case of recognition.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "gratitude / repaying a kindness (טובה תחת טובה)",
+    "intercepting letters through the postal service",
+    "kvitl (written petition) practice",
+    "tzaddik's reluctance to perform miracles"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 27,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0187"
+}

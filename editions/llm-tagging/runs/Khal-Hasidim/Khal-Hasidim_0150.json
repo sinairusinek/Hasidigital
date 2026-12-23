@@ -1,0 +1,259 @@
+{
+ "unit": {
+  "kind": "several_stories",
+  "why": "The division holds two narratives. The first is R. Yitzhak Drobitzer's curse on the tax-farmer's wife, his fulfilled prediction about the tax-farmer's coffin and the dispute that followed. The second is a separate anecdote about lightning killing two men in the synagogue, which he explains as punishment for dispute and for a false oath.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב הקדוש האלקי מופת דורו ופלאו",
+   "end_quote": "כי אש אוכלה הוא והשלים עמו",
+   "hasidic": true,
+   "summary_en": "While maggid in Horochow, R. Yitzhak Drobitzer curses a tax-farmer's wife who would not return a poor butcher's pledged bedding, and her child dies. He then predicts that he will re-enter the town as the tax-farmer's coffin is carried out, which comes true; everyone who opposes him in the ensuing dispute dies, and R. Ezekiel Landau is warned to make peace with him.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "כי שם הי׳ מגיד לר׳ יוזפא",
+      "ואמרה התמנת מגיד אחד וקילל אותי"
+     ],
+     "confidence": 3,
+     "why": "the protagonist serves as a maggid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "וקילל ר׳ יצחק אותה ומת אצלה תיכף תינוק",
+      "וכל מי שנגע בהמגיד לא חי'"
+     ],
+     "confidence": 3,
+     "why": "the curse kills the child; his opponents die",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אני אבוא לק' הנ׳ בעת שישאו מטתך לקראתי"
+     ],
+     "confidence": 3,
+     "why": "he predicts the tax-farmer's death and it comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the fulfilled prediction is the story's central arc",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "עד שנתגדל המחלוקת",
+      "הי׳ ג\"כ בבעלי מחלוקות"
+     ],
+     "confidence": 3,
+     "why": "a communal dispute against the maggid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ומת אצלה תיכף תינוק",
+      "נשאו את הבע״ט במטה בשער"
+     ],
+     "confidence": 3,
+     "why": "the child and the tax-farmer die",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "מחמת שהיו יראים מן המגיד"
+     ],
+     "confidence": 2,
+     "why": "the townspeople fear the maggid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "וצוה להחזיר המשכנות ולא שמעה אליו"
+     ],
+     "confidence": 3,
+     "why": "she refuses the tzaddik's order",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ובא אשת הקצב להר׳ יצחק הנ\"ל בקובלנא רבה",
+      "אשת הבעל טאקסע את הקצב"
+     ],
+     "confidence": 3,
+     "why": "two women act in the plot: the butcher's wife complains, the tax-farmer's wife refuses",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "ובא אשת הקצב להר׳ יצחק הנ\"ל בקובלנא רבה"
+     ],
+     "confidence": 2,
+     "why": "the women's actions set the plot going",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "הגאון האמיתי ר׳ אציקיל אשר נעשה אב\"ד"
+     ],
+     "confidence": 1,
+     "why": "dispute with communal and rabbinic figures outside Hasidism",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולא יכלו לצאת עם המת והצרכו"
+     ],
+     "confidence": 1,
+     "why": "the funeral procession is blocked at the gate",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the tzaddik's curse",
+    "communal tax-farming (taksa)",
+    "pawning a poor man's goods"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  },
+  {
+   "k": 2,
+   "start_quote": "פ״א הי' רעם גדול והכה בבה\"כ",
+   "end_quote": "ומצאו בידו ג׳ אדומים הנ\"ל",
+   "hasidic": true,
+   "summary_en": "Lightning strikes the synagogue during the afternoon prayer and kills two men. Accused of killing them, the maggid explains that one died for taking part in the dispute and the other for a false oath over three gold coins, which are then found in his hand.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "זה שבכותל מזרח נהרג ע\"י מחלוקת"
+     ],
+     "confidence": 3,
+     "why": "heavenly punishment by lightning",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "והרג שני אנשים אחד בכותל מזרח"
+     ],
+     "confidence": 3,
+     "why": "two men are killed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "וזה שבעזרה נהרג ע\"י שבועת שוא"
+     ],
+     "confidence": 3,
+     "why": "he knows the hidden sin of the dead man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "נהרג ע\"י שבועת שוא שנשבע בק׳ באר"
+     ],
+     "confidence": 3,
+     "why": "a false oath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "שבועת שוא שנשבע בק׳ באר עבור ג׳ אדומים"
+     ],
+     "confidence": 2,
+     "why": "violation of the prohibition on false oaths",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "נהרג ע\"י מחלוקת"
+     ],
+     "confidence": 2,
+     "why": "punishment for taking part in the dispute",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "בשעת תפילת המנחה"
+     ],
+     "confidence": 2,
+     "why": "the strike happens during prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "הי' רעם גדול והכה בבה\"כ"
+     ],
+     "confidence": 2,
+     "why": "a punitive supernatural strike",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומצאו בידו ג׳ אדומים הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "the coins reveal the man's sin after his death",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "lightning or thunder as divine punishment",
+    "synagogue as setting"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 25,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0150"
+}

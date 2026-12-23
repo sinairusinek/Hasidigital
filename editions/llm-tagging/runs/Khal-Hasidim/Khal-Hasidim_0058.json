@@ -1,0 +1,91 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht's devekut kept him from speaking with people until his teacher prescribed daily Psalms, after which he could speak without losing it.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דק\"ק פולנאי שהבעש״ט",
+   "end_quote": "והיה אומר בכל יום אותן הקפיטליך תהלים",
+   "hasidic": true,
+   "summary_en": "The rabbi of Polonne reports that the Besht's devekut was so deep that he could not converse properly with people, until his teacher told him to recite 'Ashrei temimei derekh' and other chosen Psalms daily, after which he could speak with people without losing his devekut.",
+   "tags": [
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "לא היה יכול לדבר עם בני אדם מחמת דביקותו",
+      "ולא נתבטל דביקותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht's absorption in God is the problem the story addresses",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:devekut",
+     "scope": "span",
+     "quotes": [
+      "לא היה יכול לדבר עם בני אדם מחמת דביקותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht's state of mystical cleaving is shown",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:recitation_of_psalms",
+     "scope": "span",
+     "quotes": [
+      "שיאמר בכל יום קפיטיל אשרי תמימי דרך",
+      "והיה אומר בכל יום אותן הקפיטליך תהלים"
+     ],
+     "confidence": 3,
+     "why": "He is prescribed daily Psalms and keeps saying them",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ולמד אותו רבו שלו הידוע"
+     ],
+     "confidence": 2,
+     "why": "The Besht's own teacher instructs him. The teacher is unnamed and is not a Hasidic rebbe.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "והראה לו חכמה"
+     ],
+     "confidence": 1,
+     "why": "The teacher shows him a hidden wisdom. This is only implied.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The story illustrates the depth of the Besht's devekut",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Balancing devekut with ordinary social speech",
+    "The Besht's mysterious teacher",
+    "Transmission chain (heard from the rabbi of Polonne)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0058"
+}

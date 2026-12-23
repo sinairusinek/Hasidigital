@@ -101,8 +101,15 @@ if __name__ == "__main__":
     if "--embed-only" in sys.argv:
         sys.exit()
     texts = {}
-    for fn in HERE.glob("sample*.tsv"):          # every sample run so far (pilot, rounds)
-        texts.update({r["story_id"]: r["text"] for r in csv.DictReader(open(fn), delimiter="\t")})
+    # Every sample run so far (pilot, rounds) plus the current MOTIF_SAMPLE, which may
+    # live outside HERE: this step judges all cached stories, not just the current sample.
+    for fn in list(HERE.glob("sample*.tsv")) + [SAMPLE_TSV]:
+        if fn.exists():
+            texts.update({r["story_id"]: r["text"] for r in csv.DictReader(open(fn), delimiter="\t")})
+    missing = sorted(set(sls) - set(texts))
+    if missing:
+        sys.exit(f"No story text for {len(missing)} shortlisted story(ies): {', '.join(missing)}.\n"
+                 f"Point MOTIF_SAMPLE at the TSV holding them, or drop a sample*.tsv in {HERE}.")
     with ThreadPoolExecutor(3) as ex:
         for sid, msg in ex.map(judge, [(s, c, texts[s]) for s, c in sls.items()]):
             print(sid, msg, flush=True)

@@ -1,0 +1,109 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote, heard from the rabbi of Polonne: on a trip to the noble of Rashkov the tzaddik prays on the road and 'clothes' his personal need as the Shekhinah's need, then comments humbly on it.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דק\"ק פולנאי שפ\"א נסע",
+   "end_quote": "שעכשיו אין אני במדרגה זו",
+   "hasidic": true,
+   "summary_en": "Travelling to the noble of Rashkov on some business, the tzaddik prays on the road; at 'Vehu Raḥum' he clothes his own need as if the Shekhinah were praying for the analogous need before God; afterwards he humbly says he tells this only because he knows he is no longer at that level.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפלל בדרך וכשהגיע לתפלת והוא רחום"
+     ],
+     "confidence": 3,
+     "why": "Prayer on the road is the core event.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "ואמר בגודל ענותנותו לא הייתי אומר דבר זה"
+     ],
+     "confidence": 3,
+     "why": "His humility is stated explicitly.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "נסע אל השר דק\"ק ראשקוב לאיזה הצטרכות"
+     ],
+     "confidence": 2,
+     "why": "The journey is to a (non-Jewish) noble on some business.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "נסע אל השר דק\"ק ראשקוב",
+      "ואחר התפילה חזר לביתו"
+     ],
+     "confidence": 2,
+     "why": "The prayer takes place during the tzaddik's own journey.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "והלביש הצטרכותו כאילו שכינה מתפלל'"
+     ],
+     "confidence": 2,
+     "why": "A contemplative mystical intention in prayer, framing his need as the Shekhinah's.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "kabbalah:kabbalistic_terms_kavvanot",
+     "scope": "span",
+     "quotes": [
+      "כאילו שכינה מתפלל' דוגמא צורך זו לפני אלהי ישראל"
+     ],
+     "confidence": 1,
+     "why": "A kabbalistic intention about the Shekhinah, though not a formal Lurianic kavvanah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The tale shows his spiritual level and closes on his humility.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דק\"ק פולנאי"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as transmitted by a named rabbi.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Praying for personal needs by 'clothing' them as needs of the Shekhinah (raising the individual need to its divine root)",
+    "Decline of spiritual level (no longer at that madregah)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0104"
+}

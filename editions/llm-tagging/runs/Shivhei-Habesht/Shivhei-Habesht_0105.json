@@ -1,0 +1,130 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht grieves, his disciples think it is over his wife's death, and he explains that he had hoped to ascend in a storm like Elijah.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו ששמע מר׳ יוסף",
+   "end_quote": "אי אפשר וע\"ז אני מצטער:",
+   "hasidic": true,
+   "summary_en": "After his wife's death the Besht grieves greatly; his disciples assume it is for her, but he explains he grieves because, now that he is 'half a body', he can no longer ascend bodily in a storm like Elijah and his mind must rest in the earth.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:elijah_the_prophet",
+     "scope": "span",
+     "quotes": [
+      "לעלות בסערה כמו אליהו ז\"ל"
+     ],
+     "confidence": 1,
+     "why": "Elijah is invoked only as the model for the hoped-for ascent; he does not appear as a character",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שהוא מצטער על פטירת אשתו"
+     ],
+     "confidence": 2,
+     "why": "the Besht's wife, whose death is the background",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "והי׳ מצטער ע\"ז בצער גדול"
+     ],
+     "confidence": 3,
+     "why": "the Besht's grief is the subject",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "פטירת אשתו"
+     ],
+     "confidence": 2,
+     "why": "the wife's death is the event behind the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "ועכשיו שאני פלג גוף אי אפשר"
+     ],
+     "confidence": 2,
+     "why": "husband and wife as one body; the loss of his 'half' changes his fate",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "וסברו ב\"ג שהוא מצטער",
+      "ושאלו אותו כי ידעו שאין זה מידתו"
+     ],
+     "confidence": 2,
+     "why": "the disciples question the master and he explains himself",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "והשיב שמצטער על אלו מוחין"
+     ],
+     "confidence": 2,
+     "why": "the true reason for his grief is revealed, correcting the disciples' assumption",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "מוחין שמוכרחים לנוח באדמה"
+     ],
+     "confidence": 1,
+     "why": "bodily ascent versus burial; borderline",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "פטירת אשתו"
+     ],
+     "confidence": 3,
+     "why": "the wife is referred to but does not act",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "shows the Besht's exalted spiritual level; borderline",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "bodily ascent to heaven without death (עלייה בסערה)",
+    "husband and wife as two halves of one body (פלג גוף)",
+    "the tzaddik's own mortality and burial"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0105"
+}

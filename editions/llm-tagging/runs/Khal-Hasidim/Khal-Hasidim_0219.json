@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: after leaving Mezeritch, R. Israel wanders in disguise and is found hiding under an oven by R. Hayyim Haykel, who recognizes his greatness.",
+  "boundary_note": "Opens 'ואחרי אשר נסע ממעזריטש', so it may continue an earlier tale about R. Israel and R. Azriel, but it stands as a complete story."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ואחרי אשר נסע ממעזריטש הרב ר׳ ישראל",
+   "end_quote": "ונתפרסם בעולם ולימד דרכי ה' ברבים",
+   "hasidic": true,
+   "summary_en": "After leaving Mezeritch, R. Israel spends a year in self-imposed exile dressed as a pauper; at a village toll-keeper's house, R. Hayyim Haykel of Amdur smells a holy fragrance, finds him hiding under the oven, sees through his claim to be a tailor's son, and closets himself with him; afterwards R. Israel returns home and becomes a public leader.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "התפשט בבגדי עני והלך בגולה שנה תמימה",
+      "התחבא בחור אחת תחת התנור"
+     ],
+     "confidence": 3,
+     "why": "The tzaddik conceals himself and his identity.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The hidden tzaddik is uncovered by R. Haykel and then becomes famous.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "פה מריח ריח טוב מאוד",
+      "יחפשו נא אולי נחבא פה איש אחד"
+     ],
+     "confidence": 3,
+     "why": "R. Haykel senses the hidden tzaddik through a holy scent that others cannot perceive.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "אנכי בן חייט אשר נשארתי קטן מאבי"
+     ],
+     "confidence": 2,
+     "why": "R. Israel gives a false identity to stay hidden.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "התפשט בבגדי עני והלך בגולה"
+     ],
+     "confidence": 2,
+     "why": "Self-effacing concealment and wandering as a pauper.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "התפשט בבגדי עני"
+     ],
+     "confidence": 2,
+     "why": "Dressing as a pauper serves as a disguise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:asceticism",
+     "scope": "span",
+     "quotes": [
+      "והלך בגולה שנה תמימה"
+     ],
+     "confidence": 2,
+     "why": "A year of penitential exile is a form of austerity.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "והלך בגולה שנה תמימה",
+      "שם הכינו עצמם לביאת הרב הגדול"
+     ],
+     "confidence": 3,
+     "why": "Both tzaddikim are on the road, and the meeting happens at a lodging en route.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "עליך הכתוב אומר ישראל אשר בך אתפאר"
+     ],
+     "confidence": 2,
+     "why": "The supposed poor tailor is recognized as a great soul.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "וילכו יחדיו ויסגרו את עצמם בחדר אחד"
+     ],
+     "confidence": 2,
+     "why": "Two disciples of the Maggid meet and seclude themselves together.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "עליך הכתוב אומר ישראל אשר בך אתפאר"
+     ],
+     "confidence": 1,
+     "why": "R. Haykel applies a verse to R. Israel.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:inauguration",
+     "scope": "span",
+     "quotes": [
+      "והתנהג ברבנות ונתפרסם בעולם"
+     ],
+     "confidence": 1,
+     "why": "The story closes with R. Israel taking up leadership.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "אצל מוכסן א' בכפר"
+     ],
+     "confidence": 1,
+     "why": "The village toll-keeper who hosts the scene is a lessee similar to an innkeeper.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "self-imposed exile (galut) as a spiritual practice",
+    "holy fragrance as a sign of a tzaddik's presence",
+    "disguise as an artisan or pauper"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0219"
+}

@@ -1,0 +1,160 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: R. Eliyahu prays word by word with the Besht, stops after a puzzling repeated verse, and the Besht explains he was using it to mislead a robber hunting a Jew stranded on Shabbat.",
+  "boundary_note": "Printed page numbers and a running head ('145 146 147 ... שבחי הבעש״ט 148 ...') interrupt the text mid-sentence."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי משמו של רבי אליהו דק\"ק סאקלאוקי",
+   "end_quote": "עקלקלתי לו הדרך שלא יוכל למצוא אותו",
+   "hasidic": true,
+   "summary_en": "Young R. Eliyahu prays word for word with the Besht, but stops when the Besht repeats 'שקר הסוס לתשועה' many times and he finds no kavvanah for it; the Besht explains he was using the verse to confuse the road of a mounted robber seeking to kill a Jew stranded in a field over Shabbat.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "מי שרוצה שתפלתו יעלה השמימה יתפלל עמי מלה במלה",
+      "פ\"א בא הבעש״ט לפסוקי דזמרה לפסוק שקר הסוס לתשועה"
+     ],
+     "confidence": 3,
+     "why": "The plot turns on joint liturgical prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "kabbalah:kabbalistic_terms_kavvanot",
+     "scope": "span",
+     "quotes": [
+      "תמה מה הוא מכוון בזה הפסוק",
+      "והביט בספר משנת חסידים ואין עליו כוונות"
+     ],
+     "confidence": 3,
+     "why": "He looks for Lurianic kavvanot in Mishnat Hasidim and finds none for the verse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "תמה מה הוא מכוון בזה הפסוק"
+     ],
+     "confidence": 2,
+     "why": "The scene concerns prayer with kavvanot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "אליהו עזבת אותי מלהתפלל עמי"
+     ],
+     "confidence": 2,
+     "why": "The Besht notices the young man's withdrawal and explains himself to him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שיהודי א' נגה לו בדרך בע\"ש ולא יכול להגי׳ לישוב"
+     ],
+     "confidence": 3,
+     "why": "The Besht knows from afar about the endangered Jew and the robber.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ובאמירות זה עקלקלתי לו הדרך שלא יוכל למצוא אותו"
+     ],
+     "confidence": 3,
+     "why": "The Besht shields the Jew from the murderer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story's climax is the tzaddik protecting a Jew from deadly danger.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "ורכב על סוס למצוא אותו להרגו"
+     ],
+     "confidence": 2,
+     "why": "He saves a man from an intended killing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ובאמירות זה עקלקלתי לו הדרך שלא יוכל למצוא אותו"
+     ],
+     "confidence": 2,
+     "why": "The robber's road is supernaturally confused.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "סיפר לו המאורע מפני שאמר הפסוק כמה פעמי'"
+     ],
+     "confidence": 2,
+     "why": "The hidden meaning of the puzzling repetition is revealed afterwards.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ולא יכול להגי׳ לישוב קודם שבת ושבת בשד'"
+     ],
+     "confidence": 2,
+     "why": "The danger arises from a Jew keeping Shabbat in a field.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "מי שרוצה שתפלתו יעלה השמימה יתפלל עמי מלה במלה"
+     ],
+     "confidence": 2,
+     "why": "The power of prayer depends on joining the tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "והביט בספר משנת חסידים ואין עליו כוונות"
+     ],
+     "confidence": 1,
+     "why": "Kabbalistic prayer manual consulted.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "theurgic use of a repeated prayer verse to affect events at a distance",
+    "Jew stranded on the road before Shabbat"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0147"
+}

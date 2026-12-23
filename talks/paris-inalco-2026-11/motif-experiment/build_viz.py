@@ -27,7 +27,10 @@ def kind(m):
 
 
 stories = []
-SAMPLES = [HERE / "sample.tsv"] + sorted(HERE.glob("sample-round*.tsv"))  # pilot + every round
+# Pilot + every round + sample-extra.tsv (one-off stories run outside a round, e.g. ones
+# the pilot's 600-char floor excluded).
+SAMPLES = ([HERE / "sample.tsv"] + sorted(HERE.glob("sample-round*.tsv"))
+           + [f for f in [HERE / "sample-extra.tsv"] if f.exists()])
 rows, seen_ids = [], set()
 for f in SAMPLES:
     for r in csv.DictReader(open(f), delimiter="\t"):

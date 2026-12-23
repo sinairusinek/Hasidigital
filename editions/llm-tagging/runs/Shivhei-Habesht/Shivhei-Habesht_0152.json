@@ -1,0 +1,172 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht diagnosing what two hasidim named R. David must mend and later consoling the survivor with a vision of the dead friend in heaven.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו שהי׳ בק\"ק מיקאלאייב",
+   "end_quote": "עומד על המשמר בלבוש אדום ורומח בידו",
+   "hasidic": true,
+   "summary_en": "Two hasidim named R. David of Mikolayev, travelling with the Besht, ask what they must mend; after hearing each read from a book he tells one his sin openly and the other privately out of shame. When the younger dies, the Besht consoles the grieving friend: he saw him in King David's palace, the sin already mended, with R. Akiva guarding in red garb with a spear.",
+   "tags": [
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "רבינו אמור לנו מה שאנו צריכים לתקן",
+      "כבר תיקן אות' בחיים"
+     ],
+     "confidence": 3,
+     "why": "The Besht reveals the sins each must mend.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ואמר הבעש״ט ידעתי ואמר לאחד חטאו בפני חברו"
+     ],
+     "confidence": 3,
+     "why": "He discerns their sins from their reading.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסעו בדרך עם הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The diagnosis happens on a journey, on the wagon.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ואמר לו בסתר כי הי׳ קצת בושה בדבר"
+     ],
+     "confidence": 3,
+     "why": "The second man's sin is told in private because it is shameful.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ואמר כי כבר תיקן אות' בחיים"
+     ],
+     "confidence": 2,
+     "why": "The dead man repaired his sin during his life.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "היה ר׳ דוד השני מתאבל מאד עליו ימים רבים"
+     ],
+     "confidence": 2,
+     "why": "Prolonged mourning that the Besht comes to console.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ואחר שמת ר' דוד אחד"
+     ],
+     "confidence": 3,
+     "why": "The young hasid's death.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "כי הייתי בהיכלא דדוד מלכא"
+     ],
+     "confidence": 3,
+     "why": "The Besht describes being in King David's heavenly palace.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:journey_to_heaven",
+     "scope": "span",
+     "quotes": [
+      "כי הייתי בהיכלא דדוד מלכא וראיתי שם חבירך"
+     ],
+     "confidence": 3,
+     "why": "Ascent of the soul to upper worlds.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ושאלתי אותו אם תיקן אותו דבר"
+     ],
+     "confidence": 3,
+     "why": "The Besht converses with the soul of the deceased.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "כי היו אהובים זה לזה"
+     ],
+     "confidence": 2,
+     "why": "The friendship between the two hasidim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "פ\"א בא לבעש״ט ורצה לנחמו"
+     ],
+     "confidence": 2,
+     "why": "The Besht guides and consoles his followers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "וצוה לכל אחד לומר לפניו מן הספר"
+     ],
+     "confidence": 1,
+     "why": "They recite from Mishnah, Ein Yaakov or Zohar.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "עומד על המשמר בלבוש אדום ורומח בידו"
+     ],
+     "confidence": 1,
+     "why": "R. Akiva's red garment in heaven.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "diagnosing sin from a person's reading aloud",
+    "consolation of mourners by the tzaddik",
+    "R. Akiva as heavenly guardian"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0152"
+}

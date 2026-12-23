@@ -1,0 +1,206 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single memorate, heard from R. Zelig of Letichev, about a young relative's dream-journey through hell and his death a year later; it is set among hasidim of Medzhybizh, though the narrator notes it is not about the Besht.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מפי ר׳ זעליג מק\"ק לעטישוב",
+   "end_quote": "הי' חי שני שנים אחר זה המעשה",
+   "hasidic": true,
+   "summary_en": "A young man from Medzhybizh dreams that he visits hell, where a man in tallit and tefillin guarding the gate rebukes him for forgetting Ya'aleh ve-Yavo and for his bad thoughts while collecting alms; he escapes when the prince of hell arrives, wakes with a cough, and dies of it a year later.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "וראה בחלום שהוא הולך עם שני חסידים בשדה",
+      "ומחמת השיעול ניער משינתו"
+     ],
+     "confidence": 3,
+     "why": "The whole tale is a dream with real consequences.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:hell",
+     "scope": "span",
+     "quotes": [
+      "נלכה ונבקר את הגיהנם ונראה מה עושין בתוכו",
+      "ראה שזה הגיהנם ואיש אחד עומד בטלית ותפילין"
+     ],
+     "confidence": 3,
+     "why": "The action takes place in Gehinnom.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "הי' לו חולשת השיעול שנה תמימה ומת מאותו החולי"
+     ],
+     "confidence": 3,
+     "why": "The dreamer dies of the cough he caught in hell.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ונתבייש ממנו מאוד שהיו מחזיקין אותו לאיש הגון"
+     ],
+     "confidence": 3,
+     "why": "He is ashamed on seeing a respected townsman among the damned.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "מה הגנותך שהלכת לקבץ נדבות והי׳ לך מחשבות גרועות",
+      "מפני מה אין דנין את הרשעים היום"
+     ],
+     "confidence": 3,
+     "why": "The wicked are judged in hell, and he is held there for his sinful thoughts.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "התחילו הגופים לרעוד רעדה גדולה"
+     ],
+     "confidence": 2,
+     "why": "The bodies in hell tremble at the approach of the prince of hell.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "התחילו הגופים לרעוד רעדה גדולה"
+     ],
+     "confidence": 1,
+     "why": "Dread at the arrival of the prince of hell.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "מזו המעשה נוכל ללמוד י\"ש"
+     ],
+     "confidence": 2,
+     "why": "The tale is explicitly told to teach fear of Heaven.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "שלא אמרת יעלה ויבא בתפילת בתפילות ערבית"
+     ],
+     "confidence": 2,
+     "why": "His omission of Ya'aleh ve-Yavo in the evening prayer is revealed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "שלא אמרת יעלה ויבא בתפילת בתפילות ערבית"
+     ],
+     "confidence": 1,
+     "why": "Ya'aleh ve-Yavo is a liturgical obligation on Rosh Hodesh.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "ע״כ שכחת שהיום ר\"ח ובאמת כן הי'"
+     ],
+     "confidence": 1,
+     "why": "Rosh Hodesh, a minor holiday, is the day on which the wicked are not judged.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "ואיש אחד עומד בטלית ותפילין אצל השער"
+     ],
+     "confidence": 2,
+     "why": "The gatekeeper of hell wears tallit and tefillin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "איעצך החבא תחת טליתי"
+     ],
+     "confidence": 2,
+     "why": "He escapes hidden under the gatekeeper's tallit.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "מזה ידעתי שלא אמרת יעלה ויבא",
+      "ופירש לו המחשבות"
+     ],
+     "confidence": 2,
+     "why": "The gatekeeper knows his hidden omission and his private thoughts.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:coping_with_alien_thoughts",
+     "scope": "span",
+     "quotes": [
+      "והי׳ לך מחשבות גרועות ופירש לו המחשבות"
+     ],
+     "confidence": 1,
+     "why": "Improper thoughts are at issue as a sin, though no struggle against them is shown.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "שהלכת לקבץ נדבות"
+     ],
+     "confidence": 1,
+     "why": "Collecting alms is the occasion of his sin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ואותו האיש שראה בגיהנם שהוא מק\"ק באר הי' חי שני שנים"
+     ],
+     "confidence": 1,
+     "why": "Seeing the living townsman in hell foreshadows his fate; this is implied, not an explicit prediction.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "guardian or gatekeeper of hell (שר של גיהנם)",
+    "respite of the damned on Rosh Hodesh",
+    "illness caused by a dream experience",
+    "seeing a living person among the damned in hell"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 21,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0054"
+}

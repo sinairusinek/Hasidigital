@@ -1,0 +1,221 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht and the sick, married 13-year-old daughter of R. Isaac of Zaslav, with a chain of transmission.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מבני מ׳ ליב שיחיה שפ\"א",
+   "end_quote": "היה כ\"י ר׳ יעקב מיאמפאלי",
+   "hasidic": true,
+   "summary_en": "The Besht prescribes leeches for a sick married 13-year-old girl. Her father doubts him, consults the duchess's doctor and brings in a physician's wife whom the Besht scorns, then goes to a Karaite healer. The girl's name is changed, and the Besht's prayer for her is not answered. She recovers after giving birth, and the Besht says she conceived through his prayer and her grandfather's.",
+   "tags": [
+    {
+     "tag": "practice:healing",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The plot centres on treating the sick girl.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפללתי עבורה תפלה גדולה ולא נענתי"
+     ],
+     "confidence": 3,
+     "why": "The Besht prays for her.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:recitation_of_psalms",
+     "scope": "span",
+     "quotes": [
+      "וקבץ מלמדי׳ לומר תהילים"
+     ],
+     "confidence": 3,
+     "why": "Teachers are gathered to say Psalms for her.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "ולא נענתי לא דבר ולא חצי דבר"
+     ],
+     "confidence": 3,
+     "why": "The prayer goes unanswered, and the change of name is given as the reason.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ואין יודע מה אידן בי' אם לא שברכו אותה בשם אחר"
+     ],
+     "confidence": 3,
+     "why": "From afar, the Besht senses that her name was changed.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "מתפלתי ומתפילת אביך נתעברה"
+     ],
+     "confidence": 2,
+     "why": "He claims she conceived through prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ובא הנכרי ביום ש\"ק אחר קה\"ת"
+     ],
+     "confidence": 3,
+     "why": "The letter reaches the Besht on the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "וכשילדה הבריאה"
+     ],
+     "confidence": 3,
+     "why": "She gives birth and recovers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ורגז עליו ואמר הגם אתם תעשו לי כן"
+     ],
+     "confidence": 3,
+     "why": "The Besht is angry when the father turns to the Karaite.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "והבטיח לו ר' איזיק שיסע לביתו אבל דעתו לא היה כן"
+     ],
+     "confidence": 2,
+     "why": "The father makes a false promise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "הי' ירא לסמוך על הבעש״ט ושאל להדאקטער"
+     ],
+     "confidence": 2,
+     "why": "The father distrusts the Besht and goes elsewhere.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "ור' אייזיק נסע עם בתו לקידר",
+      "קראת׳ אותה הבולעת הזה"
+     ],
+     "confidence": 2,
+     "why": "The Besht competes with the doctor, the physician's wife and the Karaite healer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ושלח אגרת ביד נכרי למזבוז'"
+     ],
+     "confidence": 2,
+     "why": "A gentile messenger is used, and the duchess's doctor is consulted.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכשהיה הבעש״ט בק\"ק זאסלאב",
+      "ונסע בעצמו לקאסטאנטין"
+     ],
+     "confidence": 2,
+     "why": "The Besht's stays in other towns drive the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "כתיב לא תחמוד אמר לו שוטה אעפ״כ חומד אני"
+     ],
+     "confidence": 1,
+     "why": "A witty exchange about coveting the horse.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The sick girl is at the centre of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ופתחה לה מרידין ואעפ\"כ לא הבריא׳"
+     ],
+     "confidence": 3,
+     "why": "The physician's wife acts in the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ובמוצאי שבת סיפר בנו הנ\"ל מעשה"
+     ],
+     "confidence": 2,
+     "why": "The story is framed as told on Saturday night.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ומתפילת אביך"
+     ],
+     "confidence": 1,
+     "why": "Borderline: this is the family of the rabbi of Ostrog, not the Besht's own family.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "child marriage",
+    "changing a sick person's name (shinui ha-shem)",
+    "Karaite healer",
+    "physicians and folk medicine (bloodletting, leeches)",
+    "chain of transmission and an autograph letter"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0031"
+}

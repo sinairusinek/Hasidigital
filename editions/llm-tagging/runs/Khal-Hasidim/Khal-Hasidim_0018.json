@@ -1,0 +1,173 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A single reincarnation tale set in the time of the Ari (pre-Hasidic): a bridegroom chokes on a bird bone at his wedding feast, and the Ari explains the hidden reason.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעניני הגלגולים כדבר הזה נשמע ג\"כ",
+   "end_quote": "בגן עדן העליון בעולם הנשמות",
+   "hasidic": false,
+   "summary_en": "At a wedding feast in the Ari's time, a pious scholar-groom chokes to death on a bird bone. The Ari does not mourn and explains why: in a previous life the groom was a judge who wrongly ruled a bird treif. That bird held a reincarnated soul awaiting its tikkun through being eaten at a Sabbath meal. The heavenly court therefore sent him back to repair that soul, and by eating this bird he completed his task and ascended to Gan Eden.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "praises the Ari's insight; pre-Hasidic figure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "שיתגלגל בעוף טהור",
+      "בעוף הזה נתגלגל נשמה זו"
+     ],
+     "confidence": 3,
+     "why": "central gilgul plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ויחנק וימת ויבכו מאוד מאוד"
+     ],
+     "confidence": 3,
+     "why": "the groom dies at his wedding",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "סעודת נשואין בת\"ח אחד",
+      "ולאחר חופתו נתנו לו חתיכת עוף"
+     ],
+     "confidence": 3,
+     "why": "wedding feast setting",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ידוע תדעו כי האברך הזה כבר תיקן שורש נשמתו"
+     ],
+     "confidence": 3,
+     "why": "the Ari knows the hidden history of the soul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "נראה להם חשש טריפה אחת",
+      "טעה בהוראתו ואסר את המותר"
+     ],
+     "confidence": 3,
+     "why": "an erroneous kashrut ruling drives the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "מיד ותיכף היה תיקון לנשמה הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "tikkun of the transmigrated soul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "והלכה לפני הב\"ד שלמעלה וצווחה מאוד",
+      "הלכה נשמתו למעלה בגן עדן העליון"
+     ],
+     "confidence": 2,
+     "why": "scenes take place at the heavenly court",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "לכן משמים ידונו דינם"
+     ],
+     "confidence": 2,
+     "why": "heavenly judgment for the judge's error",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "קנה אותו על שבת קודש"
+     ],
+     "confidence": 2,
+     "why": "the Sabbath meal is the condition for the tikkun",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "אף גם שום עצב לא היה בו"
+     ],
+     "confidence": 1,
+     "why": "the Ari's lack of grief is a point of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ובזה הלכה נשמתו למעלה בגן עדן"
+     ],
+     "confidence": 2,
+     "why": "the tragic death is revealed to have a hidden meaning",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "נעשה הפסק דין בב\"ד שלמעלה"
+     ],
+     "confidence": 1,
+     "why": "the heavenly court passes judgment",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "כאשר הכינו המבשלות לכבוד שבת"
+     ],
+     "confidence": 1,
+     "why": "the women cooks raise the kashrut doubt",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "tikkun through eating food (souls reincarnated in animals)",
+    "heavenly court (beit din shel ma'alah)",
+    "error in a halakhic ruling as the cause of a soul's fate"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0018"
+}

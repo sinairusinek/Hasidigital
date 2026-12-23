@@ -1,0 +1,116 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative about R. Zusha of Anipoli, who prayed for great awe of God, was overwhelmed by fear until he nearly died, and prayed for it to be removed; it closes with a moral lesson.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ספרו עליו על הרב הקדוש מוה' זושא",
+   "end_quote": "הבא לטהר מסייעין לו אמן",
+   "hasidic": true,
+   "summary_en": "R. Zusha of Anipoli prays to fear God like an angel; his prayer is answered with such terror that he hides under the bed and nearly dies, so he prays for the fear to be taken away, and the text draws a lesson about the tzaddikim's longing for awe.",
+   "tags": [
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole tale turns on yirat shamayim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והיה לו פחד גדול עד למאד",
+      "ולא היה יכול לסבול את הפחד הגדול"
+     ],
+     "confidence": 3,
+     "why": "Overwhelming fear of God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "מפנימית הלב והמחשבה בפחד ורעדה"
+     ],
+     "confidence": 2,
+     "why": "He asks for fear with trembling, and the request is granted.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "היה מתפלל על עצמו שתהיה לו יראה גדולה",
+      "ויתפלל אל ה׳ כי יסלק ממנו הפחד"
+     ],
+     "confidence": 3,
+     "why": "Personal prayers drive the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "כמו מלאך שירא את השם הנכבד"
+     ],
+     "confidence": 1,
+     "why": "Angels appear only in a comparison.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וישמע ה׳ אל קול תפלתו",
+      "ויעתר לו ה׳"
+     ],
+     "confidence": 2,
+     "why": "His prayer is answered directly from Heaven.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The tale illustrates the tzaddik's longing for awe of God.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "Awe and love of God are presented as virtues.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:virtues",
+     "scope": "span",
+     "quotes": [
+      "מדברים אלה ילמוד כל אדם עד היכן גדלה מעלת הצדיקים"
+     ],
+     "confidence": 2,
+     "why": "An explicit 'from this let everyone learn' moral frame.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "limits of spiritual attainment while in the body (praying for an excess of a virtue to be removed)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0214"
+}

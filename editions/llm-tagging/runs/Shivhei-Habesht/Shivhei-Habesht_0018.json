@@ -1,0 +1,122 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: the Besht, on a Sabbath in Balta, is disturbed while teaching by the wagons of foreign merchants at a fair and predicts the town's destruction and later rebuilding.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מפי חמיו של רבי פאלק",
+   "end_quote": "באלטי עדיין תצמח עליך צרה",
+   "hasidic": true,
+   "summary_en": "On a Sabbath in Balta, the Besht, disturbed during his third-meal Torah teaching by the noise of non-Jewish merchants' wagons at the great fair, angrily predicted that the town would be destroyed, then rebuilt as a great Jewish town lasting until the redemption.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The arc centers on the Besht's prophecy about Balta's fate.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ואמר שהעיר הזאת תחרב פ״א ואח״כ תבנה",
+      "מה לך באלטי עדיין תצמח עליך צרה"
+     ],
+     "confidence": 3,
+     "why": "The Besht foretells the town's destruction and rebuilding.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "שפ״א שבת בק״ק באלטע",
+      "בעת סעודה שלישית"
+     ],
+     "confidence": 3,
+     "why": "Set on a Sabbath, at the third meal.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והיו מבלבלים אותו ורגז ואמר"
+     ],
+     "confidence": 3,
+     "why": "The Besht is angered by the disturbance.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "והיו שם רוב סוחרים נכרי' וישמעאלים וקדר",
+      "והיו רצים בעגלות בעת סעודה שלישית"
+     ],
+     "confidence": 3,
+     "why": "Non-Jewish merchants disrupt the Besht's teaching.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "בעת שאמר הבעש״ט ז״ל תורה"
+     ],
+     "confidence": 2,
+     "why": "The Besht is delivering Torah at the third meal.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שפ״א שבת בק״ק באלטע"
+     ],
+     "confidence": 2,
+     "why": "The Besht spends a Sabbath in Balta while away from home.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "ותעמוד עד ביאת הגואל בב״א"
+     ],
+     "confidence": 2,
+     "why": "The prophecy reaches to the coming of the redeemer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מפי חמיו של רבי פאלק הכהן"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as transmitted orally through a chain of named tellers.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "fairs / market life (ירידים)",
+    "fate of a town (destruction and rebuilding)",
+    "oral transmission chain of the tale"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0018"
+}

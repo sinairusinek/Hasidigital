@@ -1,0 +1,151 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: a holy rabbi breaks off his Friday afternoon (Minhah) prayer and runs out to rescue a Jewish leaseholder whom a nobleman is tormenting.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פעם אחת בערב שבת קודש כאשר",
+   "end_quote": "ויתפלל כדרכו הטובה והקדושה",
+   "hasidic": true,
+   "summary_en": "On the eve of the Sabbath, during Minhah, the holy rabbi suddenly takes off his tallit and Sabbath clothes and runs out of town. There he finds a nobleman dragging a Jewish leaseholder, tied to his carriage, for unpaid rent, and wins the man's release by flattering the nobleman and his wife before returning to pray.",
+   "tags": [
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "פעם אחת בערב שבת קודש"
+     ],
+     "confidence": 3,
+     "why": "set on the eve of the Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "בא הרה\"ק להתפלל תפלת מנחה",
+      "ויתעטף בטליתו ויתפלל כדרכו הטובה והקדושה"
+     ],
+     "confidence": 3,
+     "why": "Minhah prayer is interrupted and then resumed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "מעוטף מעיטף בטליתו מלובש לבנים",
+      "ופשט בגדי השבת ולבש בגדי חול"
+     ],
+     "confidence": 3,
+     "why": "the change from white Sabbath garments to weekday clothes is significant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אז פתאום היה מסיר טליתו",
+      "והיה רץ במרוצה גדולה החוצה"
+     ],
+     "confidence": 2,
+     "why": "he knows about the distant suffering without being told",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "הרחיקו מהרה את הישראל הזה ממרכבתינו"
+     ],
+     "confidence": 3,
+     "why": "he shields the Jew from a hostile nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the central arc is rescue from a nobleman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "התחיל לדבר אל השר והשרות דברי חן"
+     ],
+     "confidence": 3,
+     "why": "he negotiates with the nobleman and his wife",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "שהיה מעניש אחד מאנשי ישראל ביסורים גדולים"
+     ],
+     "confidence": 2,
+     "why": "a nobleman torments a Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "על אשר לא שילם כספו הראטע מהאוראנדע"
+     ],
+     "confidence": 2,
+     "why": "the victim is an arendar (leaseholder) who owes rent",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "illustrates the tzaddik's self-sacrifice for a fellow Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "אשר מצא חן בעיני השר וזוגתו"
+     ],
+     "confidence": 2,
+     "why": "the nobleman's wife is addressed and won over",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "ופשט בגדי השבת ולבש בגדי חול"
+     ],
+     "confidence": 1,
+     "why": "implicitly, breaking off Sabbath preparations to save a life",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the tzaddik's physical beauty and charm with noblemen",
+    "the arendar's debt to the nobleman (economic persecution)",
+    "flattery or diplomacy as a means of rescue",
+    "interrupting prayer to save a life (pikuach nefesh)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0224"
+}

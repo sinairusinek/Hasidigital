@@ -1,0 +1,173 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative in which the wealthy R. Yudel Nathanson of Brody tests two of R. Moshe Leib of Sasov's reputed habits, both tests failing. The opening lines introduce the tsaddik's ways.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "סיפורים מהרב הקדוש הגאון המפורסם איש",
+   "end_quote": "תיקון חצות בבכי' ויללה ותהי׳ לפלא",
+   "hasidic": true,
+   "summary_en": "In Brody the skeptical magnate R. Yudel Nathanson tries to disprove two of R. Moshe Leib of Sasov's habits: hired men sneak up to greet him first, but he greets them before they can, and after being plied with old wine he still wakes exactly at midnight to recite Tikkun Hatzot in tears.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The tale illustrates the tsaddik's pious habits, which hold up under testing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "ולכן לא הקדימו שום אדם לדרוש בשלומו בשוק",
+      "לנוע בראשו לכל איש לישראלים ולערלים"
+     ],
+     "confidence": 2,
+     "why": "He greets every person first, as an act of modesty.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "וישחק הגביר בקרבו על דבר הזה",
+      "את כחשם אגלה לעין כל"
+     ],
+     "confidence": 3,
+     "why": "A skeptical non-Hasidic magnate mocks the hasidim and sets out to expose them.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "כחשכם בפניכם אענה ותראו כי שקר בפיכם"
+     ],
+     "confidence": 2,
+     "why": "The skeptic sets himself against the tsaddik's followers.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ויטה ראשו ויאמר צפרא טבא צפרא טבא",
+      "והצדיק הרגיש בזה ולא מנע עצמו מלשתות"
+     ],
+     "confidence": 3,
+     "why": "He senses the hidden men behind him and the plan to get him drunk.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וכבד אותו ביין ישן והצדיק הרגיש בזה"
+     ],
+     "confidence": 3,
+     "why": "The magnate plies him with old wine as part of the test.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "ויהי בבוקר הלך הרב הקדוש מן המקוה"
+     ],
+     "confidence": 2,
+     "why": "He is returning from the mikveh on Sabbath morning.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ואז הי' בליל שבת קודש"
+     ],
+     "confidence": 3,
+     "why": "The greeting test takes place on the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "לכל איש לישראלים ולערלים לאמר צפרא טבא"
+     ],
+     "confidence": 1,
+     "why": "He also greets non-Jews, though only in passing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ואמר תיקון חצות בבכי' ויללה"
+     ],
+     "confidence": 2,
+     "why": "He recites Tikkun Hatzot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "הקיץ בחרדה גדולה וינער ממשכבו"
+     ],
+     "confidence": 1,
+     "why": "He wakes with great trembling.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "כי קול השכינה הי׳ דופק בו"
+     ],
+     "confidence": 1,
+     "why": "The voice of the Shekhinah is said to wake him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פעם אחת היה בעיר בראד"
+     ],
+     "confidence": 1,
+     "why": "The events happen during his stay in Brody.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויהי לפלא בעיניהם"
+     ],
+     "confidence": 1,
+     "why": "The skeptics are amazed that the reported habits are true.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "testing the tsaddik / skeptic's challenge",
+    "Tikkun Hatzot (midnight lamentation)",
+    "greeting others first (הקדמת שלום)",
+    "imitatio dei (cleaving to God's attributes)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0223"
+}

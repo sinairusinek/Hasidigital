@@ -1,0 +1,103 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short memorate: the Besht, as mohel, warned that the child must not be carried over a certain bridge; years later the warning was ignored and the child became hunchbacked.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מפי ר' משה הארבאטיר שהבעש״ט",
+   "end_quote": "והוליכו אותו עמהם ונעשה לו גבשושית",
+   "hasidic": true,
+   "summary_en": "The Besht, who was R. Moshe's mohel, ordered that he never be carried over a bridge called a grebliye; the order was kept for years, but once he was taken along to a wedding and he became hunchbacked.",
+   "tags": [
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "שהבעש״ט היה אצלו מוהל"
+     ],
+     "confidence": 3,
+     "why": "The Besht performed the narrator's circumcision, and the warning is given in that role.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "וציוה שלא יוליכו אותו על גשר"
+     ],
+     "confidence": 3,
+     "why": "The Besht forbids carrying the child over the bridge.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:disobedience",
+     "scope": "span",
+     "quotes": [
+      "והוליכו אותו עמהם ונעשה לו גבשושית"
+     ],
+     "confidence": 3,
+     "why": "The family breaks the Besht's instruction, and harm follows.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "וציוה שלא יוליכו אותו על גשר",
+      "ונעשה לו גבשושית"
+     ],
+     "confidence": 2,
+     "why": "The warning implies he foresaw the danger, and the harm came true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story's arc is a tzaddik's warning that is confirmed when it is ignored.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The Besht knows of a hidden danger tied to a specific bridge.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The Besht's instruction was meant to protect the child from harm.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Travel to a wedding is the occasion for the breach, mentioned only in passing.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "bodily affliction or deformity (hunchback) as the consequence of ignoring a tzaddik's warning",
+    "dangerous place or bridge (grebliye) taboo"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 1
+ },
+ "id": "Shivhei-Habesht_0115"
+}

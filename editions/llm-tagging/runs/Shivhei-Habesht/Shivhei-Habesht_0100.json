@@ -1,0 +1,155 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht in Kaminka, the shochet R. Barukh and a cow declared treyf.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א נסע הבעש״ט לקאמינקע וסמוך לעיר",
+   "end_quote": "ולא רצה להעמיד לו פרנסה",
+   "hasidic": true,
+   "summary_en": "Travelling to Kaminka, the Besht hears an announcement that the town's shochet is to be removed. He insists on eating from a cow R. Barukh's household declared treyf, sends to the rabbinic judge of Polonne, who rules the cow kosher, and then removes the shochet without arranging another livelihood for him.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט לקאמינקע וסמוך לעיר"
+     ],
+     "confidence": 3,
+     "why": "the story takes place during the Besht's journey and his stay at R. Barukh's house",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "שמע כרוז להעביר השוחט דק\"ק הנ\"ל",
+      "ושלח אחר השוחט ושאל אותו"
+     ],
+     "confidence": 3,
+     "why": "the shochet is a central figure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:ritual_slaughtering",
+     "scope": "span",
+     "quotes": [
+      "ושחט כמה בהמות ובהמה אחת נטרפה",
+      "והעביר את השוחט ולא רצה להעמיד"
+     ],
+     "confidence": 3,
+     "why": "slaughter, a treyf ruling and the dismissal of an unfit shochet",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "יש דיעות בפוסקים יש מכשירין ויש מטריפין",
+      "מן המ\"ץ שהיא כשרה"
+     ],
+     "confidence": 3,
+     "why": "a kashrut ruling is disputed and then decided",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:smoking",
+     "scope": "span",
+     "quotes": [
+      "והבעש״ט עישן הלולקע בפרוזדור"
+     ],
+     "confidence": 2,
+     "why": "the Besht smokes his pipe at the scene",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אבל הבהמה הזאת מבקשת ממני שאאכול ממנ'"
+     ],
+     "confidence": 3,
+     "why": "the Besht supernaturally perceives the animal's plea",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "הבהמה הזאת מבקשת ממני שאאכול ממנ'"
+     ],
+     "confidence": 1,
+     "why": "the animal's request suggests a soul seeking repair, though gilgul is not stated",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ובא ואגרת בידו מן המ\"ץ שהיא כשרה"
+     ],
+     "confidence": 2,
+     "why": "the cow turns out to be kosher, vindicating the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "לא יאכל מבהמה זו",
+      "אמר זו הבהמה טרופה"
+     ],
+     "confidence": 2,
+     "why": "the prohibition on eating treyf meat is at issue",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "והעביר את השוחט ולא רצה להעמיד לו פרנסה"
+     ],
+     "confidence": 2,
+     "why": "the shochet is dismissed without the livelihood the Besht had first meant to arrange",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "ויביאו ממנו איגר' קודם שתצלה"
+     ],
+     "confidence": 1,
+     "why": "the Besht defers to an outside rabbinic authority, the judge of Polonne",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "וראה הבעש״ט שהדבר קשה בעיני אנשיו"
+     ],
+     "confidence": 1,
+     "why": "the Besht's followers doubt him and he answers their unease",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "an animal's soul asking the tsaddik for repair (tikkun) by being eaten",
+    "concern for a person's livelihood (not depriving someone of parnasa)",
+    "the tsaddik deferring to a rabbinic authority for a ruling"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0100"
+}

@@ -1,0 +1,120 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A memorate about the Besht: he says he is a reincarnation of Saadia Gaon, and the text narrates an event in which he preached with trembling and cried out that he had no one to reveal his knowledge to.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל שאמר הבעש״ט על עצמו",
+   "end_quote": "ואין איש כזה שאוכל לגלות לו",
+   "hasidic": true,
+   "summary_en": "The Besht says he is a reincarnation of Saadia Gaon and studies Saadia's books; once, preaching after prayer, he trembled and cried to God that he knew much but had no one to reveal it to.",
+   "tags": [
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "שהוא גלגול רבינו סעדיה גאון"
+     ],
+     "confidence": 3,
+     "why": "Besht claims to be Saadia Gaon's gilgul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ביקשו אנשים שידרוש להם אחר התפלה ודרש"
+     ],
+     "confidence": 3,
+     "why": "Besht delivers a derashah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "ובתוך כך זע וחרד כמו בתוך התפלה"
+     ],
+     "confidence": 3,
+     "why": "trembles while preaching",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "זע וחרד כמו בתוך התפלה"
+     ],
+     "confidence": 2,
+     "why": "ecstatic fervor during the sermon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "שוקד ללמוד ספרי רס\"ג הנ\"ל"
+     ],
+     "confidence": 3,
+     "why": "diligent study of Saadia's books",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "הרבה ידעתי והרבה יכולת ואין איש כזה שאוכל לגלות לו"
+     ],
+     "confidence": 2,
+     "why": "hidden knowledge he cannot reveal",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "שלא לכבודי אני אומר"
+     ],
+     "confidence": 2,
+     "why": "disclaims self-glory",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "וספרתי הדבר לפני הרב דקהלתינו"
+     ],
+     "confidence": 2,
+     "why": "chain of oral transmission is depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "רבש״ע גלוי וידוע לפניך"
+     ],
+     "confidence": 1,
+     "why": "address to God within the sermon; prayer setting",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "tsaddik's loneliness / lack of worthy recipients for his knowledge",
+    "Besht's link to Saadia Gaon / pre-Hasidic authority"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0039"
+}

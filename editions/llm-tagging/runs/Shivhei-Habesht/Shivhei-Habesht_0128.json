@@ -1,0 +1,120 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht lodges near a murder-haunted forest, has his men stay awake reciting Psalms, and in the morning exposes his servant's intent to kill them.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו שנסע הבעש״ט מכפר",
+   "end_quote": "שרצית להרוג אותנו בלילה ואמר כן הוא",
+   "hasidic": true,
+   "summary_en": "The Besht deliberately lodges by a forest where Jews had been murdered, to banish the husk of murder from it. He tells his men to stay awake all night saying Psalms because their gentile servant means to kill them. In the morning, over mead, the servant admits it.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שנסע הבעש״ט מכפר טשערטריע ולן סמוך לכפר"
+     ],
+     "confidence": 3,
+     "why": "the story turns on the Besht's stop on a journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:recitation_of_psalms",
+     "scope": "span",
+     "quotes": [
+      "ואתם אל תישנו אמרו תהלים"
+     ],
+     "confidence": 3,
+     "why": "Psalms recited through the night for protection",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "כדי להבריח הקליפה של רציחה ממקום ההוא",
+      "כי העבד הכנעני שלנו רוצה להרוג אותנו"
+     ],
+     "confidence": 3,
+     "why": "the Besht guards his men and the place from murder",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the central arc is protection from a murderous servant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "כי העבד הכנעני שלנו רוצה להרוג אותנו"
+     ],
+     "confidence": 3,
+     "why": "the Besht knows the servant's hidden intent",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "העבד הכנעני שלנו רוצה להרוג אותנו",
+      "קרא לעבדו ונתן לו צלוחית"
+     ],
+     "confidence": 3,
+     "why": "the would-be murderer is a gentile servant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "העבד הכנעני שלנו רוצה להרוג אותנו"
+     ],
+     "confidence": 2,
+     "why": "the antagonist plots murder",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו צלוחית צלוחיות של מי דבש ושתה"
+     ],
+     "confidence": 2,
+     "why": "mead is given to the servant during the confession scene",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "the tale is framed as heard from the local rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "exorcising the 'husk' (klipah) of murder from a place",
+    "confession of the would-be murderer"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0128"
+}

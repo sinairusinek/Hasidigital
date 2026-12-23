@@ -1,0 +1,148 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: R. Shalom, son of the Malakh, spends a Sabbath with the Spoler Zeide, watches him dance, and declares that every step of his holy feet performs yihudim.",
+  "boundary_note": "opens with an authorial frame ('עכ\"ז מורשי לבבי הציקוני'), possibly following a preface or remark in the previous division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הנה בעת גדולת האי סבא קדישא",
+   "end_quote": "בלי שום עבודה אחרת וד\"ל",
+   "hasidic": true,
+   "summary_en": "The Spoler Zeide invites R. Shalom, son of the Malakh, for Sabbath and dances before him at the Friday-night meal; R. Shalom watches with open eyes and tells his men that the elder's limbs are so purified that his feet perform yihudim with every step, and the next day he only watches the elder's deeds.",
+   "tags": [
+    {
+     "tag": "practice:dance",
+     "scope": "span",
+     "quotes": [
+      "ראו נא איך הספלער זיידע מרקד",
+      "האתם יכולים לרקוד ויאמר לא"
+     ],
+     "confidence": 3,
+     "why": "The Zeide's dancing is the core of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ויהי בליל שבת קודש בעת הסעודה"
+     ],
+     "confidence": 3,
+     "why": "The story is set on the Sabbath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "kabbalah:kabbalistic_terms_yihudim",
+     "scope": "span",
+     "quotes": [
+      "שרגליו הקדושים משולבים יחודים בכל פסיעה"
+     ],
+     "confidence": 3,
+     "why": "The dance steps are said to perform mystical unifications.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "ישב הרר״ש אצל השולחן כדרכו בדביקות נפלא"
+     ],
+     "confidence": 3,
+     "why": "R. Shalom sits at the table in rapt cleaving.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "עמד הרר\"ש על רגליו והסתכל בעינא פקיחא"
+     ],
+     "confidence": 2,
+     "why": "R. Shalom perceives the hidden spiritual effect of the dance.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ונסע אז הרר״ש בסביבות מחנה הסבא קדישא",
+      "ויבא לספאלע על שבת והתאכסן בבית הסבא"
+     ],
+     "confidence": 2,
+     "why": "R. Shalom, travelling in the area, lodges with the Zeide.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ויבא לספאלע על שבת והתאכסן בבית הסבא"
+     ],
+     "confidence": 2,
+     "why": "One tzaddik comes to spend Sabbath with another.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וישלח הסבא את בנו ר׳ יעקב"
+     ],
+     "confidence": 2,
+     "why": "The Zeide's son acts as his messenger.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story is a meeting between two Hasidic tzaddikim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Its point is to show the Zeide's holiness through another tzaddik's testimony.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "והסתכל רק על מעשי הסבא בלי שום עבודה אחרת"
+     ],
+     "confidence": 2,
+     "why": "R. Shalom shows reverent awe of the Zeide.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "תאמינו ליכי כל כך טהר וקידש כל האברים שלו"
+     ],
+     "confidence": 1,
+     "why": "R. Shalom comes to recognize the hidden meaning of the dance.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sanctification of the body / holy limbs",
+    "testimony of one tzaddik to another's greatness"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 12,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0209"
+}

@@ -1,0 +1,99 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A brief anecdote, transmitted from R. Hayim Krasner's son. R. Hayim asks the Besht to remember his and his wife's names in prayer, and they exchange words about a mnemonic sign.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מבן הצדיק ר׳ חיים קראסנער",
+   "end_quote": "כי חיים וחיה גימטרי' הויה אדני",
+   "hasidic": true,
+   "summary_en": "R. Hayim Krasner asks the Besht to remember his and his wife's names when he prays. He offers the mnemonic 'haver ve-eshet haver'. The Besht teases that the initials could stand for other names, then gives his own sign: Hayim and Hayah together equal the gematria of the divine names YHVH-Adonai.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "שיזכור את שמו ושם אשתו להתפלל עבורם"
+     ],
+     "confidence": 2,
+     "why": "The request is that the Besht pray for the couple.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ביקש ר׳ חיים הנ\"ל מהבעש״ט ז\"ל שיזכור את שמו"
+     ],
+     "confidence": 2,
+     "why": "A hasid asks the tsaddik to intercede on his behalf.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "אמר לו הבעש״ט ובמה אזכור את שמיכם"
+     ],
+     "confidence": 1,
+     "why": "The Besht handles a follower's request for remembrance.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "מה זה סימן שמא החית הוא חייקיל או כדומה לו"
+     ],
+     "confidence": 2,
+     "why": "The Besht jestingly picks apart the proposed mnemonic.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "כי חיים וחיה גימטרי' הויה אדני"
+     ],
+     "confidence": 1,
+     "why": "The Besht's sign is a gematria linking the names to divine names.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "ושם אשתו להתפלל עבורם",
+      "חי׳ בת רבקה ג״כ חבר"
+     ],
+     "confidence": 3,
+     "why": "The wife is named but does not act.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The exchange takes place between the Besht and his associate R. Hayim Krasner.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "remembering petitioners' names for prayer (kvitel-like practice)",
+    "mnemonic / name gematria"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0169"
+}

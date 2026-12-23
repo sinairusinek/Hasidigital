@@ -1,0 +1,87 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short anecdote: the Besht visits the town rabbi with his young son R. Zvi, sees silver vessels, and on the way back teaches his son about using money for the poor.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פעם הלך עם בנו ר׳ צבי",
+   "end_quote": "לפרנס עניים והמותר ליתן לצדקה",
+   "hasidic": true,
+   "summary_en": "The Besht takes his young son R. Zvi to greet the town rabbi, who owns much silverware. On the way home he tells his son that if he had money for silver vessels, he would rather feed the poor and give the rest to charity.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "עם בנו ר׳ צבי שהי' עדיין נער"
+     ],
+     "confidence": 3,
+     "why": "the Besht's son R. Zvi is a character",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "טוב היה לפרנס עניים והמותר ליתן לצדקה"
+     ],
+     "confidence": 3,
+     "why": "money should go to feeding the poor and to charity",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "למה אין לאביך כלי כסף"
+     ],
+     "confidence": 2,
+     "why": "the tsaddik chooses to have no luxuries",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the point is the Besht's charity and lack of interest in wealth",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "illustrates the virtue of renouncing luxury",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "להקביל פני הרב דמתא"
+     ],
+     "confidence": 1,
+     "why": "a visit to the town rabbi, who is not a Hasid",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "envy (קנאה) of wealth",
+    "father-son moral instruction",
+    "luxury and silver vessels vs. modesty"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 4,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0120"
+}

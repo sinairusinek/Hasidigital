@@ -1,0 +1,77 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A brief anecdote: angels address the Besht, rebuking his silence while the rabbi of Rashkov (later of Polonne) lacks a livelihood.",
+  "boundary_note": "very short; may be a truncated tale with no resolution given"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהילתינו כשהי׳ הרב",
+   "end_quote": "ראשקוב אין לו פרנסה",
+   "hasidic": true,
+   "summary_en": "While the future rabbi of Polonne served as rabbi in Rashkov, angels asked the Besht why he stayed silent when that rabbi had no livelihood.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:angels",
+     "scope": "span",
+     "quotes": [
+      "אמרו המלאכי' להבעש״ט למה אתה שותק"
+     ],
+     "confidence": 3,
+     "why": "Angels speak to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "אמרו המלאכי' להבעש״ט למה אתה שותק"
+     ],
+     "confidence": 3,
+     "why": "The Besht receives speech from angels",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "למה אתה שותק והרב דק\"ק ראשקוב אין לו פרנסה"
+     ],
+     "confidence": 2,
+     "why": "Implies that the Besht has the power and duty to intercede for another's livelihood",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "אמרו המלאכי' להבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "A heavenly disclosure is made to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The rabbi of Polonne (R. Jacob Joseph) was the Besht's disciple; the Besht's concern for him is implied",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "livelihood / parnasah of a rabbi as a concern of Heaven"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 4,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0162"
+}

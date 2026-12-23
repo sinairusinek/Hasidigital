@@ -1,0 +1,118 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: on a cold winter journey the Besht lights a tree with his finger to warm his companions, and later forbids R. Barukh to look back at it.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד סיפר לי ר' פסח הנ\"ל",
+   "end_quote": "וגער בו הבעש״ט שלא יסתכל",
+   "hasidic": true,
+   "summary_en": "Travelling home from Kaminka in bitter winter cold, the Besht stops in a forest and sets a tree aflame by touching it with his finger so that his freezing companions can warm themselves; afterwards he rebukes R. Barukh for looking back to see what became of the tree.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the whole story takes place during the Besht's journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונגע באילן אחד באצבעו ודלק האילן ונתבער"
+     ],
+     "confidence": 3,
+     "why": "the tree ignites at the Besht's touch",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "אי אפשר להגיע למקום הלז",
+      "וחממו אצל האש"
+     ],
+     "confidence": 2,
+     "why": "he shields his companions from the dangerous cold",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the central arc is rescue from the freezing cold",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "והסופר ישב עמו"
+     ],
+     "confidence": 2,
+     "why": "the Besht's scribe travels with them",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "וגער בו הבעש״ט שלא יסתכל"
+     ],
+     "confidence": 2,
+     "why": "R. Barukh is forbidden to look at the tree",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "במקו' פלוני נתפלל מנחה"
+     ],
+     "confidence": 1,
+     "why": "the journey is aimed at reaching a place for the afternoon prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "עוד סיפר לי ר' פסח הנ\"ל"
+     ],
+     "confidence": 1,
+     "why": "framed as a tale told by a named informant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:light_or_fire_as_a_sign_of_righteousness",
+     "scope": "span",
+     "quotes": [
+      "ודלק האילן ונתבער"
+     ],
+     "confidence": 1,
+     "why": "the fire comes from the tsaddik's touch, though it serves as warmth rather than as a sign",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "miraculous fire / kindling by touch",
+    "winter cold as a danger on the road",
+    "ban on looking back at a miracle (cf. Lot's wife)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0070"
+}

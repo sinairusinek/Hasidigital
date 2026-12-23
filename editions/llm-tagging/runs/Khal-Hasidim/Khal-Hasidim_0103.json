@@ -1,0 +1,150 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht visits the dying mitnaged brother, questions him on 'are sufferings dear to you' and raises him up healed.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בעיר אחת היו ג' אחים לומדים מופלגים",
+   "end_quote": "והבריא בעזרת הש\"י",
+   "hasidic": true,
+   "summary_en": "Of three learned brothers, two follow the Besht and one opposes him; when the opponent lies dying, the Besht prays in his house on Shabbat, makes him answer that he does not want sufferings or their reward, raises him by the hand, and he recovers and joins the Musaf prayer.",
+   "tags": [
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "והג׳ היה מתנגד נגדו",
+      "וואס מאכט מיין מתנגד"
+     ],
+     "confidence": 3,
+     "why": "the sick brother is a mitnaged",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "הב לי ידך יהב ליה ידיה ואוקמיה",
+      "והבריא בעזרת הש\"י"
+     ],
+     "confidence": 3,
+     "why": "the Besht heals the sick man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "איך שהחולה הוא גוסס"
+     ],
+     "confidence": 3,
+     "why": "the man is saved from the death throes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "הב לי ידך יהב ליה ידיה ואוקמיה"
+     ],
+     "confidence": 3,
+     "why": "a dying man is raised",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "להתפלל שם אצל אחיהם בשבת קודש"
+     ],
+     "confidence": 3,
+     "why": "set on Shabbat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והאריך בתפלה עד ב׳ שעות אחר חצות",
+      "והתפלל מוסף עם כולם"
+     ],
+     "confidence": 3,
+     "why": "prayer is depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "בכל פעם שהיה הבעש״ט בה\"ק הנ\"ל היה אכסניא",
+      "פעם א' בא לק\"ק הנ\"ל ביום ה׳"
+     ],
+     "confidence": 2,
+     "why": "the Besht's visit and lodging en route",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_rapprochement",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the opponent is drawn to pray with the Besht's minyan",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "שאל הרב את החולה אם למד גמרא"
+     ],
+     "confidence": 1,
+     "why": "the Besht tests him on Talmud learning",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ואמרה לו אמו מדוע אינך נותן שלום להרב"
+     ],
+     "confidence": 3,
+     "why": "the mother speaks and acts",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והג׳ היה מתנגד נגדו"
+     ],
+     "confidence": 1,
+     "why": "background opposition to the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the tzaddik protects the sick man from death",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "sufferings of love (yissurim shel ahavah) / refusing sufferings and their reward (Berakhot 5b) as a formula for healing",
+    "Ark and Torah scroll brought into a private house for prayer"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 14,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0103"
+}

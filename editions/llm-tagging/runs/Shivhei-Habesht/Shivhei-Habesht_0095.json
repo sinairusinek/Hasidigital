@@ -1,0 +1,92 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short first-person memorate by R. Mendel of Bar: during ecstatic prayer he was seized by a contrite thought, held it for a long time, and then saw through it and rejected it.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ושמעתי מפי ר׳ מענדל מבאר שאמר",
+   "end_quote": "אצל הקערה אז דחיתי מחשבה זו",
+   "hasidic": true,
+   "summary_en": "R. Mendel of Bar recounts that during fervent prayer he long held a self-abasing thought about how he dared pray while full of sins, until he asked himself why it never came to him at meals and so dismissed it.",
+   "tags": [
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "בעת התלהבות בשעת התפילה"
+     ],
+     "confidence": 3,
+     "why": "The scene happens in a state of hitlahavut.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "בעת התלהבות בשעת התפילה",
+      "להתפלל לפני השי\"ת מוכלל מפשעים"
+     ],
+     "confidence": 3,
+     "why": "The setting is prayer.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:coping_with_alien_thoughts",
+     "scope": "span",
+     "quotes": [
+      "ולא יכולתי להפטר ממחשבה זו",
+      "אז דחיתי מחשבה זו"
+     ],
+     "confidence": 3,
+     "why": "He struggles with an intrusive thought during prayer and pushes it away.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "ושבר לבי בקרבי והי׳ כן זמן רב"
+     ],
+     "confidence": 2,
+     "why": "A broken heart over his sins is the spiritual problem he overcomes.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "כי נדמה לי שהיא מחשבה טובה"
+     ],
+     "confidence": 1,
+     "why": "The self-abasing thought seemed virtuous, a form of false humility.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ואח״כ ישבתי בלבי למה לא נופל המחשבה זו"
+     ],
+     "confidence": 2,
+     "why": "He later realizes the seemingly good thought was not genuine.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "discernment of seemingly pious thoughts as distractions (false contrition)",
+    "first-person memorate"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0095"
+}

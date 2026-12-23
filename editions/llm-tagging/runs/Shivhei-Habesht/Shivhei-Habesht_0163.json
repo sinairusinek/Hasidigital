@@ -1,0 +1,68 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short memorate from Shivhei Habesht, told on the authority of the rabbi of Polonne: whenever R. Moshe the cantor circumcised a Jewish child, a radiance showed in his face until the third day. A transmission note follows about his brother being a shochet in Kutow.",
+  "boundary_note": "very short anecdote; likely belongs to the cluster of tales about R. Moshe the cantor mentioned earlier ('הנ\"ל')"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דק\"ק פולנאי כשהי׳ ר׳ משה",
+   "end_quote": "היה ג״כ מאותו הסביבה",
+   "hasidic": true,
+   "summary_en": "The rabbi of Polonne reports that R. Moshe the cantor's face shone with a visible radiance for three days after he performed a circumcision; the narrator's rabbi adds that the man's brother was a shochet in Kutow.",
+   "tags": [
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "ר׳ משה ש\"ץ הנ\"ל מל תינוק מישראל"
+     ],
+     "confidence": 3,
+     "why": "the wonder is tied to his performing brit milah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:light_or_fire_as_a_sign_of_righteousness",
+     "scope": "span",
+     "quotes": [
+      "היה ניכר בו הארת פנים עד יום השלישי"
+     ],
+     "confidence": 3,
+     "why": "a facial radiance marks his holiness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:ritual_slaughterer",
+     "scope": "span",
+     "quotes": [
+      "שאחיו היה שוחט בק\"ק קוטעב"
+     ],
+     "confidence": 1,
+     "why": "his brother the shochet is mentioned only to vouch for the account",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "the anecdote praises the holiness of R. Moshe",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "chain of oral transmission / witness attestation (שמעתי מ...)",
+    "cantor (ש\"ץ) as a character role"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 3,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0163"
+}

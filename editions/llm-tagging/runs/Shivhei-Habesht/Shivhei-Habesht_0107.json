@@ -1,0 +1,109 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short memorate, passed down through a chain of tellers, about something the Besht said on his last Sabbath, the Sabbath before the Shavuot on which he died.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "והרב דקהלתינו אמר ששמע מזקינו",
+   "end_quote": "ישאל פירושו של אותו דבר",
+   "hasidic": true,
+   "summary_en": "On his last Sabbath, before the Shavuot on which he died, the Besht said that he would certainly be reincarnated in this world after a number of years (the tellers disagree whether 15, 16, 50 or 60) but not as he is now, and when asked he refused to explain.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The Besht's last words, spoken just before his death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "אמר בוודאי יתגלגל בזה העולם",
+      "אבל לא אהי' כמו שאני עכשיו"
+     ],
+     "confidence": 3,
+     "why": "The Besht foretells his own reincarnation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ששבת אצל הבעש״ט שבת אחד קודם שבועות"
+     ],
+     "confidence": 3,
+     "why": "The saying was spoken on a Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "קודם שבועות שנסתלק בו"
+     ],
+     "confidence": 1,
+     "why": "Shavuot frames the timing of his death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "קודם שבועות שנסתלק בו"
+     ],
+     "confidence": 2,
+     "why": "The Besht's death is referred to",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ששמע מזקינו ששבת אצל הבעש״ט"
+     ],
+     "confidence": 1,
+     "why": "The grandfather spent the Sabbath with the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "ואני שמעתי מאחרים בפירוש ששים שנה"
+     ],
+     "confidence": 1,
+     "why": "The account is framed by its chain of oral transmission",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "ואינו יודע אם אמר בחמשה עשר שנה או בחמשים שנה"
+     ],
+     "confidence": 1,
+     "why": "The Besht's foretold return after a set number of years has a vaguely messianic flavour",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "variant oral traditions and the reliability of transmission chains",
+    "the tsaddik's refusal to explain his words"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0107"
+}

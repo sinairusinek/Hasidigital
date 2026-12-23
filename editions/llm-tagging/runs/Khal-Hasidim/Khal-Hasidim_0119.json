@@ -1,0 +1,182 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht promising a child to a childless man and reviving the dead infant at its circumcision.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בק\"ק מעזיבוז היה איש אחד חשוכי בנים",
+   "end_quote": "ובעה״י חי הילד לגמרי",
+   "hasidic": true,
+   "summary_en": "A childless man in Medzhybizh gets a son in old age through the Besht's promise. The baby dies, and the angry father confronts the Besht. The Besht has the circumcision held anyway, and during the post-circumcision blessing the child comes back to life.",
+   "tags": [
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "ובעז\"ה אשתו ילדה לו בן זכר לעת זקנותה"
+     ],
+     "confidence": 3,
+     "why": "His wife conceives in old age through the Besht's promise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "אשתו ילדה לו בן זכר לעת זקנותה"
+     ],
+     "confidence": 3,
+     "why": "The son's birth is a depicted event.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ולא ארכו הימים ומת בתוך ימי הלידה"
+     ],
+     "confidence": 3,
+     "why": "The infant dies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "עד שחזר נפש הילד אל קרבו",
+      "ובעה״י חי הילד לגמרי"
+     ],
+     "confidence": 3,
+     "why": "The Besht revives the dead child.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וניתז דם מהמילה עד שמי קורה"
+     ],
+     "confidence": 3,
+     "why": "The dead infant is miraculously revived.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "שאל ממנו אם יכין א״ע על הברית",
+      "וסנדק צוה לו לכבד אדם ידוע"
+     ],
+     "confidence": 3,
+     "why": "The brit is the setting of the climax, and the honours are assigned.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "והבטיח לו שבוודאי יהיה לו בנים",
+      "בוודאי יחיה הולד"
+     ],
+     "confidence": 3,
+     "why": "The Besht's promises come true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The plot arc is a promise that is fulfilled against appearances.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "בא להבעל שם טוב ברעש ורוגז"
+     ],
+     "confidence": 3,
+     "why": "The father angrily confronts the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ולא היה לו פנים עוד לדבר עם הבעש\"ט"
+     ],
+     "confidence": 2,
+     "why": "The father is embarrassed to face the Besht again.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "קיים את הילד הזה לאביו ולאמו"
+     ],
+     "confidence": 2,
+     "why": "The revival happens during the liturgical blessing after circumcision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אחרי שהוא מבטיח לו בהבטחה נאמנה"
+     ],
+     "confidence": 1,
+     "why": "The story turns on the reliability of the tzaddik's word.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "אשתו ילדה לו בן זכר"
+     ],
+     "confidence": 2,
+     "why": "The wife is referred to only as giving birth.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "הביאו את הילד לבה\"כ ומהל אותו"
+     ],
+     "confidence": 1,
+     "why": "The scene takes place in the synagogue (בית הכנסת), the nearest available setting tag.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:reception_of_hasidim",
+     "scope": "span",
+     "quotes": [
+      "והי' מזכיר תמיד לפני הבעל שם טוב"
+     ],
+     "confidence": 1,
+     "why": "The petitioner repeatedly presents his request to the Besht.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "resurrection of the dead",
+    "childlessness / barrenness petition",
+    "synagogue as setting"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0119"
+}

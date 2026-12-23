@@ -1,0 +1,112 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Nahman of Horodenka, who leans in to hear when his praises are told, given in two versions with explanations.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א היה מספר בשבחו של הרב הקדוש",
+   "end_quote": "ואם אינו עפ\"י מעשיו למה יעלה במעלות",
+   "hasidic": true,
+   "summary_en": "A rabbi told the praises of R. Nahman of Horodenka in his presence, and R. Nahman leaned close to listen. One version explains that R. Nahman had asked God to hear only what he needed to hear, so he could not hear praise of himself and thought Torah was being spoken. A second version says the rabbi praised him on purpose to expose him to ridicule, because he disapproved of asking for such a gift.",
+   "tags": [
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "היה מספר בשבחו של הרב הקדוש"
+     ],
+     "confidence": 2,
+     "why": "telling a tsaddik's praises is the depicted act the plot turns on",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "שיתנו לו במתנה שלא ישמע כ\"א מה שצריך לשמוע",
+      "כשאני מדבר ד\"ת אז שומע אפי' מרחוק"
+     ],
+     "confidence": 2,
+     "why": "a supernatural gift of selective hearing, with a proof given",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "וזה שאני מספר בשבחו אינו שומע"
+     ],
+     "confidence": 2,
+     "why": "he is shielded from hearing his own praise",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ויהי לצחוק בעיני כולם"
+     ],
+     "confidence": 2,
+     "why": "he is made a laughingstock",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ואם אינו עפ\"י מעשיו למה יעלה במעלות"
+     ],
+     "confidence": 1,
+     "why": "the rabbi objects to an undeserved spiritual rank",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "שלא הוטב היטב בעיני הרב זה שביקש מהש\"י"
+     ],
+     "confidence": 1,
+     "why": "another rabbi disapproves of R. Nahman's request and tests it",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "כמו שמצינו אצל א\"א ע\"ה שאחר המילה"
+     ],
+     "confidence": 2,
+     "why": "the explanation draws on a midrash about Abraham",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ביקש מהש\"י שיתנו לו במתנה"
+     ],
+     "confidence": 1,
+     "why": "a petition to God is the background of the story",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "praising a tsaddik in his presence",
+    "requesting spiritual gifts from God",
+    "variant versions of the same anecdote"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 9,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0104"
+}

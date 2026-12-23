@@ -1,0 +1,88 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A brief anecdote: the Besht asks someone why he stays so long in the mikveh and says that he himself, on immersing, closes his eyes once and sees all the worlds. It is a minimal narrated exchange, not a bare saying.",
+  "boundary_note": "Anecdote is very short and reported second-hand ('עוד שמעתי ממנו'); the person questioned is identified only in an earlier division."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד שמעתי ממנו ששאל אותו הבעש״ט",
+   "end_quote": "ורואה אני את כל העולמות",
+   "hasidic": true,
+   "summary_en": "The Besht asks a man why he lingers so long in the mikveh, saying that he himself only closes his eyes once while immersing and sees all the worlds.",
+   "tags": [
+    {
+     "tag": "practice:tvilah",
+     "scope": "span",
+     "quotes": [
+      "מפני מה הוא שוהא כ״כ במקוה",
+      "אני כשהולך למקוה אני מעמץ את העינים"
+     ],
+     "confidence": 3,
+     "why": "Ritual immersion and how long one stays in it is the subject",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "ורואה אני את כל העולמות"
+     ],
+     "confidence": 2,
+     "why": "The Besht sees the upper worlds while immersing",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ורואה אני את כל העולמות"
+     ],
+     "confidence": 2,
+     "why": "Supernatural sight of all the worlds",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:mikveh",
+     "scope": "span",
+     "quotes": [
+      "שוהא כ״כ במקוה"
+     ],
+     "confidence": 1,
+     "why": "The mikveh is the place discussed, but it is barely a scene",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "עוד שמעתי ממנו"
+     ],
+     "confidence": 1,
+     "why": "Framed as hearsay transmitted from a named informant",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The Besht questions and instructs an associate about his practice",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "contrast between lengthy and instantaneous mystical immersion (quality vs. duration of devotion)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 6,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0167"
+}

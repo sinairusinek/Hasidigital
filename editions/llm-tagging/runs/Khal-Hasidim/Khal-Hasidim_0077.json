@@ -1,0 +1,177 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative of the Besht's struggle with a sorcerer priest in Medzhybizh, with a second version reported from R. Leib of Sinami.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי שהיה כומר א' בק\"ק מעזיבוז",
+   "end_quote": "אחי ר׳ דוד סופר מאניפאליע",
+   "hasidic": true,
+   "summary_en": "A priest who was a great sorcerer persecutes the Jews of Medzhybizh. The Besht at first refuses to engage him, then prays against him, and predicts his downfall. The priest is stripped of his property by the town lord and leaves poor. In a variant version, the priest bewitches the Besht's wagon at a bridge and the Besht foretells the priest's bad end.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:magician",
+     "scope": "span",
+     "quotes": [
+      "כי הוא מכשף גדול וכשאתחיל עמו ירגיש תיכף"
+     ],
+     "confidence": 3,
+     "why": "The priest is a great sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "כי עשה לבעש״ט כישוף"
+     ],
+     "confidence": 3,
+     "why": "The priest casts sorcery on the Besht's wagon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ועשה צרות גדולות לישראל מאותן העיר",
+      "אני אתחיל לעסוק עמו"
+     ],
+     "confidence": 3,
+     "why": "The Besht confronts a hostile priest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:competition",
+     "scope": "span",
+     "quotes": [
+      "כשאתחיל עמו ירגיש תיכף"
+     ],
+     "confidence": 2,
+     "why": "A spiritual contest between the tsaddik and the sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The antagonist is a priest, and non-Jews are hired to free the wagon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "כי באו מן שר העיר ונטלו ממנו את רכושו וממונו"
+     ],
+     "confidence": 2,
+     "why": "The commissioner and the town lord are involved",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתחיל בתפלות ותיכף הרגיש הכומר"
+     ],
+     "confidence": 3,
+     "why": "The Besht acts against the priest through prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ובני העיר היו מציקים את הבעש\"ט שיתפלל לגרש"
+     ],
+     "confidence": 3,
+     "why": "The Besht shields the community from the persecutor",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The central arc is the tsaddik protecting the town from a hostile sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ואמר שיהיה לו מפלה",
+      "כיון שהוא יודע יהיה לו בודאי סוף רע"
+     ],
+     "confidence": 3,
+     "why": "The Besht predicts the priest's downfall, and it happens",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The arc turns on the fulfilled prediction",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "והוכרח לשלם לכל היהודים שבעיר לכאו״א תביעתם עד שנעשה עני"
+     ],
+     "confidence": 3,
+     "why": "The persecutor is punished and impoverished",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "והתחיל בתפלות ותיכף הרגיש הכומר"
+     ],
+     "confidence": 2,
+     "why": "The sorcerer supernaturally senses the Besht's prayers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והבעש\"ט עכב את העגלה והעמיד את הלאטאקס"
+     ],
+     "confidence": 1,
+     "why": "The Besht stops the bewitched wagon",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט על ההר א'",
+      "כשנסע הבעש״ט על הגשר אצל הרחיים"
+     ],
+     "confidence": 2,
+     "why": "The encounters happen while the Besht is travelling",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "variant versions of a tale cited from a named informant (oral transmission chain)",
+    "Christian clergy as antagonist"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0077"
+}

@@ -1,0 +1,129 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: on a Friday afternoon the Besht sends word for the town to flee, and the people escape across the Dniester before bandits arrive on Shabbat.",
+  "boundary_note": "Contains a running-head/page-number intrusion ('171 יד שלח שבחי הבעש״ט 172') mid-text"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל פ\"א קודם הבריחה",
+   "end_quote": "כי דר אח״כ בק\"ק קאלימינע",
+   "hasidic": true,
+   "summary_en": "On a Friday afternoon before an earlier flight, the Besht told all the townspeople to flee and himself crossed the Dniester to welcome Shabbat; the town followed, and when the bandits came on Shabbat they found no Jews, so all were saved.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Central arc: the Besht's warning saves the town from bandits",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "שלח הבעש״ט לכל אנשי העיר שינוסו כולם",
+      "ות\"ל שכולם ניצלו"
+     ],
+     "confidence": 3,
+     "why": "He shields the community from attack",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שלח הבעש״ט לכל אנשי העיר שינוסו כולם"
+     ],
+     "confidence": 2,
+     "why": "He knows of the coming raid in advance",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "וביום השבת באו הלסטים לעיר ולא מצאו היהודים"
+     ],
+     "confidence": 2,
+     "why": "The implied foreseen danger comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "The implicit forewarning is fulfilled",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "הי' בעש\"ק אחר חצות בעת שהיו כולם מבשלים לכבוד שבת",
+      "להדלי' נרות של שבת על המעבר"
+     ],
+     "confidence": 3,
+     "why": "Set on Friday and Shabbat; candles lit at the crossing",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "קודם הבריחה הראשונה שהי' קודם לבריחה זאת"
+     ],
+     "confidence": 2,
+     "why": "Refers to historical flights from haidamak/bandit raids",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "באו הלסטים לעיר ולא מצאו היהודים"
+     ],
+     "confidence": 2,
+     "why": "The threat comes from (presumably non-Jewish) bandits",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "באו הלסטים לעיר"
+     ],
+     "confidence": 1,
+     "why": "Threat from hostile bandits",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מחמי ז\"ל"
+     ],
+     "confidence": 1,
+     "why": "Framed as a tale heard from the narrator's father-in-law",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "flight from bandit/haidamak raids",
+    "crossing a river (Dniester)",
+    "oral transmission chain (heard from father-in-law)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 10,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0171"
+}

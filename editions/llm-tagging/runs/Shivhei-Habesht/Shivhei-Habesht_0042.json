@@ -1,0 +1,99 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short parenthetical anecdote, heard from 'our master', about R. Avraham trembling with awe as mohel while R. Menachem Nahum of Chernobyl served as sandak.",
+  "boundary_note": "text breaks off mid-sentence ('האיך (אפשרי לשאול שאלה כזו'); the answer likely continues beyond this division"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ומשם אדמו״ר נבג״מ שמענו שמוהר״מ מטשארנאביל",
+   "end_quote": "בעיני יפלא האיך (אפשרי לשאול שאלה כזו",
+   "hasidic": true,
+   "summary_en": "At a circumcision where R. Menachem Nahum of Chernobyl was sandak, R. Avraham the mohel recited the blessing in such awe that the knife fell from his hand; when R. Menachem Nahum asked him about this great awe, he answered that he wondered how such a question could even be asked.",
+   "tags": [
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "הי' סנדק והרב מ' אברהם ז\"ל הי' מוהל",
+      "וכאשר אמר ברכת המילה ביראה גדולה"
+     ],
+     "confidence": 3,
+     "why": "the setting is a brit milah, with sandak and mohel named",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "וכאשר אמר ברכת המילה ביראה גדולה",
+      "שאל הרב מוהר״מ אותו על היראה הגדולה"
+     ],
+     "confidence": 3,
+     "why": "awe of God is the story's theme",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "נפל הסכין מידו מפני פחד ורעדה"
+     ],
+     "confidence": 3,
+     "why": "the mohel is overcome with fear before God's greatness",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "מפני פחד ורעדה מגדולתו ית׳"
+     ],
+     "confidence": 3,
+     "why": "physical trembling makes the knife fall from his hand",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "וכאשר אמר ברכת המילה ביראה גדולה"
+     ],
+     "confidence": 1,
+     "why": "recitation of a liturgical blessing",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ואחרי זה שאל הרב מוהר״מ אותו"
+     ],
+     "confidence": 2,
+     "why": "an exchange between two Hasidic figures",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "the story illustrates R. Avraham's extraordinary fear of Heaven",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "chain of oral transmission (heard from our master)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0042"
+}

@@ -1,0 +1,175 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about R. Gedaliah of Zelichow performing a circumcision with a mysterious helper, later identified by the Maggid of Kozienice as Abraham our father.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "סיפור נפלא מהרב הקדוש אחד מן הצדיקים",
+   "end_quote": "מה מאוד תגדל : שמחתך",
+   "hasidic": true,
+   "summary_en": "During wartime R. Gedaliah of Zelichow travels to a village to circumcise a baby whose father has fled; with no Jew to serve as sandak, a shoemaker carrying a bench appears, holds the child, provides wine and vanishes; Gedaliah believes it was Elijah, but the Maggid of Kozienice tells him on arrival that it was Abraham our father.",
+   "tags": [
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "למול תינוק אחד ולהכניסו בבריתו של א\"א",
+      "וימל ר\"ג את הילד כראוי"
+     ],
+     "confidence": 3,
+     "why": "Circumcision is the central event, with the roles of mohel and sandak.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "אחד מן הצדיקים הנסתרים מו\"ה גדליה מזעליחוב"
+     ],
+     "confidence": 3,
+     "why": "R. Gedaliah is introduced as a hidden tzaddik.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:elijah_the_prophet",
+     "scope": "span",
+     "quotes": [
+      "כי ה' שלח לו אליהו מלאך הברית",
+      "הי' אליהו הנביא לכן שמחת"
+     ],
+     "confidence": 2,
+     "why": "Gedaliah believes the helper was Elijah; the Maggid corrects this to Abraham.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "ועת מלחמה הי' אז"
+     ],
+     "confidence": 2,
+     "why": "The story is set in wartime.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והי׳ מתירא כל אחד לנפשו",
+      "בהפחדו מפני שוד כי יבוא"
+     ],
+     "confidence": 3,
+     "why": "Fear of war leads the father to flee.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "ויברך ברכת אשר קידש ידיד מבטן בשמחה רבה",
+      "מה מאוד תגדל : שמחתך"
+     ],
+     "confidence": 3,
+     "why": "Religious joy at the mitzvah and at the revelation.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "ולאיש הזה הי' גם בקבוק יין"
+     ],
+     "confidence": 2,
+     "why": "Wine is used for the circumcision blessing.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "פתאום נעלם ממנו האיש הזה ואינו"
+     ],
+     "confidence": 3,
+     "why": "The helper appears miraculously and then vanishes.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ידעתי כי תשפוט בשכלך אשר האיש הסנדלר"
+     ],
+     "confidence": 3,
+     "why": "The Maggid knows Gedaliah's experience and thoughts without being told.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אלו ידעת כי זה הי' א\"א ע\"ה"
+     ],
+     "confidence": 3,
+     "why": "The shoemaker is revealed afterwards to have been Abraham.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "להמגיד הקדוש מקאזניץ זי\"ע"
+     ],
+     "confidence": 1,
+     "why": "The Maggid of Kozienice appears, though he functions as a rebbe rather than as a preacher.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכאשר בא הרב ר\"ג להמגיד הקדוש מקאזניץ"
+     ],
+     "confidence": 2,
+     "why": "Gedaliah travels to the Maggid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ראה אותה בוכה על בעלה כי איננו"
+     ],
+     "confidence": 3,
+     "why": "The new mother weeps for her absent husband.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "ויתפלא ר\"ג על המחזה הנוראה הזאת"
+     ],
+     "confidence": 1,
+     "why": "He encounters a supernatural figure while awake.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "Abraham the patriarch appears in disguise",
+    "a sandak supplied by heaven",
+    "source citation copied from Shem ha-Gedolim he-Hadash"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 18,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0250"
+}

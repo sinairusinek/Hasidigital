@@ -1,0 +1,160 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: on the way to Brody the Besht trembles at night after his heavenly teacher warns him against the honor awaiting him, and in Brody he plays with the horses to avoid pride.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר' אהרן דק\"ק מעזיבוז שסיפר",
+   "end_quote": "יראת חטא חוטא של הבעש\"ט",
+   "hasidic": true,
+   "summary_en": "On a journey to Brody the Besht trembles at night because his heavenly master warned him that great honor there could make him lose everything; when Brody's notables come to greet him, he plays with the horses to keep himself humble.",
+   "tags": [
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "ובלילה חרד הבעש״ט וארכובותיו דא לדא נקשן",
+      "ונתחרדתי עד מאוד"
+     ],
+     "confidence": 3,
+     "why": "The Besht's knees knock together in trembling.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ונתחרדתי עד מאוד"
+     ],
+     "confidence": 3,
+     "why": "He is afraid of losing his spiritual attainment.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ויעשו לך כבוד גדול אם ח\"ו לא תתחזק"
+     ],
+     "confidence": 3,
+     "why": "The danger of pride from honor is the story's theme.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "והוא התחיל לשחק עם הסוסי' ולהחליק אותם"
+     ],
+     "confidence": 3,
+     "why": "He humbles himself before the honoring notables.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:resisting_temptation",
+     "scope": "span",
+     "quotes": [
+      "והוא התחיל לשחק עם הסוסי' ולהחליק אותם"
+     ],
+     "confidence": 2,
+     "why": "He resists the temptation of honor and fame.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "עד היכן מגעת יראת חטא חוטא של הבעש\"ט"
+     ],
+     "confidence": 3,
+     "why": "Explicit fear of sin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "עד שהעיר ר׳ צבי סופר משנתו"
+     ],
+     "confidence": 3,
+     "why": "R. Zvi the scribe is a character.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שבא אליו רבי ושאל אותי מי יותר טוב"
+     ],
+     "confidence": 3,
+     "why": "His heavenly teacher appears to him and speaks.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "שבא אליו רבי ושאל אותי מי יותר טוב"
+     ],
+     "confidence": 2,
+     "why": "A supernatural disclosure by his master.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א נסע הבעש״ט לק\"ק בראד ולן במקום אחד"
+     ],
+     "confidence": 3,
+     "why": "The story happens on the Besht's journey and arrival in Brody.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אתה תבוא לק\"ק בראד ויעשו לך כבוד גדול"
+     ],
+     "confidence": 2,
+     "why": "The predicted honor comes true when the notables greet him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The point is to show the Besht's fear of sin and humility.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר' אהרן דק\"ק מעזיבוז שסיפר לפני הרב"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as told by a named teller before the rabbi.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "comparison with the patriarch Abraham",
+    "honor (kavod) as spiritual danger",
+    "chain of oral transmission"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 13,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0053"
+}

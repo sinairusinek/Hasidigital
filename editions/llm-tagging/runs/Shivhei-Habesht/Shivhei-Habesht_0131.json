@@ -1,0 +1,117 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote about R. Eliezer of Amsterdam's journey to the Land of Israel to meet R. Nahman of Horodenka so the two could bring the redeemer, ending in R. Eliezer's death before they met.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב הנ\"ל שהלך לא\"הק",
+   "end_quote": "מת ר' אליעזר בעו\"ה",
+   "hasidic": true,
+   "summary_en": "R. Eliezer of Amsterdam travels to the Land of Israel because R. Nahman of Horodenka had said that together there they would bring the redeemer. He finds that R. Nahman has left for abroad. R. Nahman hurries back, but R. Eliezer dies before he arrives.",
+   "tags": [
+    {
+     "tag": "characters-and-roles:messiah",
+     "scope": "span",
+     "quotes": [
+      "שנינו באה״ק נביא את הגואל"
+     ],
+     "confidence": 3,
+     "why": "The plan to bring the redeemer motivates the whole plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:eschatology",
+     "scope": "span",
+     "quotes": [
+      "כשנהי' אנחנו שנינו באה״ק נביא את הגואל"
+     ],
+     "confidence": 3,
+     "why": "Messianic redemption is expected.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Land of Israel is the destination and the setting.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ועד שלא בא לאה״ק מת ר' אליעזר"
+     ],
+     "confidence": 3,
+     "why": "R. Eliezer's death is the climax.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "וכשראה את ר׳ שמשון בן ר׳ נחמן"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman's son appears and speaks.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שהלך לא\"הק ר׳ אליעזר מאמשטרדם בשביל ר׳ נחמן"
+     ],
+     "confidence": 2,
+     "why": "R. Eliezer travels in order to join R. Nahman.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "אמר ווי ווי אני באתי בשבילו"
+     ],
+     "confidence": 2,
+     "why": "R. Eliezer laments when he finds R. Nahman gone.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:failure",
+     "scope": "span",
+     "quotes": [
+      "כשנהי' אנחנו שנינו באה״ק נביא את הגואל"
+     ],
+     "confidence": 1,
+     "why": "The planned redemption fails because the two never meet.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story concerns the relationship between two righteous men of the Besht's circle.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "emigration (aliyah) to the Land of Israel",
+    "missed meeting / bad timing thwarting redemption",
+    "communal welcome reception"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 7,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0131"
+}

@@ -1,0 +1,165 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht's promise of a son to a childless man in Medzhibozh and the dead infant's revival at the circumcision.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בק\"ק מעזיבוז הי' איש א׳ חשוכי בנים",
+   "end_quote": "ובעז\"ה חי הילד לגמרי.",
+   "hasidic": true,
+   "summary_en": "A childless man in Medzhibozh is promised a son by the Besht. The son is born in the man's old age and dies soon after, and the father angrily reproaches the Besht. The Besht insists that the child will live and has the circumcision performed on the dead infant. During the post-circumcision blessing the child's soul returns and he lives.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The Besht's promise of children, and later of the child's life, comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "והבטיח לו שבוודאי יהיו לו בנים",
+      "הלא אמרתי שיהי' לך בנים בוודאי יחיה הילד"
+     ],
+     "confidence": 3,
+     "why": "The Besht predicts sons and the child's survival.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "אשתו ילדה לו בן זכר לעת זקנותה"
+     ],
+     "confidence": 3,
+     "why": "A childless couple conceives in old age through the tzaddik's promise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "אשתו ילדה לו בן זכר לעת זקנותה"
+     ],
+     "confidence": 3,
+     "why": "The birth of the son is depicted.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ומת בתוך ימי הלידה",
+      "גם רוח חיים אין בו"
+     ],
+     "confidence": 3,
+     "why": "The infant dies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:circumcision",
+     "scope": "span",
+     "quotes": [
+      "שאל ממנו אם יכין א\"ע על הברית ואת מי יכבד",
+      "וסנדק צוה לו לכבד אדם ידוע",
+      "הביאו את הילד לבה״כ ומהל אותו"
+     ],
+     "confidence": 3,
+     "why": "The brit milah, with the honours assigned by the Besht, is the central scene.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:lifesaving",
+     "scope": "span",
+     "quotes": [
+      "שהה הרבה עד שחזר נפש הילד אל קרבו"
+     ],
+     "confidence": 3,
+     "why": "The Besht revives the dead child.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וניתז דם מהמילה עד שמי קורה",
+      "ובעז\"ה חי הילד לגמרי"
+     ],
+     "confidence": 3,
+     "why": "The resurrection is a discrete miracle.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ומיד בא להבעש״ט ברעש ורוגז"
+     ],
+     "confidence": 3,
+     "why": "The father angrily reproaches the Besht.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "והמתין עד בוש",
+      "ולא היה לו פנים לדבר עוד עם הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "The father is too ashamed to face the Besht again.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתחיל הרב לומר ברכות שאחר המילה",
+      "קיים את הילד הזה לאביו ולאמו"
+     ],
+     "confidence": 2,
+     "why": "The revival happens during the liturgical blessing after the circumcision.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אחרי שהוא מבטיח לו בהבטחה נאמנה"
+     ],
+     "confidence": 1,
+     "why": "The story turns on trust in the tzaddik's promise against appearances.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "אשתו ילדה לו בן זכר לעת זקנותה"
+     ],
+     "confidence": 2,
+     "why": "The wife appears only as the one who bears the child.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "resurrection of the dead",
+    "childlessness"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 19,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0204"
+}

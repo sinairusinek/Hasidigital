@@ -1,0 +1,118 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht making a tree burst into flame to warm his freezing travel companions on a winter journey.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד סיפר לי ר' פסח הנ\"ל",
+   "end_quote": "וגער בו הבעש\"ט שלא יסתכל",
+   "hasidic": true,
+   "summary_en": "On a freezing winter journey from Kaminka, the Besht touched a tree with his finger and set it alight so his companions could warm themselves, then rebuked R. Barukh for looking back to see what became of the tree.",
+   "tags": [
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole story takes place during the Besht's journey home.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ונגע באילן אחד באצבעו ודלק האילן"
+     ],
+     "confidence": 3,
+     "why": "The tree ignites miraculously at his touch.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "עוד סיפר לי ר' פסח הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "The tale is framed as told by a named informant.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "במקום פלוני נתפלל מנחה"
+     ],
+     "confidence": 1,
+     "why": "The planned afternoon prayer sets the travel goal.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "וגער בו הבעש\"ט שלא יסתכל"
+     ],
+     "confidence": 2,
+     "why": "R. Barukh is forbidden to look at the tree.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "וגער בו הבעש\"ט שלא יסתכל"
+     ],
+     "confidence": 1,
+     "why": "The Besht rebukes him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ונסע עמו בצוותא חדא ר' ברוך מקאמינקע"
+     ],
+     "confidence": 1,
+     "why": "R. Barukh travels with the Besht and is corrected by him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "והסופר ישן עמו"
+     ],
+     "confidence": 1,
+     "why": "A 'sofer' travels with them; his role may be secretary rather than scribe.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "ואנו כולנו נתגבר עלינו הקור"
+     ],
+     "confidence": 1,
+     "why": "The Besht saves his companions from dangerous cold.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "winter cold as a peril on the road",
+    "forbidden gaze at the aftermath of a wonder"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 8,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0060"
+}

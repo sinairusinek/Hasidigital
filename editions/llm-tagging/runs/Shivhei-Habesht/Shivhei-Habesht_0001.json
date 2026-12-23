@@ -1,0 +1,419 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "One continuous narrative of R. Eliezer's captivity and service to the king, Elijah's promise of a son, and the Besht's birth, orphanhood and childhood deeds, ending with his victory over the werewolf-sorcerer and his life as watchman of the study house.",
+  "boundary_note": "contains an inserted variant episode ('ובכתבים כתוב') of the naval battle; the episodes could arguably be split into several stories"
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "הרב מ' אליעזר אביו של הבעש״ט",
+   "end_quote": "שהוא ישן כל הלילה מרישא לסיפא",
+   "hasidic": true,
+   "summary_en": "The Besht's father Eliezer is taken captive and rises to serve a king through dream-revealed war counsel. He refrains from touching the minister's daughter given him as a wife, and when she releases him, Elijah promises him a son. The orphaned Besht grows up, goes off alone to the forest, sings with the schoolchildren, slays a sorcerer turned werewolf sent by Satan, and becomes a hidden watchman of the study house.",
+   "tags": [
+    {
+     "tag": "folkloristics:story_type_birth_of_the_tsaddik",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the miraculous background and birth of the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:birth",
+     "scope": "span",
+     "quotes": [
+      "ונולד להם הבעש״ט לעת זקנותם"
+     ],
+     "confidence": 3,
+     "why": "birth depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:pregnancy",
+     "scope": "span",
+     "quotes": [
+      "שהיו שניהם סמוך למאה שנה"
+     ],
+     "confidence": 2,
+     "why": "conception in extreme old age after a heavenly promise",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:elijah_the_prophet",
+     "scope": "span",
+     "quotes": [
+      "ובהיותו בדרך נגלה אליו אליהו ז\"ל"
+     ],
+     "confidence": 3,
+     "why": "Elijah appears and promises a son",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "בזכות זה יוולד לך בן שיאיר עיני ישראל"
+     ],
+     "confidence": 3,
+     "why": "Elijah's prediction comes true",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "הרב מ' אליעזר אביו של הבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "the Besht's parents are the main characters",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "ונתגלה לו בחלום אל תדחק את השעה",
+      "וישאל ע\"פ שאלת חלום"
+     ],
+     "confidence": 3,
+     "why": "dream revelations drive the plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "עצת ה' שהורוהו מן השמים",
+      "וגילו לו מן השמים שעדיין צריך"
+     ],
+     "confidence": 3,
+     "why": "heavenly disclosures",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ויספר למלך את אשר גילו לו מן השמים"
+     ],
+     "confidence": 2,
+     "why": "he receives answers from heaven",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:fasting",
+     "scope": "span",
+     "quotes": [
+      "אני אתענה הפסקה"
+     ],
+     "confidence": 3,
+     "why": "fast before the dream question",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "וישרת את אדוניו באמונה",
+      "שהערל המכשף מוטל נבילתו לארץ"
+     ],
+     "confidence": 3,
+     "why": "captors, master, minister, king, sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "ויעשהו לשר צבא מלחמותיו"
+     ],
+     "confidence": 3,
+     "why": "serves the king and his minister",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "פ\"א הי' להמלך איזה מלחמה גדולה"
+     ],
+     "confidence": 1,
+     "why": "the king's war frames the episode (legendary)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "ושבו אותו בשבי'"
+     ],
+     "confidence": 1,
+     "why": "captivity, though no ransom is paid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marriage",
+     "scope": "span",
+     "quotes": [
+      "ויתן לו לאשה את בת המשנה"
+     ],
+     "confidence": 3,
+     "why": "forced marriage to the minister's daughter",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sexual_abstinence",
+     "scope": "span",
+     "quotes": [
+      "אבל הרב לא נגע בה בעז\"ה",
+      "מה מום מצאת בי שלא נגעת בי"
+     ],
+     "confidence": 3,
+     "why": "abstains from the gentile wife",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:resisting_temptation",
+     "scope": "span",
+     "quotes": [
+      "וראה כל התחבולות שלא ישב בביתו"
+     ],
+     "confidence": 2,
+     "why": "avoids the wife",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lust",
+     "scope": "span",
+     "quotes": [
+      "כ\"א כאשר כלה תאוותו"
+     ],
+     "confidence": 2,
+     "why": "the Besht's soul drawn down only once desire ceased",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:marital_relationship",
+     "scope": "span",
+     "quotes": [
+      "ואין אתה עושה עמי כדרך כל הארץ"
+     ],
+     "confidence": 2,
+     "why": "unconsummated marriage depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ויאמר לה יהודי אנכי"
+     ],
+     "confidence": 2,
+     "why": "the wife learns he is a Jew",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "ומרוב עניותה נעשית מילדת",
+      "ומיד שילחה אותו לארצו"
+     ],
+     "confidence": 3,
+     "why": "the mother and the minister's daughter act in small roles",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "והגיע עת אביו הנ\"ל למות"
+     ],
+     "confidence": 3,
+     "why": "the father's deathbed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "הי' עוסק בתורה ותפלה בחדר מיוחד",
+      "ויתנו אותו למלמד שילמוד עמו"
+     ],
+     "confidence": 2,
+     "why": "learning depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "לבה״כ לאמר איש״ר וקדושה ואמן"
+     ],
+     "confidence": 2,
+     "why": "leads the children in responses",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:solitude",
+     "scope": "span",
+     "quotes": [
+      "הוא בורח אל היער להתבודד שם"
+     ],
+     "confidence": 3,
+     "why": "the child seeks seclusion in the forest",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:music",
+     "scope": "span",
+     "quotes": [
+      "הי' מזמר עמהם בקול נעים ובחשק רב"
+     ],
+     "confidence": 3,
+     "why": "sings with the children",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:demons",
+     "scope": "span",
+     "quotes": [
+      "ויתלבש השטן במכשף אחד"
+     ],
+     "confidence": 2,
+     "why": "Satan acts through the sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:magician",
+     "scope": "span",
+     "quotes": [
+      "ויתלבש השטן במכשף אחד"
+     ],
+     "confidence": 3,
+     "why": "a gentile sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:magic",
+     "scope": "span",
+     "quotes": [
+      "נתהפך המכשף לחי רעה הנקר' וואקילאק"
+     ],
+     "confidence": 3,
+     "why": "the werewolf transformation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "וינוסו כול' מפחדו",
+      "לכן לא תירא משום דבר"
+     ],
+     "confidence": 3,
+     "why": "the children's terror and the father's charge not to fear",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ויכהו על מצחו וימת"
+     ],
+     "confidence": 3,
+     "why": "the Besht against the sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "כי הוא יעמוד עליו ויהרגהו בשם ה׳"
+     ],
+     "confidence": 3,
+     "why": "protects the children",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולמחרתו נמצא שהערל המכשף מוטל נבילתו"
+     ],
+     "confidence": 2,
+     "why": "the werewolf blow kills the sorcerer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "ולמחרתו נמצא שהערל המכשף מוטל נבילתו לארץ"
+     ],
+     "confidence": 1,
+     "why": "the sorcerer's death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "ומאז נעשה שומר לבהמ\"ד"
+     ],
+     "confidence": 3,
+     "why": "watchman of the study house",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:hidden_righteous",
+     "scope": "span",
+     "quotes": [
+      "וכסבורים היו שהוא ישן כל הלילה"
+     ],
+     "confidence": 2,
+     "why": "conceals his night worship",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:meditation",
+     "scope": "span",
+     "quotes": [
+      "ועבד עבודתו עבודה תמה"
+     ],
+     "confidence": 1,
+     "why": "secret night vigils",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_protection",
+     "scope": "span",
+     "quotes": [
+      "וירץ אליו ויכהו על מצחו וימת"
+     ],
+     "confidence": 1,
+     "why": "the werewolf episode",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "captivity / slavery",
+    "werewolf / shapeshifting",
+    "Satan as cosmic adversary of holy service",
+    "heavenly war counsel given to a gentile king",
+    "orphanhood",
+    "the child as belfer (teacher's assistant)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 44,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0001"
+}

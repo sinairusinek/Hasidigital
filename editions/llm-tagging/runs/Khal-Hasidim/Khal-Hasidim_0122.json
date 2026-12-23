@@ -1,0 +1,132 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short narrative: R. David Firkus dreams of four men standing beside the Besht, and the Maggid later identifies the unknown one as the Ari. It is followed by a brief appended anecdote: the Besht calls R. Hayyim Zanzer a spark of Rabbi Yohanan ben Zakkai, and the Maggid confirms it from his face.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "פ\"א חלם הרב מו' דוד פירקוס",
+   "end_quote": "כי הי' לו צורת ריב״ז ממש",
+   "hasidic": true,
+   "summary_en": "R. David Firkus dreams of the Besht with four men, one of them Elijah and one unknown. After the Besht's death he describes the unknown man to the Maggid, who says it was the Ari. The Maggid also confirms the Besht's claim that R. Hayyim Zanzer of Brody is a spark of Rabbi Yohanan ben Zakkai, since he had his very face.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "חלם הרב מו' דוד פירקוס איך שבא להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "the whole first anecdote is a dream",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:elijah_the_prophet",
+     "scope": "span",
+     "quotes": [
+      "והג׳ הי׳ אליהו ז\"ל"
+     ],
+     "confidence": 3,
+     "why": "Elijah appears in the dream",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "הי׳ אצל הרב המגיד הקדוש"
+     ],
+     "confidence": 1,
+     "why": "the Maggid (of Mezeritch) appears; his title is maggid, though he acts as a tsaddik here",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "וגם הי' בוש מלשאול את הבעש\"ט"
+     ],
+     "confidence": 2,
+     "why": "he is too ashamed to ask the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "אמר המגיד זהו האר\"י הקדוש ז\"ל"
+     ],
+     "confidence": 3,
+     "why": "the unknown figure is identified only later",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "שהוא ניצוץ ריב\"ז",
+      "זהו האר\"י הקדוש ז\"ל"
+     ],
+     "confidence": 2,
+     "why": "the Besht and the Maggid know hidden identities of souls",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:reincarnation",
+     "scope": "span",
+     "quotes": [
+      "שהוא ניצוץ ריב\"ז"
+     ],
+     "confidence": 2,
+     "why": "a soul-spark of an ancient sage lives in a contemporary",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "אחר הסתלקותו"
+     ],
+     "confidence": 1,
+     "why": "the Besht's passing is mentioned only as a time marker",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_other_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "אחר הסתלקותו הי׳ אצל הרב המגיד הקדוש"
+     ],
+     "confidence": 2,
+     "why": "after the Besht's death the disciple goes to the Maggid",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ושאל ממנו האיך תוארו וצורתו ותנועותיו"
+     ],
+     "confidence": 1,
+     "why": "a disciple consults a master about his dream",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the Ari / Lurianic figure appearing in a Hasidic dream",
+    "physiognomy: recognising a soul by facial appearance",
+    "the Besht's heavenly entourage"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0122"
+}

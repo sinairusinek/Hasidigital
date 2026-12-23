@@ -1,0 +1,189 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A single narrative, passed down through a chain of tellers, about an unnamed rabbi-author who dreams of Samael accusing a pious leaseholder before the heavenly court and then ransoms him; no Hasidic figure takes part.",
+  "boundary_note": "Page-break artifacts ('55 דכפר שבחי הבעש״ט 56 57') interrupt the text mid-sentence."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עוד שמעתי מר׳ זעליג הנ\"ל ששמע",
+   "end_quote": "שח\"ו הס״מ גובה זה מהקדושה",
+   "hasidic": false,
+   "summary_en": "A rabbi dreams that he sees Samael, in the form of a dog, accuse a village leaseholder before the heavenly court of robbing his gentiles; the court rules that the lord will seize the man's property and imprison his family, or else one of his children will apostatize; the rabbi warns him, the man chooses prison, and the rabbi collects money to ransom him.",
+   "tags": [
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "שראה המחבר בחלום שנכנס להיכל אחד בגן עדן",
+      "וניער הרב משנתו"
+     ],
+     "confidence": 3,
+     "why": "The whole heavenly scene is a dream that drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:heaven",
+     "scope": "span",
+     "quotes": [
+      "שנכנס להיכל אחד בגן עדן"
+     ],
+     "confidence": 3,
+     "why": "The accusation scene takes place in a palace in paradise.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:angel_of_death",
+     "scope": "span",
+     "quotes": [
+      "שנכנס הס״מ בדמות כלב להיכל זה"
+     ],
+     "confidence": 2,
+     "why": "Samael appears as an agent, here acting as the accuser.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "ושם ישב ב\"ד והלשין בפניהם",
+      "וכתבו לו פסק דין"
+     ],
+     "confidence": 2,
+     "why": "A heavenly court hears the case and issues a verdict.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "והברירה ביד המוכסין",
+      "ושלח אחרי המוכסין וסיפר לו המאורע"
+     ],
+     "confidence": 2,
+     "why": "The accused is a village leaseholder (מוכסן).",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "ובכל שנה גזל את הנכרים שלו",
+      "כמה להרחיק א״ע מן גזל גוי"
+     ],
+     "confidence": 3,
+     "why": "The ban on robbing gentiles is the core issue.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "שלקח האדון כל אשר לו ותפס אותו וב\"ב בתפיסה"
+     ],
+     "confidence": 3,
+     "why": "The leaseholder is punished by Heaven's decree.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "ובכל שנה גזל את הנכרים שלו",
+      "שיקח האדון את כל אשר לו"
+     ],
+     "confidence": 3,
+     "why": "He cheats his gentiles and is seized by the noble.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:converts_and_conversion",
+     "scope": "span",
+     "quotes": [
+      "או שישתמד אחד מזרעו",
+      "ולא ישתמד ח\"ו אחד מזרעו"
+     ],
+     "confidence": 2,
+     "why": "The apostasy of a child is one of the two possible punishments.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "והוצרך הרב לטלטל עצמו ולקבץ ממון",
+      "ופדה אותו וב\"ב"
+     ],
+     "confidence": 3,
+     "why": "The rabbi travels to collect money and ransoms the imprisoned family.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:redemption_of_captives",
+     "scope": "span",
+     "quotes": [
+      "ופדה אותו וב\"ב"
+     ],
+     "confidence": 3,
+     "why": "Duplicate of the ransom tag.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "וכן הי׳ שלקח האדון כל אשר לו"
+     ],
+     "confidence": 2,
+     "why": "The decree seen in the dream comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "יצא כרוז מלמעלה שיפסקו לו דינו"
+     ],
+     "confidence": 1,
+     "why": "A heavenly proclamation is heard in the dream.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "not-a-hasidic-story:virtues",
+     "scope": "span",
+     "quotes": [
+      "מכאן צריך לראות האדם כמה להרחיק א״ע"
+     ],
+     "confidence": 2,
+     "why": "The story is framed as a moral lesson against robbing gentiles.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:mention_only",
+     "scope": "span",
+     "quotes": [
+      "ויקח אותו וב\"ב בתפיסה"
+     ],
+     "confidence": 1,
+     "why": "His household, presumably including his wife, is mentioned only.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "heavenly accusation / Satan as accuser (kategor)",
+    "choice between two punishments",
+    "robbery of gentiles (gezel goy)",
+    "transmission chain via a manuscript"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 22,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0055"
+}

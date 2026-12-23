@@ -1,0 +1,165 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht in Istanbul healing a rich man's blind son with holy names, then reversing the cure because of the wife's mockery.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "בסטאמבול הי' איש א׳ עשיר מופלג",
+   "end_quote": "אבל אתה לא תהנה מהם והלך מאתם כך",
+   "hasidic": true,
+   "summary_en": "In Istanbul the Besht promises to cure a rich man's blind son. The wife scorns him and the holy names, so he restores the boy's sight to prove their power and then takes it away again, refusing payment.",
+   "tags": [
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "ירפאנו רפואה שלימה",
+      "ומיד צוה להביא גמרא לפניו וצוה לו לקרות"
+     ],
+     "confidence": 3,
+     "why": "the Besht cures the boy's blindness after the doctors failed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:use_of_holy_names",
+     "scope": "span",
+     "quotes": [
+      "ומה יועיל זה בשמות",
+      "שלא האמינ' בכח פעולת שמות הק'"
+     ],
+     "confidence": 3,
+     "why": "the healing works through holy names",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "וקרא כדרך כל הארץ",
+      "העביר הרב ידו על עיניו וחזר לבראשונה"
+     ],
+     "confidence": 3,
+     "why": "sight is restored and then removed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובהיו' הבעש״ט בק\"ק הנ\"ל"
+     ],
+     "confidence": 2,
+     "why": "the Besht is passing through Istanbul on his journey",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "Istanbul is a stop on the Besht's journey toward the Land of Israel, which is only implied",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "ויחרה אף הבעש״ט",
+      "ותכעוס על בעלה"
+     ],
+     "confidence": 3,
+     "why": "the wife and the Besht are both angry",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "העביר הרב ידו על עיניו וחזר לבראשונה"
+     ],
+     "confidence": 3,
+     "why": "the cure is withdrawn because of the wife's mockery",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "אסור לך ליהנות מהם"
+     ],
+     "confidence": 2,
+     "why": "he declares that she is forbidden to benefit from the holy names",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "כי לא הלך בבגדים חשובים"
+     ],
+     "confidence": 2,
+     "why": "she despises him because of his plain clothes",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:major_character",
+     "scope": "span",
+     "quotes": [
+      "ותבזהו בעיניה",
+      "אתה המרשעת שלגלגת משמות הקדושים"
+     ],
+     "confidence": 3,
+     "why": "the wife's scorn drives the outcome",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ותכעוס על בעלה ותאמר למה הבאת אותו אלי"
+     ],
+     "confidence": 2,
+     "why": "the skeptical wife is set against the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ובקשו אותו בקידה ובהשתחווי'"
+     ],
+     "confidence": 1,
+     "why": "the family is humbled and begs him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:virtues",
+     "scope": "span",
+     "quotes": [
+      "לא רציתי לעשות לכבודי ח\"ו או בשביל מעות"
+     ],
+     "confidence": 2,
+     "why": "he refuses money and acts only to sanctify God's name",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "skepticism toward a wonder-worker",
+    "sanctification of God's name (kiddush ha-shem) as the motive for a miracle",
+    "a cure revoked after it is given",
+    "refusal of payment"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0191"
+}

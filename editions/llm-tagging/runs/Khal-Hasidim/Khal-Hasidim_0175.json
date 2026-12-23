@@ -1,0 +1,164 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A narrative episode about R. Shneur Zalman of Liadi: his arrest in Petersburg under Tsar Paul, his prediction of Paul's death, and his release and favour under Alexander.",
+  "boundary_note": "Refers back to earlier episodes (Avigdor the informer, R. Shaul 'הנ\"ל') and forward ('כאשר נספר זאת לקמן'), so it is part of a longer serial biography."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "ויהי במשך איזה שנים אחרי׳ היה מוכרח",
+   "end_quote": "כאשר נספר כ\"ז לפני הקורא",
+   "hasidic": true,
+   "summary_en": "A Stolin merchant carelessly tells a disguised Tsar Paul that the Rav of Liadi is in Petersburg, so the Rav is imprisoned for life with his attendant R. Shaul. The Rav foresees Paul's assassination and senses the news of his death. He is freed by Alexander on 29 Kislev, reveals the assassins to him, and returns home in honour.",
+   "tags": [
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "וצוה הקיסר להושיבו במשמר מקום אשר אסירי המלך אסורים",
+      "ויתן ה' את חן הרב בעיני הקייסר אלכסנדר ויחפישהו ממאסרו"
+     ],
+     "confidence": 3,
+     "why": "The plot turns on the Tsars imprisoning and then freeing him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "פגש אותו הקיסר כי היה דרכו של הקיסר לילך יחידי"
+     ],
+     "confidence": 2,
+     "why": "He deals with the non-Jewish Tsars.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ויאמר להר\"ש אין זה קייסר פאוויל אינו רואה בו תבנית קייסר",
+      "אבל אחר שלשים יום נהרג הקייסר ע\"י שבעה פוחזים"
+     ],
+     "confidence": 3,
+     "why": "He foretells Paul's death and it comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The prediction that comes true is a central arc.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אולם הרב הרגיש זאת מחכמה האלקות אשר נוססה בו",
+      "וימצא לו תחבולה המצאה חדשה אשר ממנה נתוודע"
+     ],
+     "confidence": 3,
+     "why": "He senses the Tsar's death and uncovers the assassins.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "אבל אחר שלשים יום נהרג הקייסר ע\"י שבעה פוחזים"
+     ],
+     "confidence": 3,
+     "why": "The assassination of Paul I and Alexander's accession.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "קול מכל פעמוני פ\"ב מייללים על מיתת הקיסר"
+     ],
+     "confidence": 3,
+     "why": "The Tsar's death is a depicted event.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:holidays",
+     "scope": "span",
+     "quotes": [
+      "וזה היה ביום כ\"ט כסליו נר חמישי מהדלקת נרות חנוכה"
+     ],
+     "confidence": 2,
+     "why": "He is released on Hanukkah.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "כי מסר אותו אביגדור הנ\"ל כאשר כתבנו למעלה",
+      "ועכ\"ז הפיקו לו מצוקים מבני עמינו"
+     ],
+     "confidence": 2,
+     "why": "Jewish opponents informed on him and harassed him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "ועכ\"ז הפיקו לו מצוקים מבני עמינו"
+     ],
+     "confidence": 2,
+     "why": "He is persecuted by antagonists.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_master_disciple_relationship",
+     "scope": "span",
+     "quotes": [
+      "ואז ישב עמו הר׳ שאול הנ\"ל כל ימי שבתו במשמר"
+     ],
+     "confidence": 1,
+     "why": "His attendant R. Shaul stays with him in prison and is part of the predictions.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "היה מוכרח הרב ז\"ל להיות בפ\"ב מאיז עסק השייך לכלל"
+     ],
+     "confidence": 1,
+     "why": "His stay in Petersburg is what triggers the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "והיה ירא כי לא יעשה הרב איזה קנוניא עם שריו"
+     ],
+     "confidence": 1,
+     "why": "The Tsar fears a conspiracy.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "imprisonment of a tsaddik",
+    "informing (mesirah) to the authorities",
+    "careless speech by a Jew endangering the tsaddik",
+    "royal favour toward a tsaddik"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0175"
+}

@@ -1,0 +1,147 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the arrest of R. Aharon ha-Levi of Strashelye and R. Dov Ber of Lubavitch after an informer denounced them, and about their release in Kislev.",
+  "boundary_note": "Opens by continuing a series of Kislev deliverance stories ('עתה נסיים הסיפור'), but this episode is complete in itself."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "עתה נסיים הסיפור מישועת החודש הזה",
+   "end_quote": "נפדו כולם בחודש כסליו זכותם יגן עלינו",
+   "hasidic": true,
+   "summary_en": "A Vitebsk notable who hated the hasidim informed on R. Dov Ber of Lubavitch and R. Aharon of Strashelye to the governor Khovansky. Both were arrested on Shabbat. The informer slipped by calling Dov Ber 'rebbe', and Dov Ber was freed after almost a year. R. Aharon's ecstatic kiddush impressed the adjutant, so his conditions were eased and he was released on Rosh Hodesh Kislev.",
+   "tags": [
+    {
+     "tag": "social:relations_with_the_authorities",
+     "scope": "span",
+     "quotes": [
+      "והלשין את שני הרבנים הנ\"ל לפני שר המדינה",
+      "וגם היה נצרך להתראות כל יום לפני הפאליצייא"
+     ],
+     "confidence": 3,
+     "why": "Denunciation to the governor, imprisonment, interrogation",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "חאוונסקי אשר היה שונא ישראל מאד",
+      "ושמע האדיוטאנט את הקדוש אשר עשה"
+     ],
+     "confidence": 3,
+     "why": "The governor and his adjutant interact with the rabbis",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "חרה אפו על עדת החסידים",
+      "עמד נגדם המסור להלשין אותם בפניהם"
+     ],
+     "confidence": 3,
+     "why": "Informer against the hasidic leaders",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "חרה אפו על עדת החסידים"
+     ],
+     "confidence": 2,
+     "why": "A Jewish notable opposed to the hasidim",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "הראה בראיות כי שקר ענה המסור"
+     ],
+     "confidence": 3,
+     "why": "The informer's false accusations",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:pidyon_shvuyim",
+     "scope": "span",
+     "quotes": [
+      "בשני הימים האלו נפדו הרבנים הקדושים",
+      "יצא לצדק דינו וניתן לו חופשה"
+     ],
+     "confidence": 2,
+     "why": "Release of imprisoned rabbis",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "והביאו אותם ביום השבת ל וויטעפסק",
+      "ע\"כ עשה הרב קידוש בבית המשמר"
+     ],
+     "confidence": 3,
+     "why": "The arrest and the kiddush scene happen on Shabbat",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "אשר עשה בדרכו תמיד בדביקות נפלא"
+     ],
+     "confidence": 3,
+     "why": "R. Aharon's ecstatic kiddush",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "ולהרב ר׳ אהרן נעשה נס אחר"
+     ],
+     "confidence": 2,
+     "why": "Deliverance framed as a miracle",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "כי הרבי משטראשעלע הוא איש אלקי",
+      "וקרא אותו המסור רבי בפני השר"
+     ],
+     "confidence": 2,
+     "why": "The adjutant recognizes his holiness; the informer unwittingly admits Dov Ber's status",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "span",
+     "quotes": [
+      "וזה היה בימי הקייסער נקולי"
+     ],
+     "confidence": 2,
+     "why": "Historical arrest under Tsar Nicholas",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "informer (מסור / mesirah)",
+    "imprisonment and interrogation",
+    "commemorative redemption dates (Kislev)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 17,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0176"
+}

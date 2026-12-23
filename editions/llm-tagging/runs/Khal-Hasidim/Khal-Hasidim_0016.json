@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative, framed as heard from R. Gedaliah. The Besht seeks a Zohar from the rabbi of Kitov, is mocked by his brother-in-law R. Gershon, and then proves his insight by detecting an invalid mezuzah.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מפי הרב המאה\"ג החסיד דקהלתינו",
+   "end_quote": "וכרכו שלא יפגע בו ר\"ג הנ\"ל",
+   "hasidic": true,
+   "summary_en": "R. Gershon mockingly takes from the Besht a Zohar he had borrowed from the rabbi of Kitov. Later the rabbi of Kitov asks about the Besht's great sigh during the Shema. The Besht says the mezuzah is invalid, this proves true, and the rabbi gives him the Zohar wrapped so that R. Gershon will not notice it.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אמר לו המזוזה פסולה ומצא כדבריו"
+     ],
+     "confidence": 3,
+     "why": "The Besht supernaturally knows the mezuzah is invalid.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "ובתפלת שמע נאנח אנחה גדולה",
+      "מה זה ששמעתי ממך אנחה גדולה בתוך התפלה"
+     ],
+     "confidence": 3,
+     "why": "The sigh during the Shema prayer is the pivot of the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "בא לעיר להתפלל בבהמ״ד"
+     ],
+     "confidence": 3,
+     "why": "The prayer scene takes place in the study hall.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:esoteric",
+     "scope": "span",
+     "quotes": [
+      "ושאל מאתו ספר הזוהר",
+      "ס' הזוהר אתה צריך"
+     ],
+     "confidence": 2,
+     "why": "The Besht's need for the Zohar, a kabbalistic book, drives the plot.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "knowledge:secret_texts",
+     "scope": "span",
+     "quotes": [
+      "ונתן לו ספר הזוהר הנ\"ל וכרכו"
+     ],
+     "confidence": 1,
+     "why": "A kabbalistic book is handed over covertly, wrapped up.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פגע בו גיסו ר' גרשון"
+     ],
+     "confidence": 2,
+     "why": "The Besht's brother-in-law R. Gershon acts in the story.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "והוציא מתחת חיקו ספר הזוהר ולקח ממנו",
+      "ואמר בלשון תימא ס' הזוהר אתה צריך"
+     ],
+     "confidence": 2,
+     "why": "R. Gershon derides the Besht and takes the book from him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:shame",
+     "scope": "span",
+     "quotes": [
+      "ואמר בלשון תימא ס' הזוהר אתה צריך"
+     ],
+     "confidence": 1,
+     "why": "The Besht is mocked by his brother-in-law.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "המזוזה פסולה ומצא כדבריו"
+     ],
+     "confidence": 2,
+     "why": "The validity of a mezuzah is a point of Jewish law.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:retrospective_recognition",
+     "scope": "span",
+     "quotes": [
+      "ומצא כדבריו ונתן לו ספר הזוהר"
+     ],
+     "confidence": 2,
+     "why": "The rabbi recognizes the Besht's stature once the claim proves true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_revelation",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The Besht, still disregarded, has his hidden power disclosed to the town rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_hasidim",
+     "scope": "span",
+     "quotes": [
+      "שאל אותו הרב ר' משה אב\"ד"
+     ],
+     "confidence": 1,
+     "why": "The Besht interacts with a town rabbi and a skeptical relative.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מפי הרב המאה\"ג החסיד דקהלתינו מו׳ גדליה"
+     ],
+     "confidence": 1,
+     "why": "The tale is framed as heard from a named hasid.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "mezuzah",
+    "sighing during prayer as a sign of spiritual perception",
+    "borrowing books"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0016"
+}

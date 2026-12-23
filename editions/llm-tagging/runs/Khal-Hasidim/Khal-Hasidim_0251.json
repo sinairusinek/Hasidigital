@@ -1,0 +1,229 @@
+{
+ "unit": {
+  "kind": "non_hasidic_story",
+  "why": "A single legend set in the time of the Maharsha, a pre-Hasidic rabbi in Ostroh: a sin is sold between partners and the case is judged with the dead man before the Maharsha.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "מעשה נורא שקרה בימי רבינו הקדוש המהרש\"א",
+   "end_quote": "נראה להם עתה כעשן גדול ונעלם מעיניהם",
+   "hasidic": false,
+   "summary_en": "A Jewish merchant sleeps with a non-Jewish duchess in return for free goods and repents; his partner buys the sin from him for money. After the partner dies, he is punished for it in Heaven and summons the seller to judgment in dreams. The Maharsha holds the trial in the study hall, rules for the living man and promises a tikkun for the dead man's soul.",
+   "tags": [
+    {
+     "tag": "not-a-hasidic-story:hagiography",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The story praises the Maharsha, a pre-Hasidic rabbinic authority, as a judge whose ruling binds the dead",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:adultery",
+     "scope": "span",
+     "quotes": [
+      "ועשה להדוכסה את כל חפצה ויקח ממנה את כל הכסף",
+      "חשבו לו בתוך עונותיו שבעל נכרי'"
+     ],
+     "confidence": 3,
+     "why": "The plot turns on sexual sin with a non-Jewish woman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lust",
+     "scope": "span",
+     "quotes": [
+      "בערה בה אש תאוותה מאוד",
+      "ותאות הממון עם תאות יצרו נפגשו יחד"
+     ],
+     "confidence": 3,
+     "why": "Both the duchess's desire and the man's desire are depicted",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ונתחרט מאוד ויתעצב אל לבו",
+      "אם לא היית קונה ממני הייתי עושה תשובה"
+     ],
+     "confidence": 3,
+     "why": "The sinner's remorse and his lost chance to repent are central to the case",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:sadness",
+     "scope": "span",
+     "quotes": [
+      "ויאנח האיש באנחות גדולות מאוד"
+     ],
+     "confidence": 2,
+     "why": "The sinner falls into deep grief after the sin",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "חשבו לו בתוך עונותיו שבעל נכרי'",
+      "אויה לי כי אין מניחים אותי אותו לעמוד פה"
+     ],
+     "confidence": 3,
+     "why": "The buyer of the sin is punished for it in Heaven",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ויחרדו לילך עמו ולא ידע מה להשיבו",
+      "ויען לו המהרש\"א אל תפחד לא תמות"
+     ],
+     "confidence": 2,
+     "why": "The living man fears the dead man's summons",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:dream",
+     "scope": "span",
+     "quotes": [
+      "ויבא המת בחלום להאיש ויזמין אותו לד״ת"
+     ],
+     "confidence": 3,
+     "why": "The dead man summons the living man in dreams",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ואת המת לא ראו כ\"א הבע\"ד והמהרש״א אך כל העם שמעו את קולו"
+     ],
+     "confidence": 3,
+     "why": "The dead man pleads in court, heard by all but seen only by a few",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "span",
+     "quotes": [
+      "יעמוד לפני גם פה הוא ב\"ד חשוב",
+      "ויחד המהרש\"א מקום בביהמ״ד כי יעמדו שם לדין"
+     ],
+     "confidence": 3,
+     "why": "The climax is a court case before the Maharsha",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:beth_midrash",
+     "scope": "span",
+     "quotes": [
+      "ויחד המהרש\"א מקום בביהמ״ד כי יעמדו שם לדין"
+     ],
+     "confidence": 3,
+     "why": "The trial takes place in the study hall",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "הלא קנית ממני בקנין גמור ועשינו ת\"כ",
+      "מקח נשאר מקח ושוטה נשאר שוטה"
+     ],
+     "confidence": 3,
+     "why": "The ruling rests on the legal validity of the sale",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:healing_of_the_soul",
+     "scope": "span",
+     "quotes": [
+      "אנכי אראה לעשות תיקון לנשמתך ויקל מעליך העונש"
+     ],
+     "confidence": 2,
+     "why": "The Maharsha promises a tikkun for the dead man's soul",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "ויען לו המהרש\"א אל תפחד לא תמות"
+     ],
+     "confidence": 2,
+     "why": "The Maharsha says the sick man will not die, and he recovers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "אמור לו משמי כי התורה לא בשמים היא",
+      "ולא יתערב בין החיים למען לא יזיקם"
+     ],
+     "confidence": 2,
+     "why": "The rabbi shields the living man, and the congregation, from the dead man",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "אבל הדוכסה ההיא לא ראתה מעולם יהודי",
+      "ויאמר לה הפקיד כי כל ההמון בית ישראל"
+     ],
+     "confidence": 3,
+     "why": "Dealings with a duchess and her steward, including her views of Jews",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ויהי לימים מת האיש אשר קנה את העבירה"
+     ],
+     "confidence": 3,
+     "why": "The partner's death sets up the second half of the story",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:catalyst_character",
+     "scope": "span",
+     "quotes": [
+      "ותשלח אחריו לילך ותגלה לו תאות נפשה"
+     ],
+     "confidence": 2,
+     "why": "The duchess's seduction sets off the sin; she does not appear in the later plot",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:visions",
+     "scope": "span",
+     "quotes": [
+      "נראה להם עתה כעשן גדול ונעלם מעיניהם"
+     ],
+     "confidence": 1,
+     "why": "The congregation sees supernatural smoke where the dead man stood",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "selling or transferring a sin (מכירת עבירה)",
+    "a lawsuit between the living and the dead",
+    "a dead man returning to haunt the living",
+    "commerce and partnership"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 27,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0251"
+}

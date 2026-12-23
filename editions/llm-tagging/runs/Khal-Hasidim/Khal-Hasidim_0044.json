@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative about the Besht trembling at night on the way to Brody after his heavenly teacher warns him about the honour awaiting him, and then playing with the horses when the notables come to greet him.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מר׳ אהרן דק\"ק מעזיבוז שסיפר",
+   "end_quote": "עד היכן מגעת יראת חטא של הבעש״ט",
+   "hasidic": true,
+   "summary_en": "On his way to Brody the Besht trembled at night because his heavenly teacher warned him that the great honour awaiting him there could make him lose everything; when the notables came out in fine clothes to greet him, he played with the horses to avoid pride.",
+   "tags": [
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "ובלילה חרד הבעש\"ט וארכובותיו דא לדא נקשו",
+      "ונתחרדתי עד מאוד"
+     ],
+     "confidence": 3,
+     "why": "the Besht's knees knock together in fear",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:fear",
+     "scope": "span",
+     "quotes": [
+      "ונתחרדתי עד מאוד",
+      "יראת חטא של הבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "fear of sin and of losing his spiritual standing",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:awe",
+     "scope": "span",
+     "quotes": [
+      "עד היכן מגעת יראת חטא של הבעש״ט"
+     ],
+     "confidence": 2,
+     "why": "the closing line praises his yir'at het",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:humility",
+     "scope": "span",
+     "quotes": [
+      "והוא התחיל לשחק עם הסוסים ולהחליק אותם"
+     ],
+     "confidence": 3,
+     "why": "he deflects the honour shown to him",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:pride",
+     "scope": "span",
+     "quotes": [
+      "ויעשו לך כבוד גדול אם ח\"ו לא תתחזק"
+     ],
+     "confidence": 2,
+     "why": "the danger of pride from receiving honour",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:revelation",
+     "scope": "span",
+     "quotes": [
+      "שבא אליו רבו ושאל אותו מי יותר טוב"
+     ],
+     "confidence": 2,
+     "why": "his heavenly teacher (Ahijah) appears to him at night",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "שבא אליו רבו ושאל אותו"
+     ],
+     "confidence": 2,
+     "why": "dialogue with his otherworldly master",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "אתה תבוא לק\"ק בראד ויעשו לך כבוד גדול",
+      "באו אליו הנגידים להקביל פניו במלבושי כבוד"
+     ],
+     "confidence": 2,
+     "why": "the predicted honour in Brody comes about",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ״א נסע הבעש״ט לק\"ק בראד ולן במקום א׳"
+     ],
+     "confidence": 3,
+     "why": "the story is set on the Besht's journey to Brody",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:scribe",
+     "scope": "span",
+     "quotes": [
+      "עד שהעיר הר' צבי סופר משנתו"
+     ],
+     "confidence": 2,
+     "why": "R. Zevi the scribe, the Besht's companion, is a character",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "להקביל פניו במלבושי כבוד"
+     ],
+     "confidence": 1,
+     "why": "the notables' fine clothes mark the honour",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "the story illustrates the Besht's fear of sin and his humility",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מר׳ אהרן דק\"ק מעזיבוז שסיפר לפני הרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "framed as a tale told before the rabbi",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "the Besht's heavenly teacher (Ahijah the Shilonite)",
+    "comparison with Abraham",
+    "honour (kavod) as a spiritual danger"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 15,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0044"
+}

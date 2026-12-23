@@ -1,0 +1,175 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single narrative: the Besht heals a Wallachian magnate's wife's paralysed arms by transferring the affliction to a nobleman who attacks him.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "במדינות וואלחייא הי׳ איש אחד גביר",
+   "end_quote": "כבר נעשה החילופין וא\"א לשנות עוד",
+   "hasidic": true,
+   "summary_en": "A rich man from Wallachia brings his wife, whose arms are paralysed, to the Besht. The Besht takes them to a tavern and orders it locked. The nobleman's drunken brother, kept out in a snowstorm, tries to kill the Besht with his sword. The Besht tells the woman to raise her arms, and the affliction passes from her to the nobleman's withered hand.",
+   "tags": [
+    {
+     "tag": "practice:healing",
+     "scope": "span",
+     "quotes": [
+      "הלך עמה אצל כל הרופאים ולא הועילו כלום",
+      "ומיד נעשה חילופין להאשה וחזרו ידי' לבריאותה כבראשונה"
+     ],
+     "confidence": 3,
+     "why": "doctors fail; the Besht heals the woman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:miracle",
+     "scope": "span",
+     "quotes": [
+      "והשר לא יכול להשיב ידו ותיבש ידו",
+      "וחזרו ידי' לבריאותה כבראשונה"
+     ],
+     "confidence": 3,
+     "why": "miraculous exchange of the affliction",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:travel_to_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ויסע לק\"ק מעזיבוז ובבואם לק\"ק הנ\"ל הלכו להבעש״ט"
+     ],
+     "confidence": 3,
+     "why": "the couple journeys to the Besht for a cure",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "צוה להכין העגלה עם הסוסים",
+      "שאל הרב את המוכסן אתה תתן לי אכסניא"
+     ],
+     "confidence": 3,
+     "why": "the Besht travels and lodges at a tavern en route",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:tavern_keeper",
+     "scope": "span",
+     "quotes": [
+      "שאל הרב את המוכסן אתה תתן לי אכסניא",
+      "ועמדו אצלו בקרעצים"
+     ],
+     "confidence": 2,
+     "why": "a toll-keeper runs the kretchma where they stay",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:relations_with_non_jews",
+     "scope": "span",
+     "quotes": [
+      "בא אחיו של השר מהקרעצים ההוא",
+      "שלף חרבו מתערה והניף את ידו על הרב להרגו"
+     ],
+     "confidence": 3,
+     "why": "confrontation with the nobleman's brother",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "שלף חרבו מתערה והניף את ידו על הרב להרגו"
+     ],
+     "confidence": 3,
+     "why": "the nobleman attacks the Besht",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "בערה בו אש הכעס לגמרי"
+     ],
+     "confidence": 3,
+     "why": "the nobleman's rage",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "והשר לא יכול להשיב ידו ותיבש ידו"
+     ],
+     "confidence": 3,
+     "why": "the attacker's hand withers",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:protection",
+     "scope": "span",
+     "quotes": [
+      "שלף חרבו מתערה והניף את ידו על הרב להרגו",
+      "הגביהי את שתי ידיך וכן עשתה"
+     ],
+     "confidence": 2,
+     "why": "the Besht averts the sword blow by supernatural means",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אזי יסגרו החלונות והשערי' והדלתות שלא לפתוח לשום אדם"
+     ],
+     "confidence": 2,
+     "why": "the Besht arranges the events in advance, implying foreknowledge",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "ואכלו ושתו ונשתכרו"
+     ],
+     "confidence": 2,
+     "why": "the drunken reunion sets the episode in motion",
+     "quotes_failed": false
+    },
+    {
+     "tag": "women:minor_character",
+     "scope": "span",
+     "quotes": [
+      "הגביהי את שתי ידיך וכן עשתה",
+      "והאשה החולנית ישבה בירכתי הבית"
+     ],
+     "confidence": 2,
+     "why": "the sick wife is the reason for events and acts briefly",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:historical_event",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 1,
+     "why": "no real historical event; borderline at most",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "transference of illness from one person to another",
+    "snowstorm/blizzard as plot device"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 20,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0110"
+}

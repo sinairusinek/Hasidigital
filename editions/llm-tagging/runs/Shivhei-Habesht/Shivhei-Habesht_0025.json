@@ -1,0 +1,162 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short narrative (the Shargorod rabbi sends a messenger to the rabbi of Nemirov to pray about a calamity, then says it is unnecessary because the Nemirov rabbi already knows) followed by an account of the tsaddik's practices, with one anecdote about his son.",
+  "boundary_note": "The opening ('שמעתי מאיש א׳') may continue the previous tale about the same rabbi; the term 'הקידר' is unclear (OCR or a local word)."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מאיש א׳ ושמו ר׳ דוד",
+   "end_quote": "בכח עד שבשרו מזדעזע עליו",
+   "hasidic": true,
+   "summary_en": "R. Mordechai of Shargorod has a messenger sent to the rabbi of Nemirov to pray about a calamity, then declares it unnecessary because the Nemirov rabbi already knows. The narrator then describes the tsaddik's constant study in tallit and tefillin, his midnight rising, his great charity and his poverty at home, which he defends to his complaining son.",
+   "tags": [
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "אינו צריך לשליח כי כבר ידע הרב דק\"ק נעמרוב"
+     ],
+     "confidence": 3,
+     "why": "The rabbi knows of the matter without being told.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:torat_ha_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "שישלחו שליח מיוחד להרב דק\"ק נעמרוב שיתפלל"
+     ],
+     "confidence": 2,
+     "why": "The community relies on the tsaddik's intercession.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "שיתפלל אודות הקידר ושלחו שליח"
+     ],
+     "confidence": 2,
+     "why": "Intercessory prayer is requested.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "למד שיעור גמרא ז' דפין",
+      "בין מאכל למאכל לא פסק פומיה מגירסא"
+     ],
+     "confidence": 3,
+     "why": "The text describes his incessant Talmud study.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "היה לומד בכל יום בטלית ותפילין",
+      "והניח תפילין ולמד עד תפל' המנח'"
+     ],
+     "confidence": 3,
+     "why": "He studies while wearing tefillin.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:charity",
+     "scope": "span",
+     "quotes": [
+      "ועשה פ\"ש וצדקה הרבה מאוד"
+     ],
+     "confidence": 3,
+     "why": "He gives a great deal of charity.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:poverty",
+     "scope": "span",
+     "quotes": [
+      "ובביתו היה פרנסתו בדוחק ולחץ",
+      "כתוב במדרש שמואל ויהיו עניים ב\"ב"
+     ],
+     "confidence": 3,
+     "why": "He accepts poverty and justifies it with a midrash.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:the_family_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "פ\"א התרעם עליו בנו על הדוחק ולחץ"
+     ],
+     "confidence": 3,
+     "why": "His son complains to him.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:trembling",
+     "scope": "span",
+     "quotes": [
+      "הי׳ עושה בכח עד שבשרו מזדעזע עליו"
+     ],
+     "confidence": 2,
+     "why": "His flesh trembles in holy acts.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "וכל דבר שבקדושה הי׳ עושה בכח"
+     ],
+     "confidence": 2,
+     "why": "He performs holy acts with fervor.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "Most of the text lists the tsaddik's pious conduct.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:asceticism",
+     "scope": "span",
+     "quotes": [
+      "הי' ישן מעט מזעיר",
+      "שלא קם בחצי לילה ממש"
+     ],
+     "confidence": 2,
+     "why": "He keeps minimal sleep and rises every midnight.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "כתוב במדרש שמואל ויהיו עניים ב\"ב"
+     ],
+     "confidence": 1,
+     "why": "He quotes a midrash in reply to his son.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "midnight vigil (tikkun hatzot)",
+    "communal calamity or decree averted by a tsaddik's prayer"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 16,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0025"
+}

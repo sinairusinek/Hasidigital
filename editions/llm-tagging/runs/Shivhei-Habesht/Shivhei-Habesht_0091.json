@@ -1,0 +1,256 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A connected first-person memorate about R. Nahman of Horodenka: his visit to the Besht's grave, his journey toward the Land of Israel with a Sabbath at the Mokhiah's, and his death the following year.",
+  "boundary_note": "Running heads and page numbers ('90 91 לאכול שבחי הבעש״ט 92') are embedded in the text near the end."
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו כשרצה ר׳ נחמן",
+   "end_quote": "ומת במנחה ויצא למנוחה:",
+   "hasidic": true,
+   "summary_en": "Before travelling to the Land of Israel, R. Nahman visits the Besht's grave, where the Besht speaks with him unseen by R. Joseph of Kaminka; on the way he spends a Sabbath with the Mokhiah, who is annoyed by his sharp jests and teaches about subtle alien thoughts; the town escorts him and prays Minhah in the field; a year later, on the Sabbath, he dies while studying Zohar.",
+   "tags": [
+    {
+     "tag": "practice:pilgrimage_to_the_graves_of_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "הלך על קבר של הבעש\"ט עם ר׳ יוסף מקאמינקע"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman visits the Besht's grave",
+     "quotes_failed": false
+    },
+    {
+     "tag": "spaces:the_land_of_israel",
+     "scope": "span",
+     "quotes": [
+      "הבעש״ט ציוה לי לנסוע לאה״ק"
+     ],
+     "confidence": 3,
+     "why": "The journey's destination is the Land of Israel",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:communicating_with_the_invisible",
+     "scope": "span",
+     "quotes": [
+      "ולא ראית שדיב' עמי והי׳ עומד אצלי"
+     ],
+     "confidence": 3,
+     "why": "The dead Besht speaks with R. Nahman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:perception",
+     "scope": "span",
+     "quotes": [
+      "ולא ראית שדיב' עמי והי׳ עומד אצלי"
+     ],
+     "confidence": 2,
+     "why": "R. Nahman sees the Besht, whom his companion cannot see",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:joy",
+     "scope": "span",
+     "quotes": [
+      "שמח שמחה גדולה ואמר"
+     ],
+     "confidence": 2,
+     "why": "Great joy at receiving the Besht's command",
+     "quotes_failed": false
+    },
+    {
+     "tag": "characters-and-roles:preacher",
+     "scope": "span",
+     "quotes": [
+      "ובנסיעתו שבת אצל הרב המוכיח"
+     ],
+     "confidence": 3,
+     "why": "The Mokhiah (preacher of Polonne) is a distinct character",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:shabbat",
+     "scope": "span",
+     "quotes": [
+      "ובנסיעתו שבת אצל הרב המוכיח",
+      "ושמעתי שמת ר׳ נחמן בשב\"ק"
+     ],
+     "confidence": 3,
+     "why": "A Sabbath stay, and a death on the Sabbath",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ובנסיעתו שבת אצל הרב המוכיח",
+      "ורצה המוכיח לנסוע עד עיר לאדיזין"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman's journey and his stops along the way",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:joke",
+     "scope": "span",
+     "quotes": [
+      "ר׳ נחמן דיבר להמוכיח דברים חדודים ושחק"
+     ],
+     "confidence": 2,
+     "why": "Witty, sharp remarks and laughter",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic_conflict_between_tsaddikim",
+     "scope": "span",
+     "quotes": [
+      "והמוכיח ז\"ל הקפיד על ר' נחמן"
+     ],
+     "confidence": 2,
+     "why": "Tension between the Mokhiah and R. Nahman",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "והמוכיח ז\"ל הקפיד על ר' נחמן"
+     ],
+     "confidence": 2,
+     "why": "The Mokhiah is annoyed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:coping_with_alien_thoughts",
+     "scope": "span",
+     "quotes": [
+      "אין אדם יכול להנצל ממחשבה זרה",
+      "נתלבש אותה המחשב' בת\"ח ומצער אותו"
+     ],
+     "confidence": 3,
+     "why": "Teaching on subtle alien thoughts during prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:sermon",
+     "scope": "span",
+     "quotes": [
+      "ומכל עביר׳ נברא מקטרג אחד ר\"ל"
+     ],
+     "confidence": 2,
+     "why": "The Mokhiah's quoted teaching",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "והתפללו מנח' בשד׳ והרב הניח תפילין",
+      "ור׳ נחמן התפלל בלא ט\"ות"
+     ],
+     "confidence": 3,
+     "why": "Minhah prayer in the field during the escort",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:tefillin",
+     "scope": "span",
+     "quotes": [
+      "והרב הניח תפילין והתפלל לפני התיבה"
+     ],
+     "confidence": 2,
+     "why": "The rabbi puts on tefillin for Minhah",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "ולשנה אחרת מת ר׳ נחמן ז\"ל בחודש תמוז",
+      "ומצא אותו גוסס ולמד זוהר בשעת יציאת נשמתו"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman's death is narrated",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_death_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "ומצא אותו גוסס ולמד זוהר בשעת יציאת נשמתו"
+     ],
+     "confidence": 2,
+     "why": "The deathbed scene is a major part of the tale",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:study",
+     "scope": "span",
+     "quotes": [
+      "ולמד זוהר בשעת יציאת נשמתו"
+     ],
+     "confidence": 2,
+     "why": "He studies Zohar while dying",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:drinking_alcohol",
+     "scope": "span",
+     "quotes": [
+      "וקידש על יין ושתה כשיעור"
+     ],
+     "confidence": 2,
+     "why": "Kiddush on wine before his death",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:clothing",
+     "scope": "span",
+     "quotes": [
+      "וישב בבגדי שבת"
+     ],
+     "confidence": 1,
+     "why": "Sabbath garments are noted at the deathbed",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:inter_hasidic",
+     "scope": "span",
+     "quotes": [
+      "ונלווה אליו ר' מענדלי פרעמיסלער וקיבל ממנו"
+     ],
+     "confidence": 2,
+     "why": "Relations among the Besht's circle (R. Joseph, the Mokhiah, R. Mendel)",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "Framed as an oral report and eyewitness account",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "escorting a departing tsaddik (levayah)",
+    "eyewitness memorate by the compiler",
+    "transmission of the Besht's wisdom to a later disciple (R. Mendel of Przemyślany)"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 27,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0091"
+}

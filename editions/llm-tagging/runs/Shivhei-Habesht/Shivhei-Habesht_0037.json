@@ -1,0 +1,147 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A single anecdote: a litigant lies before R. Yitzhak, one of his children dies as R. Yitzhak had warned, and he confesses.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מהרב דקהלתינו באו לדין",
+   "end_quote": "ונתחרט והודה על האמת",
+   "hasidic": true,
+   "summary_en": "R. Yitzhak rules that one litigant must take an oath and explains to the angry opponent that whoever lies before him loses a child; the liar's child dies and he repents and confesses.",
+   "tags": [
+    {
+     "tag": "spaces:rabbinical_court",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The whole story is a lawsuit before R. Yitzhak.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:halakhah",
+     "scope": "span",
+     "quotes": [
+      "ופסק שבועה לאחד וקיבל עליו לשבע"
+     ],
+     "confidence": 3,
+     "why": "A legal ruling imposing an oath.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:lying",
+     "scope": "span",
+     "quotes": [
+      "שב\"ד שכנגדו טען שקר"
+     ],
+     "confidence": 3,
+     "why": "The litigant makes a false claim.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:anger",
+     "scope": "span",
+     "quotes": [
+      "כי חרה לו מאוד"
+     ],
+     "confidence": 2,
+     "why": "The opposing litigant is furious.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:punishment",
+     "scope": "span",
+     "quotes": [
+      "כל מי שטוען לפני שקר ימות אחד מזרעו"
+     ],
+     "confidence": 3,
+     "why": "The liar is punished by Heaven with the death of a child.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "times:death",
+     "scope": "span",
+     "quotes": [
+      "וכן הי׳ שמת אחד מזרעו"
+     ],
+     "confidence": 3,
+     "why": "The liar's child dies.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:repentance",
+     "scope": "span",
+     "quotes": [
+      "ונתחרט והודה על האמת"
+     ],
+     "confidence": 3,
+     "why": "The liar regrets and confesses.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "supernatural:prognostication",
+     "scope": "span",
+     "quotes": [
+      "שמא יתחרט ויודה וחי",
+      "וכן הי׳ שמת אחד מזרעו"
+     ],
+     "confidence": 2,
+     "why": "R. Yitzhak's stated rule comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_prognostication",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 2,
+     "why": "The story's arc is a stated consequence that comes true.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "social:conflict",
+     "scope": "span",
+     "quotes": [
+      "באו לדין לפני ר' יצחק הנ' שני בעלי דינים"
+     ],
+     "confidence": 1,
+     "why": "Dispute between the two litigants.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:storytelling",
+     "scope": "span",
+     "quotes": [
+      "שמעתי מהרב דקהלתינו"
+     ],
+     "confidence": 1,
+     "why": "Framed as a tale heard from the local rabbi.",
+     "quotes_failed": false
+    },
+    {
+     "tag": "ethics-and-emotions:prohibitions",
+     "scope": "span",
+     "quotes": [
+      "כל מי שטוען לפני שקר"
+     ],
+     "confidence": 1,
+     "why": "False testimony and false oath are forbidden.",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "false oath / perjury",
+    "tzaddik as judge whose court carries supernatural sanction"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 11,
+  "quotes_not_found": 0
+ },
+ "id": "Shivhei-Habesht_0037"
+}

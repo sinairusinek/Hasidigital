@@ -1,0 +1,79 @@
+{
+ "unit": {
+  "kind": "hasidic_story",
+  "why": "A short memorate, heard from the narrator's father-in-law: R. Nahman's heart-rending groans in prayer and the Besht's praise of him. It is minimal but has a depicted event and a reaction.",
+  "boundary_note": ""
+ },
+ "stories": [
+  {
+   "k": 1,
+   "start_quote": "שמעתי מחמי ז\"ל כשר' נחמן גנוחי",
+   "end_quote": "אין יודעים מה היא התפלה",
+   "hasidic": true,
+   "summary_en": "When R. Nahman groaned in prayer so that listeners felt torn in two, the Besht said that wherever R. Nahman had travelled people know what prayer is, and where he had not they do not.",
+   "tags": [
+    {
+     "tag": "practice:prayer",
+     "scope": "span",
+     "quotes": [
+      "כשר' נחמן גנוחי גנוח בתפלה משברת הלב"
+     ],
+     "confidence": 3,
+     "why": "R. Nahman's prayer is the subject",
+     "quotes_failed": false
+    },
+    {
+     "tag": "folkloristics:story_type_virtues",
+     "scope": "story",
+     "quotes": [],
+     "confidence": 3,
+     "why": "The point is to praise R. Nahman's power in prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "experience:enthusiasm",
+     "scope": "span",
+     "quotes": [
+      "גנוחי גנוח בתפלה משברת הלב השומע"
+     ],
+     "confidence": 2,
+     "why": "Fervent, heart-breaking groaning in prayer",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:devekut",
+     "scope": "span",
+     "quotes": [
+      "גנוחי גנוח בתפלה משברת הלב השומע"
+     ],
+     "confidence": 1,
+     "why": "Intense, absorbed worship, though devekut is not named",
+     "quotes_failed": false
+    },
+    {
+     "tag": "practice:the_travels_of_the_tsaddik",
+     "scope": "span",
+     "quotes": [
+      "עד מקום שנסע ר׳ נחמן יודעים"
+     ],
+     "confidence": 1,
+     "why": "The praise refers to R. Nahman's journeys, but the story does not turn on a journey",
+     "quotes_failed": false
+    }
+   ],
+   "missing_concepts": [
+    "groaning/sighing (גניחה) in prayer",
+    "the Besht's praise of a disciple",
+    "a tsaddik spreading true prayer through his travels"
+   ],
+   "start_quote_found": true,
+   "end_quote_found": true
+  }
+ ],
+ "check": {
+  "non_vocab_tags": [],
+  "quotes": 4,
+  "quotes_not_found": 0
+ },
+ "id": "Khal-Hasidim_0065"
+}
