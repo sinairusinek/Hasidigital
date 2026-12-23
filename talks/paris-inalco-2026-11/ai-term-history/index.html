@@ -1,0 +1,68 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Seventy Years of the Term</title>
+<style>
+  /* One centred column: the slide at full bleed, a short note beneath. */
+  :root{
+    --bg:#ffffff; --panel:#f6f5f3; --fg:#14140f; --muted:#5a5852;
+    --rule:#dcdad4; --accent:#8c6418;
+    --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#131311; --panel:#1c1c19; --fg:#f0eee8; --muted:#a3a099;
+      --rule:#37362f; --accent:#d8ae60; color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#131311; --panel:#1c1c19; --fg:#f0eee8; --muted:#a3a099;
+    --rule:#37362f; --accent:#d8ae60; color-scheme:dark;
+  }
+  body{background:var(--bg);color:var(--fg);font-family:var(--serif)}
+  .wrap{
+    max-width:1480px;margin:0 auto;
+    padding-left:max(16px,env(safe-area-inset-left,0px));
+    padding-right:max(16px,env(safe-area-inset-right,0px));
+    padding-block:32px 56px;
+  }
+  h1{font-size:clamp(1.25rem,2.4vw,1.7rem);font-weight:700;
+     letter-spacing:-.01em;margin:0 0 4px;text-wrap:balance}
+  .kicker{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;
+          color:var(--accent);margin:0 0 18px}
+  figure{margin:0}
+  img{width:100%;height:auto;display:block;
+      border:1px solid var(--rule);background:var(--panel)}
+  figcaption{color:var(--muted);font-size:.9rem;line-height:1.65;
+             margin-top:16px;max-width:68ch}
+  .srcs{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule);
+        color:var(--muted);font-size:.84rem;line-height:1.8}
+  .srcs a{color:var(--accent)}
+  .srcs span{display:block}
+</style>
+
+<div class="wrap">
+  <p class="kicker">Slide · 3840 × 2160</p>
+  <h1>Seventy Years of the Term</h1>
+
+  <figure>
+    <img src="ai_term_history_slide_light.png"
+         alt="Two dated documents side by side: the typed title page of the
+              1955 Dartmouth proposal on artificial intelligence, and the
+              September 1981 cover of BYTE magazine, on which a computer
+              translates Tolstoy's War and Peace.">
+    <figcaption>
+      Two primary documents, each carrying its own date. The 1955 typescript
+      is where the phrase was coined; the 1981 magazine cover shows what it
+      meant on a newsstand twenty-six years later — machine translation.
+      Right-click the image to save the full-resolution PNG.
+    </figcaption>
+  </figure>
+
+  <div class="srcs">
+    <span>Dartmouth proposal, 31 August 1955 · Computer History Museum
+      102720392 ·
+      <a href="https://archive.computerhistory.org/resources/access/text/2023/06/102720392-05-01-acc.pdf">scan</a></span>
+    <span>BYTE vol. 6 no. 9, September 1981 · McGraw-Hill · cover art by
+      Robert Tinney ·
+      <a href="https://archive.org/details/byte-magazine-1981-09">scan</a></span>
+  </div>
+</div>
