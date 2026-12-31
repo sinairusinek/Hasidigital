@@ -24,6 +24,9 @@ SCAN_ISSUES = REPO / "editions" / "scan-check" / "scan-issues.tsv"    # problems
 # per-work state of the local layout experiment and of the layout run itself:
 # work_nu, layout_test (done/part/todo/na), layout (done/part/todo), note
 LAYOUT_STATUS = REPO / "editions" / "layout-status.tsv"
+# the by-eye survey of the uploaded local layout, before the layout fix pass and HTR:
+# work_nu, docId, status (assigned/part/done), who, date, note
+LAYOUT_SURVEY = REPO / "editions" / "layout-survey.tsv"
 # the overnight layout batch (layout-test/run_books.py) leaves books/<docId>/uploaded.txt once a book's layout is in Transkribus
 BOOKS = Path.home() / "Documents" / "Hasidigital-data" / "books"
 
@@ -70,7 +73,7 @@ def story_summary(files):
             f'the incoming editions are not yet checked for duplicates, and looser retellings are not counted.</div></div>')
 
 
-STAGES = ["Decision", "Scan", "Transkribus", "Scan QA", "Layout test", "Layout", "Transcribed", "TEI", "Stories", "Topics", "Online", "Women", "Zenodo"]
+STAGES = ["Decision", "Scan", "Transkribus", "Scan QA", "Layout test", "Layout", "Layout survey", "Transcribed", "TEI", "Stories", "Topics", "Online", "Women", "Zenodo"]
 LABELS = {"done": "Done", "part": "In progress / partial", "todo": "Not started",
           "block": "Blocked (needs a scan or Gadi)", "na": "N/A"}
 
@@ -143,6 +146,14 @@ for i in tsv(SCAN_ISSUES):
     {"open": OPEN_ISSUES, "find-scan": FIND_SCAN, "after-ocr": AFTER_OCR}.get(i["status"], {}).setdefault(
         i["work_nu"], []).append(i["id"])
 LAYOUT = {l["work_nu"]: l for l in tsv(LAYOUT_STATUS)}
+SURVEY: dict[str, list[dict]] = {}
+for l in tsv(LAYOUT_SURVEY):
+    SURVEY.setdefault(l["work_nu"], []).append(l)
+NA_COUNTS = ("Layout test", "Layout survey")   # na there means the RA's old hand check replaced the stage
+
+
+def stage_reached(c, s):
+    return c[s][0] == "done" or (s in NA_COUNTS and c[s][0] == "na")
 
 
 def layout_cells(r, c, has_xml):
@@ -153,6 +164,7 @@ def layout_cells(r, c, has_xml):
         c["Scan QA"] = ("done", "checked by hand by the RA")
         c["Layout test"] = ("na", "transcribed before the layout experiment")
         c["Layout"] = ("done", "Transkribus models, corrected by the RA")
+        c["Layout survey"] = ("na", "layout corrected page by page by the RA")
         return
     checked = [SCANNED[d] for d in r["trp_main_docs"].split() if d in SCANNED]
     if FIND_SCAN.get(r["nu"]):
@@ -175,6 +187,14 @@ def layout_cells(r, c, has_xml):
         pp = sum(len(list((BOOKS / d / "layout").glob("*.xml"))) for d in up)
         c["Layout"] = ("done" if len(up) == len(docs) else "part",
                        f"local layout uploaded to Transkribus {when}, {pp} pp; next: review it in Transkribus, collecting layout issues for a fix pass on all books, then HTR")
+    sv = SURVEY.get(r["nu"], [])
+    note = " | ".join(f"{l['who']} {l['date']} ({l['docId']}): {l['status']}" + (f"; {l['note']}" if l["note"] else "") for l in sv)
+    if sv and all(l["status"] == "done" for l in sv):
+        c["Layout survey"] = ("done", note)
+    elif any(l["status"] in ("done", "part") for l in sv):
+        c["Layout survey"] = ("part", note)
+    else:
+        c["Layout survey"] = ("todo", note or ("layout uploaded, not surveyed yet" if up else ""))
 
 
 _SERVER = None
@@ -309,7 +329,7 @@ def main():
     data = []
     for r in rows:
         c = cells(r, files)
-        reached = sum(1 for s in STAGES if c[s][0] == "done" or (s == "Layout test" and c[s][0] == "na"))
+        reached = sum(1 for s in STAGES if stage_reached(c, s))
         data.append((r, c, reached))
     data.sort(key=lambda x: (x[0]["decision"] == "no", -x[2], int(x[0]["nu"] or 0)))
 
@@ -318,7 +338,7 @@ def main():
     funnel = "".join(
         f'<div class="frow"><span class="flabel">{s}</span><div class="fbar"><div style="width:{100*k/n:.1f}%"></div></div>'
         f'<span class="fnum">{k} / {n}</span></div>'
-        for s in STAGES[1:] for k in [sum(1 for _, c, _ in active if c[s][0] == "done" or (s == "Layout test" and c[s][0] == "na"))])
+        for s in STAGES[1:] for k in [sum(1 for _, c, _ in active if stage_reached(c, s))])
 
     steps = Counter(re.sub(r" \(.*", "", r["next_step"]) or "decided no" for r, _, _ in data)
     chips = '<button class="chip on" data-step="">All works <b>%d</b></button>' % len(data) + "".join(
@@ -335,7 +355,7 @@ def main():
                     f'<td class="num">{r["edition_year"]}</td>{tds}<td class="step">{html.escape(r["next_step"])}</td></tr>')
 
     legend = "".join(f'<span><i class="{k}"></i>{v}</span>' for k, v in LABELS.items())
-    done = lambda s: sum(1 for _, c, _ in active if c[s][0] == "done" or (s == "Layout test" and c[s][0] == "na"))
+    done = lambda s: sum(1 for _, c, _ in active if stage_reached(c, s))
     head = "".join(f'<th>{s}<br><span class="cnt">{done(s)}/{n}</span></th>' for s in STAGES)
     OUT.write_text(TEMPLATE.format(date=date.today().isoformat(), total=len(data), active=n, funnel=funnel,
                                    chips=chips, legend=legend, summary=story_summary(files), head=head, body="\n".join(body)), encoding="utf-8")
@@ -345,6 +365,7 @@ def main():
 TEMPLATE = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hasidic Edition Status</title>
+<meta name="claude:search" content="A status table of Hasidic story editions: one row per catalogued work, one coloured cell per pipeline stage from scan to layout, transcription, TEI, topics and publication. A funnel shows how many works reached each stage; chips filter by next step. Also called a pipeline tracker or progress board.">
 <style>
 :root {{ --bg:#f7f7f5; --panel:#fff; --ink:#1f2328; --muted:#6a6f76; --line:#e3e3df;
   --done:#2f8f5b; --part:#e0a526; --todo:#e9e9e4; --block:#c8553d; --na:#f1f1ee; --accent:#2f5d8a; }}
