@@ -49,16 +49,25 @@ def ask_gemini(key, img, model):
     if f.exists(): return json.loads(f.read_text())
     from google import genai
     from google.genai import types
-    client = genai.Client(); t0 = time.time()
-    r = client.models.generate_content(model=model, contents=[
-        types.Part.from_bytes(data=Path(img).read_bytes(), mime_type="image/jpeg"), PROMPT],
-        config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0))
-    u = r.usage_metadata
-    with open(CACHE / "usage.tsv", "a") as uf:
-        uf.write(f"{key}\t{model}\t{u.prompt_token_count}\t{u.candidates_token_count}\t{getattr(u, 'thoughts_token_count', 0) or 0}\t{time.time() - t0:.0f}s\n")
-    m = re.search(r"\[.*\]", r.text, re.S)
-    if not m: raise RuntimeError("no JSON in answer: " + r.text[:200])
-    blocks = json.loads(m.group(0)); f.write_text(json.dumps(blocks, ensure_ascii=False, indent=1)); return blocks
+    client = genai.Client()
+    # a fixed answer schema: free JSON broke on Hebrew abbreviations (מו"ה) left unescaped in "text"
+    schema = types.Schema(type="ARRAY", items=types.Schema(type="OBJECT", required=["box_2d", "tag", "text"], properties={
+        "box_2d": types.Schema(type="ARRAY", items=types.Schema(type="INTEGER")),
+        "tag": types.Schema(type="STRING", enum=TAGS), "text": types.Schema(type="STRING")}))
+    err = None
+    for _ in range(3):  # an empty or broken answer is asked again (each try is billed)
+        t0 = time.time()
+        r = client.models.generate_content(model=model, contents=[
+            types.Part.from_bytes(data=Path(img).read_bytes(), mime_type="image/jpeg"), PROMPT],
+            config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=schema, temperature=0))
+        u = r.usage_metadata
+        with open(CACHE / "usage.tsv", "a") as uf:
+            uf.write(f"{key}\t{model}\t{u.prompt_token_count}\t{u.candidates_token_count or 0}\t{getattr(u, 'thoughts_token_count', 0) or 0}\t{time.time() - t0:.0f}s\n")
+        try:
+            blocks = json.loads(r.text)
+            f.write_text(json.dumps(blocks, ensure_ascii=False, indent=1)); return blocks
+        except Exception as e: err = e
+    raise RuntimeError(f"no usable JSON after 3 tries: {err}")
 
 
 def read_lines(f):
