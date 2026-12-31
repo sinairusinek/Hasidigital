@@ -11,6 +11,8 @@ incoming pipeline (Authorities/scripts/story_structure.py, restore_pb.py) expect
     step keeps them (it only collects <p>; it used to drop 118 lines of
     Torat-Haramal); run with --post on the story-step output to turn them back:
     fw (page-number -> pageNum, catch, running-head) <head> and <note>; type="main-text" dropped
+  - imprint regions (title-page place/year, printer, publisher, foreign-language imprints; region tag added
+    2026-12-31) stay <p type="imprint">, never <head>. A later step can move them into <titlePage><docImprint>.
 
 Usage: prep_transkribus_export.py EXPORT.xml SLUG OUT.xml
        prep_transkribus_export.py --post EDITION.xml
@@ -34,6 +36,8 @@ if sys.argv[1] == '--post':
             p.tag = T + t; del p.attrib['type']
         elif t in ('main-text', 'main'):
             del p.attrib['type']
+        elif t == 'imprint':
+            pass  # kept as <p type="imprint">
         else:
             continue
         c[t] = c.get(t, 0) + 1

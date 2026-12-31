@@ -216,6 +216,29 @@ def reading_order(regions, H, ov=0.15, hr=1.2):
     return top + pick(body) + pick(notes) + cw_low + low_furniture
 
 
+def drop_duplicate_lines(regions):
+    """Kraken sometimes draws a second, short line over a word that a longer line already holds (letter-spaced or
+    emphasised words, punctuation): a double baseline, and a short row that the paragraph splitter takes for a
+    paragraph end. Drop a line that lies inside a line at least twice its width (>80% of its width, >50% of its
+    height), except in catch-word and page-number regions; a region left with no line goes. Returns (regions, number dropped)."""
+    box = lambda p: (np.asarray(p)[:, 0].min(), np.asarray(p)[:, 1].min(), np.asarray(p)[:, 0].max(), np.asarray(p)[:, 1].max())
+    allb = [box(p) for _, _, ls in regions for p, _ in ls]
+    def dup(a):
+        aw, ah = a[2] - a[0], a[3] - a[1]
+        for b in allb:
+            if b is a or b[2] - b[0] <= 2 * aw: continue
+            ix = min(a[2], b[2]) - max(a[0], b[0]); iy = min(a[3], b[3]) - max(a[1], b[1])
+            if ix > 0.8 * aw and iy > 0.5 * ah: return True
+        return False
+    out, n = [], 0
+    for t, b, ls in regions:
+        # a catch-word or page number can sit at the end of a text line's row, inside its tall outline: never drop them
+        keep = list(ls) if t in ("catch-word", "page-number") else [(p, bl) for p, bl in ls if not dup(box(p))]
+        n += len(ls) - len(keep)
+        if keep or not ls: out.append((t, b, keep))
+    return out, n
+
+
 def tidy(regions, L, H, main="paragraphs"):
     """Post-correction of regions [(tag, box, lines)] before they are written:
     - each box is fitted to its lines (detected boxes cut off line ends or reach into the next block);

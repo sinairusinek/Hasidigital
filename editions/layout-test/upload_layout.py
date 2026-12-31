@@ -1,6 +1,9 @@
 """Upload run_layout.py's PAGE XML to Transkribus as new IN_PROGRESS versions (no credits; images untouched).
 
-    python upload_layout.py DOCID "NOTE" [--dry]
+    python upload_layout.py DOCID "NOTE" [--dry] [--changed-vs layout-v3] [--override layout-gemini] [--override-note "NOTE2"]
+
+--changed-vs DIR: upload only pages whose layout differs from DIR (e.g. the version uploaded before).
+--override DIR: where DIR holds a page, upload that file instead (with --override-note), changed or not.
 
 A page is uploaded only when its latest version is our own (toolName TOOL) or the empty version Transkribus made on
 upload (status NEW, no regions): if anyone has saved the page since, in the app or otherwise, it is left alone and
@@ -20,18 +23,22 @@ def main():
     s = session()
     full = s.get(f"{TRP}/collections/49371/{doc}/fulldoc", params={"nrOfTranscripts": 1}, headers={"Accept": "application/json"}, timeout=180).json()
     done, kept = [], []
+    opt = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
+    vs, ov, ov_note = opt("--changed-vs"), opt("--override"), opt("--override-note") or note
     for p in full["pageList"]["pages"]:
-        n = p["pageNr"]; f = base / "layout" / f"{n:04d}.xml"
+        n = p["pageNr"]; f = base / "layout" / f"{n:04d}.xml"; this = note
+        if ov and (base / ov / f.name).exists(): f, this = base / ov / f.name, ov_note
+        elif vs and (base / vs / f.name).exists() and (base / vs / f.name).read_bytes() == f.read_bytes(): continue
         if not f.exists(): continue
         last = p["tsList"]["transcripts"][0]
         fresh = last.get("status") == "NEW" and not last.get("nrOfRegions") and not last.get("toolName")
         if last.get("toolName") != TOOL and not fresh:
             kept.append((n, last.get("toolName"), last.get("userName"))); continue
-        if (last.get("note") or "").startswith(note): continue  # already there (a run cut short and started again)
+        if (last.get("note") or "").startswith(this): continue  # already there (a run cut short and started again)
         if dry: done.append(n); continue
         r = s.post(f"{TRP}/collections/49371/{doc}/{n}/text", data=f.read_bytes(), headers={"Content-Type": "application/xml"},
                    params={"status": "IN_PROGRESS", "toolName": TOOL, "parent": last["tsId"],
-                           "note": note + (f"; flags: {flags[n]}" if flags.get(n) else "")}, timeout=300)
+                           "note": this + (f"; flags: {flags[n]}" if flags.get(n) else "")}, timeout=300)
         r.raise_for_status(); done.append(n)
     print(f"{'would upload' if dry else 'uploaded'} {len(done)} pages; left alone (saved by someone since): {kept}")
 

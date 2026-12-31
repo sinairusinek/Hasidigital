@@ -19,27 +19,33 @@ from rules import page_xml
 from vlm_relabel import DEFS, CACHE
 
 DATA = Path.home() / "Documents/Hasidigital-data"
-TAGS = ["main-text", "heading", "running-head", "page-number", "catch-word", "footnote", "none"]
+TAGS = ["main-text", "heading", "imprint", "running-head", "page-number", "catch-word", "footnote", "none"]
 
 PROMPT = f"""This is a page of a printed Hebrew book (right to left), often a title page or front matter.
 Find every block of print and give one box for each, with its tag and its text.
 - A block is one paragraph of running text, one heading or title line group, one running head, one page number, one
   catch-word, one block of footnotes. On a title page each separately set group is its own block: the word ספר, the
   book title, the subtitle, the description paragraph, the year line, the place, the printer's imprint, and each
-  foreign-language (Latin or Cyrillic letter) imprint line group. Tag title-page blocks "heading", except a running
-  prose paragraph, which is "main-text".
+  foreign-language (Latin or Cyrillic letter) imprint line group.
+- Tag "imprint": the publication details of a title page (or its back): place and year of printing, the printer or
+  press, the publisher, "printed at the expense of", censorship and reprint notices, and every foreign-language
+  (Latin or Cyrillic letter) imprint, even when it repeats the book's title.
+- Tag "heading": the word ספר, the book title, the subtitle, the author's names and titles. A running prose
+  paragraph (the book's description) is "main-text".
 - Tag "none": library stamps, ornaments and borders, the scanning notice (הועתק והוכנס לאינטרנט / www.hebrewbooks.org /
   ע"י חיים תשס"ד), stains.
 - Boxes must not overlap. Draw each box tightly around its print.
 
 {DEFS}
 
+- imprint: publication details on a title page (place, year, printer, publisher, foreign-language imprint).
+
 Answer with JSON only: a list of {{"box_2d": [ymin, xmin, ymax, xmax], "tag": "...", "text": "..."}}, coordinates
 on a 0-1000 grid of the image, blocks in reading order."""
 
 
 def ask_gemini(key, img, model):
-    f = CACHE / f"gemini-layout-{key}-{model}.json"
+    f = CACHE / f"gemini-layout-v2-{key}-{model}.json"  # v2: imprint tag
     if f.exists(): return json.loads(f.read_text())
     from google import genai
     from google.genai import types
@@ -126,15 +132,26 @@ def main():
     args = [a for a in sys.argv[1:] if ":" in a]
     opt = lambda k, d: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
     model, src, dst = opt("--model", "gemini-3.8-flash"), opt("--src", "layout"), opt("--out", "layout-gemini")
-    for a in args:
+    if "--list" in sys.argv:  # hard_pages.py output: docId, pageNr, why
+        import csv
+        args += [f"{r['docId']}:{r['pageNr']}" for r in csv.DictReader(open(opt("--list", "")), delimiter="\t")]
+
+    def one(a):
         doc, n = a.split(":"); n = int(n); base = DATA / "books" / doc; (base / dst).mkdir(exist_ok=True)
         img = base / "img" / f"{n:04d}.jpg"
         lines, W, H = read_lines(base / src / f"{n:04d}.xml")
-        blocks = ask_gemini(f"{doc}_{n:04d}", img, model)
+        try: blocks = ask_gemini(f"{doc}_{n:04d}", img, model)
+        except Exception as e: return f"{doc} p{n}: FAILED {str(e)[:120]}"
         regs, dropped, made = build(blocks, lines, ink_mask(img, W, H), W, H)
+        # a block list that leaves much of the page's text out is worse than the YOLO layout: keep that one
+        if not regs or len(dropped) > max(2, 0.2 * len(lines)):
+            return f"{doc} p{n}: KEPT YOLO layout ({len(regs)} regions, {len(dropped)} of {len(lines)} lines outside every block)"
         (base / dst / f"{n:04d}.xml").write_text(page_xml(regs, W, H, f"{n:04d}.jpg"))
-        print(f"{doc} p{n}: {len(blocks)} blocks → {len(regs)} regions ({', '.join(t for t, _, _ in regs)}); "
-              f"{len(dropped)} Kraken lines outside every block dropped; {made} lines made from ink rows")
+        return (f"{doc} p{n}: {len(blocks)} blocks → {len(regs)} regions ({', '.join(t for t, _, _ in regs)}); "
+                f"{len(dropped)} Kraken lines outside every block dropped; {made} lines made from ink rows")
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        for msg in ex.map(one, args): print(msg, flush=True)
 
 
 if __name__ == "__main__":
